@@ -1,0 +1,6 @@
+day,temperature_c,split
+Saturday,25,observed
+Sunday,27,observed
+Monday,29,observed
+Tuesday,31,observed
+Wednesday,,predict

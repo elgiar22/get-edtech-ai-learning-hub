@@ -1,0 +1,25 @@
+{
+  "brand": "GET EdTech",
+  "session": "AI Literacy & Tools for Learning",
+  "durationMinutes": 150,
+  "coreLabIds": [
+    "02",
+    "04",
+    "03"
+  ],
+  "selfPacedLabIds": [
+    "01",
+    "05",
+    "06",
+    "07",
+    "08"
+  ],
+  "languages": {
+    "studentPDF": "en",
+    "promptAndToolLabels": [
+      "en",
+      "ar"
+    ]
+  },
+  "status": "Review build; current links and plan access not independently verified."
+}

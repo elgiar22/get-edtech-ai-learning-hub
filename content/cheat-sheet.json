@@ -1,0 +1,138 @@
+{
+  "formula": [
+    {
+      "name": "Role",
+      "description_ar": "حدد الدور",
+      "example": "Act as a nursing educator."
+    },
+    {
+      "name": "Context",
+      "description_ar": "قدم السياق",
+      "example": "I am a first-year university student."
+    },
+    {
+      "name": "Task",
+      "description_ar": "حدد المهمة",
+      "example": "Explain the respiratory system."
+    },
+    {
+      "name": "Constraints",
+      "description_ar": "حدد القيود",
+      "example": "Use simple language and only the attached lecture."
+    },
+    {
+      "name": "Output Format",
+      "description_ar": "حدد شكل النتيجة",
+      "example": "Include a summary table and five practice questions."
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Zero-shot",
+      "description": "Ask directly without examples."
+    },
+    {
+      "name": "Few-shot",
+      "description": "Supply examples of your desired output."
+    },
+    {
+      "name": "Role prompting",
+      "description": "Specify a useful role or perspective."
+    },
+    {
+      "name": "Contextual prompting",
+      "description": "Provide relevant background."
+    },
+    {
+      "name": "Task decomposition",
+      "description": "Split complex work into smaller tasks."
+    },
+    {
+      "name": "Iterative prompting",
+      "description": "Refine instructions after reviewing a result."
+    },
+    {
+      "name": "Socratic prompting",
+      "description": "Request guiding questions rather than solutions."
+    },
+    {
+      "name": "Source grounding",
+      "description": "Restrict the answer to specified sources."
+    },
+    {
+      "name": "Critique & refine",
+      "description": "Ask for weaknesses, then improve the response."
+    }
+  ],
+  "weak_vs_effective": [
+    {
+      "weak": "Explain this.",
+      "effective": "Explain [concept] to a beginner using practical examples."
+    },
+    {
+      "weak": "Summarize this PDF.",
+      "effective": "Summarize the key concepts using only the attached PDF."
+    },
+    {
+      "weak": "Make an exam.",
+      "effective": "Generate 10 MCQs and hide answers until I respond."
+    },
+    {
+      "weak": "Help me study.",
+      "effective": "Create a plan based on my exam date and available time."
+    },
+    {
+      "weak": "Find information.",
+      "effective": "Find reliable academic sources and provide verifiable references."
+    }
+  ],
+  "instructions": [
+    {
+      "name": "Accuracy",
+      "text": "If you are unsure, say so. Do not invent information."
+    },
+    {
+      "name": "Clarification",
+      "text": "Ask clarifying questions if important information is missing."
+    },
+    {
+      "name": "Sources",
+      "text": "Use only the supplied sources; identify where claims come from."
+    },
+    {
+      "name": "Learning",
+      "text": "Guide me toward the answer instead of solving the problem for me."
+    },
+    {
+      "name": "Critical thinking",
+      "text": "Identify assumptions, uncertainties and potential errors."
+    },
+    {
+      "name": "Personalization",
+      "text": "Adapt your explanation to my current knowledge and goals."
+    },
+    {
+      "name": "Security",
+      "text": "Request explicit approval before external actions."
+    },
+    {
+      "name": "Feedback",
+      "text": "Explain my mistakes and suggest practical improvements."
+    }
+  ],
+  "cycle": [
+    "Write",
+    "Test",
+    "Evaluate",
+    "Refine",
+    "Verify"
+  ],
+  "checklist": [
+    "Define a clear goal.",
+    "Provide sufficient context.",
+    "Specify the expected output and relevant constraints.",
+    "Remove sensitive information.",
+    "Set source requirements where appropriate.",
+    "Review and independently verify important results."
+  ]
+}

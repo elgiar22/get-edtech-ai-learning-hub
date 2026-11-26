@@ -1,0 +1,372 @@
+[
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "category": "General AI Assistants",
+    "url": "https://chatgpt.com",
+    "use": "Learning, tutoring, documents and productivity",
+    "use_ar": "الشرح والتعلم وتحليل الملفات",
+    "example": "Explain a difficult concept and quiz me.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "category": "General AI Assistants",
+    "url": "https://gemini.google.com",
+    "use": "Interactive learning and multimodal assistance",
+    "use_ar": "التعلم التفاعلي وتحليل المحتوى",
+    "example": "Explain a diagram from my lecture.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "category": "General AI Assistants",
+    "url": "https://claude.ai",
+    "use": "Document analysis and writing",
+    "use_ar": "تحليل المستندات والكتابة",
+    "example": "Review my own draft and suggest improvements.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "category": "Research & Information Verification",
+    "url": "https://www.perplexity.ai",
+    "use": "Web research with source links",
+    "use_ar": "البحث بالمصادر",
+    "example": "Find sources about a research question.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "consensus",
+    "name": "Consensus",
+    "category": "Research & Information Verification",
+    "url": "https://consensus.app",
+    "use": "Research grounded in scientific studies",
+    "use_ar": "البحث في الدراسات العلمية",
+    "example": "Explore evidence for a focused question.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "elicit",
+    "name": "Elicit",
+    "category": "Research & Information Verification",
+    "url": "https://elicit.com",
+    "use": "Discover and compare papers",
+    "use_ar": "مقارنة الأبحاث",
+    "example": "Compare methods and findings of papers.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "google-scholar",
+    "name": "Google Scholar",
+    "category": "Research & Information Verification",
+    "url": "https://scholar.google.com",
+    "use": "Academic search (not a generative assistant)",
+    "use_ar": "البحث الأكاديمي",
+    "example": "Look up a paper by exact title.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "pubmed",
+    "name": "PubMed",
+    "category": "Research & Information Verification",
+    "url": "https://pubmed.ncbi.nlm.nih.gov",
+    "use": "Biomedical literature search (not a generative assistant)",
+    "use_ar": "البحث الطبي",
+    "example": "Locate a biomedical study and read its abstract.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "semantic-scholar",
+    "name": "Semantic Scholar",
+    "category": "Research & Information Verification",
+    "url": "https://www.semanticscholar.org",
+    "use": "Discover academic papers",
+    "use_ar": "اكتشاف الأوراق العلمية",
+    "example": "Find related academic work.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "researchrabbit",
+    "name": "ResearchRabbit",
+    "category": "Research & Information Verification",
+    "url": "https://www.researchrabbit.ai",
+    "use": "Explore connected research papers",
+    "use_ar": "استكشاف الأبحاث المرتبطة",
+    "example": "Explore citation relationships.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "notebooklm",
+    "name": "NotebookLM",
+    "category": "Studying & Knowledge Management",
+    "url": "https://notebooklm.google.com",
+    "use": "Study from supplied sources",
+    "use_ar": "مذاكرة المحاضرات والمصادر",
+    "example": "Turn a lecture into a self-test.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "anki",
+    "name": "Anki",
+    "category": "Studying & Knowledge Management",
+    "url": "https://apps.ankiweb.net",
+    "use": "Spaced-repetition flashcards (not inherently generative AI)",
+    "use_ar": "بطاقات ومراجعة متباعدة",
+    "example": "Review five concepts from memory.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "quizlet",
+    "name": "Quizlet",
+    "category": "Studying & Knowledge Management",
+    "url": "https://quizlet.com",
+    "use": "Flashcards and practice",
+    "use_ar": "بطاقات واختبارات",
+    "example": "Practice key vocabulary.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "category": "Studying & Knowledge Management",
+    "url": "https://www.notion.so",
+    "use": "Organize notes and tasks",
+    "use_ar": "تنظيم الدراسة والمعرفة",
+    "example": "Organize your lecture notes.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "grammarly",
+    "name": "Grammarly",
+    "category": "Writing & Language Learning",
+    "url": "https://www.grammarly.com",
+    "use": "Improve English writing",
+    "use_ar": "تحسين الكتابة",
+    "example": "Correct your draft and inspect changes.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "quillbot",
+    "name": "QuillBot",
+    "category": "Writing & Language Learning",
+    "url": "https://quillbot.com",
+    "use": "Paraphrasing and writing support",
+    "use_ar": "إعادة الصياغة",
+    "example": "Compare revisions of your own paragraph.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "deepl",
+    "name": "DeepL",
+    "category": "Writing & Language Learning",
+    "url": "https://www.deepl.com",
+    "use": "Translation and writing",
+    "use_ar": "الترجمة وتحسين الصياغة",
+    "example": "Compare a translation with its original.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "chatgpt-voice",
+    "name": "ChatGPT Voice",
+    "category": "Writing & Language Learning",
+    "url": "https://chatgpt.com",
+    "use": "Spoken conversation practice",
+    "use_ar": "التدريب على المحادثة",
+    "example": "Practice a short English introduction.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "gemini-live",
+    "name": "Gemini Live",
+    "category": "Writing & Language Learning",
+    "url": "https://gemini.google.com",
+    "use": "Interactive spoken assistance",
+    "use_ar": "المناقشة الصوتية",
+    "example": "Practice a short oral explanation.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "gamma",
+    "name": "Gamma",
+    "category": "Presentations & Visual Content",
+    "url": "https://gamma.app",
+    "use": "Presentation creation",
+    "use_ar": "إنشاء العروض",
+    "example": "Make a three-slide study outline.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "category": "Presentations & Visual Content",
+    "url": "https://www.canva.com",
+    "use": "Visual design and educational materials",
+    "use_ar": "تصميم المحتوى التعليمي",
+    "example": "Create a revision infographic.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "napkin-ai",
+    "name": "Napkin AI",
+    "category": "Presentations & Visual Content",
+    "url": "https://www.napkin.ai",
+    "use": "Turn text into visual diagrams",
+    "use_ar": "تحويل النص إلى مخططات",
+    "example": "Visualize a process in your notes.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "ideogram",
+    "name": "Ideogram",
+    "category": "Presentations & Visual Content",
+    "url": "https://ideogram.ai",
+    "use": "Image generation",
+    "use_ar": "توليد الصور",
+    "example": "Generate a concept illustration.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "category": "Presentations & Visual Content",
+    "url": "https://firefly.adobe.com",
+    "use": "Image generation and editing",
+    "use_ar": "إنشاء وتعديل الصور",
+    "example": "Create a non-medical educational visual.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "chatgpt-agent",
+    "name": "ChatGPT Agent",
+    "category": "AI Agents & Automation",
+    "url": "https://chatgpt.com",
+    "use": "Multi-step tasks, where available",
+    "use_ar": "مهام متعددة الخطوات",
+    "example": "Plan a harmless task and approve only specific actions.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "chatgpt-tasks",
+    "name": "ChatGPT Tasks",
+    "category": "AI Agents & Automation",
+    "url": "https://chatgpt.com",
+    "use": "Scheduled reminders, where available",
+    "use_ar": "المهام المجدولة والتذكيرات",
+    "example": "Set a test reminder if supported.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "category": "AI Agents & Automation",
+    "url": "https://n8n.io",
+    "use": "Workflow automation",
+    "use_ar": "أتمتة سير العمل",
+    "example": "Sketch a trigger and action workflow.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "make",
+    "name": "Make",
+    "category": "AI Agents & Automation",
+    "url": "https://www.make.com",
+    "use": "Connect tools and automate workflows",
+    "use_ar": "ربط الأدوات وأتمتة المهام",
+    "example": "Design a recurring note workflow.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "category": "AI Agents & Automation",
+    "url": "https://zapier.com",
+    "use": "Automate repetitive tasks",
+    "use_ar": "أتمتة المهام المتكررة",
+    "example": "Identify a task with a trigger and action.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "chatgpt-deep-research",
+    "name": "ChatGPT Deep Research",
+    "category": "AI Deep Research",
+    "url": "https://chatgpt.com",
+    "use": "Multi-source research reports, where available",
+    "use_ar": "البحث المتعمق",
+    "example": "Review a research plan and verify citations.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "gemini-deep-research",
+    "name": "Gemini Deep Research",
+    "category": "AI Deep Research",
+    "url": "https://gemini.google.com",
+    "use": "Multi-step research, where available",
+    "use_ar": "جمع وتحليل المعلومات",
+    "example": "Investigate a focused question.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "perplexity-research",
+    "name": "Perplexity Research",
+    "category": "AI Deep Research",
+    "url": "https://www.perplexity.ai",
+    "use": "Multi-source research, where available",
+    "use_ar": "بحث متعدد المصادر",
+    "example": "Compare findings from multiple sources.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "github-copilot",
+    "name": "GitHub Copilot",
+    "category": "AI Coding & Development",
+    "url": "https://github.com/features/copilot",
+    "use": "Coding assistance",
+    "use_ar": "المساعدة في البرمجة",
+    "example": "Explain a short function.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "category": "AI Coding & Development",
+    "url": "https://cursor.com",
+    "use": "AI-assisted development",
+    "use_ar": "تطوير البرمجيات",
+    "example": "Review a small code change.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "replit",
+    "name": "Replit",
+    "category": "AI Coding & Development",
+    "url": "https://replit.com",
+    "use": "Build applications",
+    "use_ar": "بناء التطبيقات",
+    "example": "Prototype a simple study tool.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "lovable",
+    "name": "Lovable",
+    "category": "AI Coding & Development",
+    "url": "https://lovable.dev",
+    "use": "Prompt-based web app building",
+    "use_ar": "إنشاء تطبيقات ويب بالتعليمات",
+    "example": "Prototype a flashcard page.",
+    "access": "Check current plan, account and regional availability before use."
+  },
+  {
+    "id": "bolt",
+    "name": "Bolt",
+    "category": "AI Coding & Development",
+    "url": "https://bolt.new",
+    "use": "Web application creation",
+    "use_ar": "بناء تطبيقات الويب",
+    "example": "Prototype a simple study timer.",
+    "access": "Check current plan, account and regional availability before use."
+  }
+]
