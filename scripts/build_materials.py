@@ -1,6 +1,7 @@
 """Refresh the downloadable PDFs and ZIP from the current learning content."""
 
 import json
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
@@ -15,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MATERIALS = ROOT / 'materials'
 DOWNLOADS = ROOT / 'downloads'
 PACK = 'GET_EdTech_AI_Student_Starter_Pack'
+FRUIT_DATASET_SHA256 = '00aea41170ab80e103d81921d0179ac1d885f133efe36eee59a2fb7209b26bd4'
 HUB = 'https://get-edtech-ai-learning-hub.vercel.app/'
 STYLES = getSampleStyleSheet()
 INK = colors.HexColor('#182437')
@@ -155,8 +157,8 @@ def zip_entry(archive, name, data):
     archive.writestr(ZipInfo(name), data, compress_type=ZIP_DEFLATED, compresslevel=9)
 
 
-def make_zip(labs, prompts, roadmaps):
-    names = ['ai-for-learning.txt', 'sample-lecture.pdf', 'fruit-dataset.zip', 'prediction-exercises.md',
+def make_zip(labs, prompts, roadmaps, fruit_dataset):
+    names = ['ai-for-learning.txt', 'sample-lecture.pdf', 'prediction-exercises.md',
              'research-worksheet.md', 'fact-check-exercise.md', 'prepared-research-brief.md',
              'sample-schedule.txt', 'writing-sample.txt']
     with ZipFile(DOWNLOADS / f'{PACK}.zip', 'w') as archive:
@@ -168,6 +170,7 @@ def make_zip(labs, prompts, roadmaps):
         zip_entry(archive, f'{PACK}.pdf', (DOWNLOADS / f'{PACK}.pdf').read_bytes())
         for i, lab in enumerate(labs, 1):
             zip_entry(archive, f'workbook/lab-{i:02d}.md', lab_notes(lab, i))
+        zip_entry(archive, 'materials/fruit-dataset.zip', fruit_dataset)
         for name in names:
             zip_entry(archive, f'materials/{name}', (MATERIALS / name).read_bytes())
         prompt_sections = [f"## {p['title']}\n\n{p['when']}\n\n{p['prompt']}\n\nExpected: {p['result']}"
@@ -179,7 +182,10 @@ def make_zip(labs, prompts, roadmaps):
 
 
 if __name__ == '__main__':
+    fruit_dataset = (MATERIALS / 'fruit-dataset.zip').read_bytes()
+    if sha256(fruit_dataset).hexdigest() != FRUIT_DATASET_SHA256:
+        raise SystemExit('materials/fruit-dataset.zip must match the approved Lab 01 photo archive.')
     labs = content('labs')
     make_guide()
     make_starter_pdf(labs, content('session'))
-    make_zip(labs, content('prompts'), content('roadmaps'))
+    make_zip(labs, content('prompts'), content('roadmaps'), fruit_dataset)

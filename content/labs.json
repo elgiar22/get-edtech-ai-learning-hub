@@ -11,7 +11,7 @@
       "Distinguish training the model from using it to make a prediction.",
       "Explain one reason a model can be confidently wrong."
     ],
-    "need": "Follow the instructor on any device. To train your own model, use a laptop or desktop browser. Download and unzip the fruit images first.",
+    "need": "Follow the instructor on any device. To train your own model, use a laptop or desktop browser. Download and unzip the 52 real fruit photographs sourced through Google Open Images V7. See sources.csv in the ZIP for photographer credits and CC BY 2.0 license links.",
     "tools": [
       [
         "Google Teachable Machine",
@@ -27,7 +27,7 @@
     "steps": [
       "Open Teachable Machine. Choose Image Project, then Standard image model.",
       "Rename the two classes Apple and Banana. A class is a label the model can choose.",
-      "Choose Upload in each class. Add all 20 images from train/apple to Apple and all 20 from train/banana to Banana. Keep the test folder aside.",
+      "Choose Upload in each class. Add the 20 photos from train/apple to Apple and the 20 photos from train/banana to Banana. Keep the six photos per class in the test folder aside for prediction.",
       "Select Train Model. Training adjusts the model using the labelled examples. Keep the tab open while it trains.",
       "In Preview, choose File if Webcam is selected. Upload one image from test/apple and one from test/banana, one at a time. Prediction (inference) applies the trained model to a new input.",
       "Compare each predicted label with the folder label. Ask what might happen with an unfamiliar color, background or fruit."
@@ -49,10 +49,10 @@
       ]
     ],
     "help": [
-      "If the tool stalls, follow the instructor’s shared screen or a model prepared before class. If that is unavailable, use the simulated predictions below.",
-      "Illustrative predictions. A never-seen apple is labelled Apple. A never-seen green banana is also labelled Apple with high confidence. Which prediction is wrong? What change to the training examples might help? These are invented outputs for discussion.",
-      "If you uploaded a test image as a training example, remove it and train again before testing with it.",
-      "The synthetic drawings illustrate the workflow. They do not measure accuracy on real photos."
+      "If the tool stalls, follow the instructor’s shared screen or a model prepared before class. If that is unavailable, discuss the simulation below.",
+      "Simulation fallback — invented predictions for discussion. A never-seen apple is labelled Apple. A never-seen green banana is also labelled Apple with high confidence. Which prediction is wrong? What change to the training examples might help?",
+      "If a test photo went into training, remove it, retrain and use a different held-out photo to check the model.",
+      "The 12 held-out photos give a small check on this dataset. Accuracy can change with other photos, backgrounds and lighting."
     ],
     "practice": [
       "Test the remaining 10 held-out images and note correct and incorrect labels. Try one fruit outside the two labels and explain why the model may still choose Apple or Banana.",

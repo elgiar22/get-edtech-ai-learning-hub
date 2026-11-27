@@ -24,7 +24,9 @@ Existing lab checkboxes with equivalent outcomes are copied into `get-edtech:lab
 
 ## Update student downloads
 
-Edit `materials/ai-for-learning.txt` for the study document and the relevant JSON for the Starter Pack. To regenerate the PDFs and ZIP with ReportLab installed in your Python environment, run `python3 scripts/build_materials.py`. Reopen the PDFs to check pagination and check the ZIP contents after any change. The original lecture URL continues to serve the updated AI study guide. The temperature CSV is a legacy sample kept for existing direct links and is outside the current workbook.
+Lab 01 uses [52 real photographs](materials/fruit-dataset.zip) sourced through [Google Open Images V7](https://storage.googleapis.com/openimages/web/download_v7.html). Train with 20 Apple and 20 Banana photos and keep six photos per class for testing. The ZIP includes `sources.csv` with each photographer’s credit, original photo page, CC BY 2.0 license link and processing disclosure. Keep this inventory with redistributed copies.
+
+Edit `materials/ai-for-learning.txt` for the study document and the relevant JSON for the Starter Pack. To regenerate the PDFs and ZIP with ReportLab installed in your Python environment, run `python3 scripts/build_materials.py`. The script verifies the approved fruit ZIP before writing any downloads and includes that same ZIP in the Starter Pack. Reopen the PDFs to check pagination and check the ZIP contents after any change. The original lecture URL continues to serve the updated AI study guide. The temperature CSV is a legacy sample kept for existing direct links and is outside the current workbook.
 
 ## Hosting
 

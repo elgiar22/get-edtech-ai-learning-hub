@@ -30,9 +30,9 @@
     "url": "https://teachablemachine.withgoogle.com/",
     "use": "Build a small classifier from labelled examples. Use it to see training and prediction in action.",
     "use_ar": "درّب نموذج تصنيف بسيط",
-    "example": "Train two classes on synthetic apple and banana drawings.",
+    "example": "Train Apple and Banana classes with the supplied Open Images V7 photos, then try held-out photos.",
     "access": "Start the image project in a desktop browser. The local demo uses files and skips cloud saving and export.",
-    "privacy": "Use the supplied fruit drawings. Avoid uploading identifiable photos.",
+    "privacy": "Use the supplied fruit photos. Avoid uploading identifiable photos.",
     "source": "https://teachablemachine.withgoogle.com/"
   },
   {
