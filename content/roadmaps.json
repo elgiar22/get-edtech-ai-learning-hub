@@ -1,24 +1,182 @@
-[
-  {
-    "id": "A",
-    "title": "AI literacy for university students",
-    "audience": "Begin here. No coding required.",
-    "steps": [
-      "Week 1. Explain AI, machine learning and generative AI in your own words. Use the fruit demo to describe training and prediction.",
-      "Week 2. Create an AI tutor. Answer questions yourself and use two short spaced reviews.",
-      "Week 3. Pick one question about AI in your field. Verify an original source and write a cautious conclusion.",
-      "Week 4. Build a reusable learning plan. Decide which actions require your approval and review what you learned."
-    ]
-  },
-  {
-    "id": "B",
-    "title": "Optional path into AI development",
-    "audience": "For students who want to learn programming after the session.",
-    "steps": [
-      "Learn basic Python and how to inspect tables of data.",
-      "Study classification and evaluation. Keep training examples apart from your final test examples.",
-      "Explore how language models generate text and how retrieval can provide source passages.",
-      "Build a small tool with public data. Check its accuracy, privacy and usability before sharing it."
-    ]
-  }
-]
+{
+  "tracks": [
+    {
+      "id": "A",
+      "title": "AI Literacy & Mastery",
+      "audience": "All students; no coding required.",
+      "milestones": [
+        [
+          "AI Fundamentals",
+          "AI, ML, generative AI and LLMs"
+        ],
+        [
+          "AI Tools",
+          "Choose tools by task"
+        ],
+        [
+          "Prompt Engineering",
+          "Write and improve instructions"
+        ],
+        [
+          "AI-Assisted Learning",
+          "Tutoring, revision and testing"
+        ],
+        [
+          "Research & Critical Thinking",
+          "Search and verify sources"
+        ],
+        [
+          "AI Productivity",
+          "Manage tasks, time and skills"
+        ],
+        [
+          "AI Content Creation",
+          "Create and verify educational visuals"
+        ],
+        [
+          "AI Agents & Automation",
+          "Plan and execute safe tasks"
+        ],
+        [
+          "Responsible & Safe AI",
+          "Privacy, security and ethics"
+        ],
+        [
+          "Personal AI Ecosystem",
+          "Build a workflow that fits your needs"
+        ]
+      ]
+    },
+    {
+      "id": "B",
+      "title": "AI Development",
+      "audience": "Technical track; coding required.",
+      "milestones": [
+        [
+          "Programming Fundamentals",
+          "Python, logic, Git"
+        ],
+        [
+          "Mathematics for AI",
+          "Linear algebra, probability, statistics, calculus"
+        ],
+        [
+          "Data Science",
+          "NumPy, Pandas, visualization"
+        ],
+        [
+          "Machine Learning",
+          "Classification, regression, clustering, evaluation"
+        ],
+        [
+          "Deep Learning",
+          "Neural networks, CNNs, RNNs"
+        ],
+        [
+          "Natural Language Processing",
+          "Text, embeddings, transformers"
+        ],
+        [
+          "Generative AI & LLMs",
+          "Language models, prompting, evaluation"
+        ],
+        [
+          "AI Application Development",
+          "APIs, structured outputs, tool calling"
+        ],
+        [
+          "RAG",
+          "Knowledge retrieval and vector databases"
+        ],
+        [
+          "AI Agents & Agentic AI",
+          "Planning, tools and multi-agent systems"
+        ],
+        [
+          "AI Security & Evaluation",
+          "Privacy, prompt injection, testing and guardrails"
+        ],
+        [
+          "Deployment & MLOps",
+          "Deployment, monitoring and reliability"
+        ]
+      ]
+    }
+  ],
+  "challenge": [
+    {
+      "week": "Week 1",
+      "focus": "AI fundamentals and tools",
+      "project": "Try five tools for different tasks."
+    },
+    {
+      "week": "Week 2",
+      "focus": "Prompting and learning",
+      "project": "Build a personal tutor."
+    },
+    {
+      "week": "Week 3",
+      "focus": "Research and productivity",
+      "project": "Prepare a verified research summary and study plan."
+    },
+    {
+      "week": "Week 4",
+      "focus": "Agents and automation",
+      "project": "Build a personal assistant and safe workflow."
+    }
+  ],
+  "projects": [
+    {
+      "level": "Beginner",
+      "name": "Fruit Classification Model"
+    },
+    {
+      "level": "Beginner",
+      "name": "Temperature Prediction Model (toy data)"
+    },
+    {
+      "level": "Intermediate",
+      "name": "Sentiment Analysis"
+    },
+    {
+      "level": "Intermediate",
+      "name": "AI Document Assistant"
+    },
+    {
+      "level": "Advanced",
+      "name": "RAG Knowledge Assistant"
+    },
+    {
+      "level": "Advanced",
+      "name": "AI Personal Assistant"
+    },
+    {
+      "level": "Advanced",
+      "name": "Multi-Agent Research System"
+    }
+  ],
+  "quickTracks": [
+    {
+      "id": "A",
+      "title": "AI literacy for university students",
+      "audience": "Begin here. No coding required.",
+      "steps": [
+        "Week 1. Explain AI, machine learning and generative AI in your own words. Use the fruit demo to describe training and prediction.",
+        "Week 2. Create an AI tutor. Answer questions yourself and use two short spaced reviews.",
+        "Week 3. Pick one question about AI in your field. Verify an original source and write a cautious conclusion.",
+        "Week 4. Build a reusable learning plan. Decide which actions require your approval and review what you learned."
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Optional path into AI development",
+      "audience": "For students who want to learn programming after the session.",
+      "steps": [
+        "Learn basic Python and how to inspect tables of data.",
+        "Study classification and evaluation. Keep training examples apart from your final test examples.",
+        "Explore how language models generate text and how retrieval can provide source passages.",
+        "Build a small tool with public data. Check its accuracy, privacy and usability before sharing it."
+      ]
+    }
+  ]
+}

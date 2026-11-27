@@ -1,33 +1,54 @@
 # GET EdTech — AI Learning Hub
 
-Practical workspace for **AI Literacy & Tools for Learning · ENSAA BUA**, a 150-minute online session. The static hub has five ordered labs with 55 minutes of guided practice. The tools, prompts and resource directories read from the JSON files in `content/`. Lab checklists and the theme stay in browser storage. The hub uses no accounts, backend, analytics or AI API.
+A static study hub for **AI Literacy & Tools for Learning · ENSAA BUA**. The Workshop Path provides five guided activities over 55 minutes within the 150-minute session. The Complete Learning Hub includes eight independent labs, a Final Challenge, and specialist guides for Gemini Notebook, medical and nursing research, Personal Assistant & Automation, and Deep Research.
 
 ## Run locally
 
-From the repository root, run `python3 -m http.server 8000` and open [http://localhost:8000/](http://localhost:8000/). Use HTTP so the browser can load the JSON files.
+From the checkout root, run `python3 -m http.server 8000` and open [http://localhost:8000/](http://localhost:8000/). The site uses the browser’s Fetch API to load its JSON sources. It has no runtime package installation.
 
-| Lab | Mode | Guided time |
+| Workshop activity | Mode | Time |
 | --- | --- | ---: |
-| Train Your First AI Model | Instructor Demo | 5 min |
-| AI Personal Assistant & Automation | Instructor Demo | 10 min |
-| AI Personal Tutor | Student Hands-on | 10 min |
-| AI Study & Productivity | Student Hands-on | 15 min |
-| AI Research & Verification | Student Hands-on | 15 min |
+| Train Your First AI Model | Instructor demonstration | 5 min |
+| Personal Assistant & Automation | Instructor demonstration | 10 min |
+| AI Personal Tutor | Student hands-on | 10 min |
+| AI Study & Productivity | Student hands-on | 15 min |
+| Research & Verification | Student hands-on | 15 min |
 
-Students can view the demonstrations on a phone. A desktop browser is preferable to train the fruit model independently. The live research activity checks one original source. Scheduling and Deep Research are optional and depend on the external account.
+Use the named workshop lab, permitted materials, and the documented manual alternatives when an external feature is unavailable. External AI tools, calendars, and PubMed run and store their own actions. The hub displays instructions and downloads.
 
-## Bookmarks and progress
+## Content and bookmarks
 
-Current lab links use named slugs such as `#lab/personal-tutor`. The previous numeric links show a message and open their corresponding revised lab or optional practice. The old challenge link opens the teach-back activity in Learning Resources.
+- `content/labs.json` contains the five guided activities. `content/extended-labs.json` contains all eight original labs and their extended exercises.
+- `content/prompts.json` contains canonical templates, verified checking instructions, and original or workshop short versions where applicable. Seven workshop lab placements reuse exact short text by reference.
+- `content/topics.json` contains the specialist guides and links to their prompts. Toolkit, resources, roadmaps and challenge content use their own JSON files.
+- Existing named workshop lab links still open the same activity. Numeric lab bookmarks resolve to their original subjects. `#challenge` opens the independent Final Challenge. Existing resource anchors and download paths are supported.
+- Progress is browser-local. Workshop progress retains `get-edtech:lab-progress-v2` and imports equivalent old checks when needed. Independent labs, roadmaps and practice reuse their original checklist keys. Each prompt draft is saved in browser storage under its stable prompt ID. Reset removes that draft. When browser storage is blocked, edits last until the page is closed or reloaded. Use fictional or public examples and keep sensitive patient or personal information out of the editor.
 
-Existing lab checkboxes with equivalent outcomes are copied into `get-edtech:lab-progress-v2` on first use. New outcomes need to be checked after completion. Original browser keys are retained. Completion is based on the current lab checklist and is specific to the browser and origin.
+## Regenerate downloads
 
-## Update student downloads
+Use Python 3 and ReportLab 5.1.2 for the verified build environment. Install ReportLab into a virtual environment and run:
 
-Lab 01 uses the [Fruits Dataset — Apple vs Banana](materials/fruit-dataset.zip) for the instructor demo. The [Pets Dataset — Cat vs Dog](materials/pets-dataset.zip) is optional independent practice. Each ZIP has 52 real photographs sourced through [Google Open Images V7](https://storage.googleapis.com/openimages/web/download_v7.html), with 20 training and six test photos per class. Start a fresh image project when switching datasets or trying the four-class challenge. Each ZIP includes `sources.csv` with credits, original photo pages, CC BY 2.0 license links and processing disclosures. Keep the relevant inventory with redistributed copies.
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install 'reportlab==5.1.2'
+python scripts/build_materials.py
+```
 
-Edit `materials/ai-for-learning.txt` for the study document and the relevant JSON for the Starter Pack. To regenerate the PDFs and ZIP with ReportLab installed in your Python environment, run `python3 scripts/build_materials.py`. The script checks both approved dataset ZIPs before writing any downloads and includes those exact ZIPs in the Starter Pack. Reopen the PDFs to check pagination and check the ZIP contents after any change. The original lecture URL continues to serve the updated AI study guide. The temperature CSV is a legacy sample kept for existing direct links and is outside the current workbook.
+The complete Starter Pack stays at the original PDF and ZIP paths. The Workshop Quick Start has its own PDF and editable Markdown. The generator builds instructor and specialist handouts, the research walkthrough, and an offline ZIP containing both paths, worksheets, prompt notes and generated JSON mirrors. Reopen the PDFs and check the nested ZIP materials after generation.
+
+Release-ready files use the canonical public origin. For a temporary validation copy, supply a plain HTTPS origin and a separate output directory outside the checkout. HTTP is accepted only for loopback testing.
+
+```bash
+python scripts/build_materials.py --base-url https://your-preview.vercel.app --output-dir /tmp/get-edtech-preview-materials
+```
+
+Use a clean origin with no path, credentials, sharing or bypass token, query, or fragment. Before promoting the canonical files, test each embedded site link by changing only its origin to the approved Preview. Keep its path, query and fragment. Authenticate in the test browser if needed. Recheck the same canonical links publicly after production approval and deployment.
+
+The handbook has a linked contents page, chapter bookmarks, and a link back to contents. The handbook and Workshop Quick Start declare their document language and title. ReportLab output here lacks a full structure tag tree. Use the web pages or editable Markdown for structured reading. PDF accessibility compliance has not been validated.
+
+Both approved datasets contain 52 real Google Open Images photographs, with 20 training and six held-out photos per class. Each includes traceable authorship, original photo and CC BY 2.0 license links, and processing disclosures. The build verifies both approved archive SHA-256 checksums and embeds those exact bytes. Start a fresh project for a new class configuration. The original temperature CSV remains available by its direct URL. The learning activity uses the historical numeric example inline.
 
 ## Hosting
 
-The current production site is [on Vercel](https://get-edtech-ai-learning-hub.vercel.app/). The repository is a static site with the Other preset, no build step and no environment variables. Publish the repository root for the existing configuration. The checked-in `vercel.json` defines clean URLs and response headers. Confirm the four hash routes, one legacy bookmark, downloads and mobile behavior in a release preview before production approval.
+The existing Vercel configuration serves the repository root with no build step or environment variables. Run browser, route, link, download, and dataset checks against a local preview before requesting release approval.

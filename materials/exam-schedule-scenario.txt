@@ -1,0 +1,7 @@
+FICTIONAL SCHEDULE — all times are Africa/Cairo; no real appointments
+Exam: Thursday 17 December 2026 (illustrative; replace with your actual date)
+Monday: lectures 09:00-13:00; free 16:00-18:00
+Tuesday: lectures 10:00-14:00; free 17:00-19:00
+Wednesday: free 16:00-18:00; 30-minute family commitment at 18:00
+Tasks: review two lectures, practice five questions, correct mistakes, revise difficult concepts.
+Constraints: include breaks; do not schedule outside available time; no external actions without explicit approval.

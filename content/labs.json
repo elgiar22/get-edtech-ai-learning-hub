@@ -55,9 +55,9 @@
       "The 12 held-out photos give a small check on this dataset. Accuracy can change with other photos, backgrounds and lighting."
     ],
     "practice": [
+      "In the two-class fruit activity, test the remaining 10 held-out fruit images and note correct and incorrect labels. Try one fruit outside the two labels and explain why the model may still choose Apple or Banana.",
       "Cat vs Dog. Unzip the Pets Dataset and start a fresh image project. Train Cat with the 20 photos from train/Cat and Dog with the 20 from train/Dog. Check predictions with the six held-out photos per class in test/Cat and test/Dog.",
       "Four-class challenge. Start another fresh project with Apple, Banana, Cat and Dog. Train with the 20 photos per class from the train folders. Use only the test photos to check predictions.",
-      "Test the remaining 10 held-out images and note correct and incorrect labels. Try one fruit outside the two labels and explain why the model may still choose Apple or Banana.",
       "Retrain with more varied training images, then compare on fresh held-out examples. Keep those examples out of training."
     ],
     "extension": [
@@ -106,7 +106,9 @@
     "prompts": [
       [
         "Plan seven days of AI learning",
-        "Act as my AI learning assistant. I am new to AI and have 20 minutes a day for seven days. Make a plan covering AI basics, a practical tool exercise, revision and a progress review. Use one row per day with a goal, activity and time. Ask about important missing details. List actions as suggestions. Tell me what capabilities are available and ask for my explicit approval before acting outside this chat. Report an action as completed only if you can verify it."
+        {
+          "ref": "prompt-12"
+        }
       ],
       [
         "Draft a review reminder",
@@ -180,7 +182,9 @@
       ],
       [
         "Improved tutor prompt",
-        "Act as my personal AI tutor. I am a university student with no technical background. Explain the difference between artificial intelligence, machine learning, and generative AI using simple language and everyday examples. Ask me one question at a time, wait for my answer, and explain my mistakes. Do not move to the next concept until I understand the current one."
+        {
+          "ref": "prompt-04"
+        }
       ]
     ],
     "builder": "tutor",
@@ -247,15 +251,21 @@
     "prompts": [
       [
         "Ask about your source",
-        "Using only the study guide, explain active recall in two sentences and give an example about learning AI. Include a citation or the section heading for each important point. Say if the guide does not answer the question."
+        {
+          "ref": "prompt-09"
+        }
       ],
       [
         "Practice with flashcards",
-        "Using the study guide, ask me one flashcard question at a time about AI, training or active recall. Wait for my answer. Then show the answer and the section I should check."
+        {
+          "ref": "prompt-07"
+        }
       ],
       [
         "Try a quiz question",
-        "Using the study guide, give me one short quiz question about AI training and prediction. Wait for my attempt before showing feedback and the relevant section."
+        {
+          "ref": "prompt-05"
+        }
       ]
     ],
     "result": "You checked one source passage, tried recall and chose two review times.",
@@ -325,7 +335,9 @@
     "prompts": [
       [
         "Find a source to verify",
-        "What does published research say about generative AI tutoring and learning outcomes for university students? Find one relevant study, with authors, year, title and a DOI or publisher link I can open. Say what outcome was measured and distinguish evidence from speculation. If you cannot verify a reference, say so and omit it."
+        {
+          "ref": "prompt-16"
+        }
       ]
     ],
     "result": "You have a traceable link and a cautious two-sentence conclusion based on something you opened yourself.",
@@ -383,7 +395,9 @@
     ],
     "optionalPrompt": [
       "Scope a Deep Research report",
-      "Plan a review of research on generative AI tutoring in university education. Define the population and learning outcomes first. Use traceable studies, link each major claim to an original source, and separate direct evidence, interpretation and gaps. Report study design and uncertainty. Omit unverified references and wait for me to approve the scope before starting."
+      {
+        "ref": "prompt-18"
+      }
     ],
     "exercise": {
       "citation": "Mira Q. Lantern and Sami Example (2025). “The Seven-Day AI Tutor Guarantee.” Journal of Imaginary University Outcomes.",

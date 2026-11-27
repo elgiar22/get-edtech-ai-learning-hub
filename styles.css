@@ -177,3 +177,132 @@ textarea { resize: vertical; margin-bottom: .65rem; }
   #theme { padding-inline: .55rem; }
   .site-header nav a { padding-inline: .37rem; }
 }
+
+/* Learning paths and reading pages */
+[hidden] { display: none !important; }
+:root {
+  --warm: #ffd096;
+  --warm-bg: #2e2630;
+  --brand-edge: #507d92;
+}
+:root[data-theme="light"] {
+  --warm: #783f17;
+  --warm-bg: #fff3e5;
+  --brand-edge: #7ba1ba;
+}
+.nav-actions { display: flex; gap: .4rem; align-items: center; flex: none; }
+.nav-actions .btn { font-size: .9rem; }
+.hub-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.42fr) minmax(17rem, 1fr);
+  gap: clamp(1.2rem, 5vw, 4rem);
+  align-items: center;
+  padding: clamp(1.4rem, 4.85vw, 4rem);
+  border: 1px solid var(--line);
+  border-radius: 1.35rem;
+  background: radial-gradient(ellipse at 90% 35%, var(--hero), var(--hero-edge) 75%);
+}
+.hub-hero h1 {
+  font-size: clamp(2.35rem, 5.6vw, 4.65rem);
+  letter-spacing: -.068em;
+  text-wrap: balance;
+}
+.home-search { margin-top: 1.55rem; max-width: 39rem; }
+.search-line { display: flex; flex-wrap: nowrap; align-items: stretch; gap: .5rem; }
+.search-line input { flex: 1; min-width: 0; margin: 0; }
+.search-line button { flex: none; }
+.search-caption { font-size: .92rem; color: var(--muted); }
+.hero-paths h2 { margin-bottom: .75rem; font-size: 1.2rem; }
+input::placeholder { color: var(--muted); opacity: 1; }
+.path-grid, .topic-grid, .download-grid { display: grid; gap: .9rem; }
+
+.path-card {
+  padding: clamp(1rem, 3vw, 1.6rem);
+  border: 1px solid var(--line);
+  border-inline-start: .28rem solid var(--accent);
+  border-radius: .85rem;
+  background: var(--panel-raised);
+}
+.path-card h3 { font-size: clamp(1.3rem, 2.5vw, 1.95rem); margin-top: .4rem; }
+.path-card p:not(.category), .topic-card p { color: var(--muted); }
+.path-workshop { background: var(--warm-bg); border-inline-start-color: var(--warm); }
+.path-workshop .category { color: var(--warm); }
+.path-card a, .topic-card a, .result-card h2 a { color: var(--ink); }
+.topic-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.topic-card h3 { margin-top: .85rem; }
+.topic-card { padding: 1.15rem; }
+.learning-tag { background: var(--panel-raised); color: var(--accent); }
+.end-card { margin-top: 1.65rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.end-card a { flex: none; }
+.reading { max-width: 54rem; margin-inline: auto; }
+.reading > .panel, .reading > details, .reading > section { margin-block: 1.05rem; }
+.reading .page-intro { margin: .25rem 0 1rem; }
+.reading .page-intro h1 { font-size: clamp(2rem,5vw,3.5rem); }
+.reading .arabic { margin-block: 1rem; }
+.topic-section { scroll-margin-block-start: 1rem; }
+.topic-section h3, .topic-section details { margin-top: 1rem; }
+.topic-index ol { display: grid; gap: .35rem; margin-bottom: 0; }
+.inline-list, .file-list { padding-inline-start: 1.25rem; margin-block: .65rem; }
+.inline-list li + li, .file-list li + li { margin-top: .35rem; }
+.file-list li .btn { min-height: 2.5rem; }
+.metadata { margin: .7rem 0 0; display: grid; grid-template-columns: minmax(9ch, 1fr) 3fr; gap: .5rem 1rem; }
+.metadata dt { font-weight: 700; }
+.metadata dd { margin: 0; }
+.prompt-support { display: grid; gap: .6rem; margin-bottom: 1.25rem; }
+.prompt-support h3 { margin-top: .85rem; }
+.prompt-support details + details { margin-top: 0; }
+.prompt-editor label { display: block; margin: .8rem 0 .35rem; }
+.prompt-editor textarea { font-family: ui-monospace, monospace; font-size: .94rem; line-height: 1.55; resize: vertical; display: block; }
+.prompt-card { display: flex; flex-direction: column; gap: .35rem; }
+.prompt-card p { margin-top: .18rem; }
+.prompt-card button { align-self: flex-start; margin-top: auto; }
+.prompt-card .arabic { margin-block: .4rem; font-size: .98rem; }
+.arabic { font-family: "Noto Sans Arabic", Tahoma, "Segoe UI", sans-serif; line-height: 1.65; letter-spacing: 0; }
+.small { font-size: .89rem; }
+.directory-controls { display: grid; gap: .7rem; margin-block: 1rem; }
+.directory-controls .filters { margin: 0; }
+.directory-controls .disclosure-body { padding-top: .3rem; }
+.directory-controls .search-field { max-width: 48rem; }
+.directory-controls .filter-primary { max-width: 48rem; }
+.directory-controls input, [data-global-search] input, #pattern-answer { padding-inline: .75rem; }
+#global-query { max-width: 38rem; }
+#global-count { margin-block: 1.1rem; }
+.more-results { display: flex; margin: 1.25rem auto 0; }
+.record-fields { display: grid; gap: .75rem; margin: .8rem 0 1.1rem; }
+.record-fields textarea { display: block; resize: vertical; }
+.download-grid { grid-template-columns: repeat(2,minmax(0,1fr)); margin-top: .85rem; }
+.download-grid details + details { margin: 0; }
+#prediction-form { margin: 1rem 0; }
+#prediction-form .search-line { max-width: 24rem; }
+
+@media (max-width: 63rem) {
+  .navwrap { flex-wrap: wrap; gap: .35rem .85rem; padding-block: .65rem; }
+  .site-header nav { order: 3; width: 100%; gap: .15rem; }
+  .site-header nav a { padding-inline: .65rem; }
+  .topic-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 48rem) {
+  .hub-hero { grid-template-columns: 1fr; }
+  .hero-paths .path-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .hub-hero h1 { text-wrap: initial; }
+}
+@media (max-width: 35rem) {
+  .navwrap, main, .site-footer, .noscript { width: calc(100% - 1.6rem); }
+  .site-header nav a { padding: .54rem .35rem; font-size: .84rem; }
+  .nav-actions .btn, #theme { padding-inline: .52rem; font-size: .83rem; }
+  .hero-paths .path-grid, .topic-grid, .download-grid { grid-template-columns: 1fr; }
+  .hub-hero { padding: 1rem; }
+  .hub-hero h1 { font-size: clamp(1.96rem, 9.3vw, 3rem); letter-spacing: -.055em; }
+  .brand { font-size: 1.04rem; gap: .42rem; }
+  .brand small { font-size: .58rem; letter-spacing: .10em; }
+  .brand .mark { width: 2.12rem; }
+  .site-header nav { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .navwrap { gap: .35rem; }
+  .nav-actions .btn, #theme { font-size: .78rem; padding-inline: .45rem; }
+  .path-card { padding-block: .86rem; }
+  .hero-content > p:last-of-type { font-size: 1.02rem; margin-top: .6rem; }
+  .home-search { margin-top: 1rem; }
+  .metadata { grid-template-columns: 1fr; gap: .1rem; }
+  .metadata dd + dt { margin-top: .55rem; }
+  .end-card { align-items: start; flex-direction: column; }
+}

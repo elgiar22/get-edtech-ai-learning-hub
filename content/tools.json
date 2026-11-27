@@ -9,7 +9,10 @@
     "example": "Ask for one example of machine learning, then answer a check question.",
     "access": "OpenAI offers a Free tier with usage limits. Sign in if prompted. Use basic chat for the lab.",
     "privacy": "Keep private work and patient information out of prompts. Check important claims.",
-    "source": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"
+    "source": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+    "historicalExample": "Explain a difficult concept and quiz me.",
+    "historicalUse": "Learning, tutoring, documents and productivity",
+    "historicalArabic": "الشرح والتعلم وتحليل الملفات"
   },
   {
     "category": "Learn & Ask Questions",
@@ -21,7 +24,10 @@
     "example": "Ask for a short Arabic explanation of generative AI and one question.",
     "access": "Some web features work without signing in. If prompted, use an eligible Google account. Basic chat is enough.",
     "privacy": "Avoid sharing identifying details and check important information.",
-    "source": "https://support.google.com/gemini/answer/13278668"
+    "source": "https://support.google.com/gemini/answer/13278668",
+    "historicalExample": "Explain a diagram from my lecture.",
+    "historicalUse": "Interactive learning and multimodal assistance",
+    "historicalArabic": "التعلم التفاعلي وتحليل المحتوى"
   },
   {
     "category": "Learn & Ask Questions",
@@ -45,7 +51,10 @@
     "example": "Ask for two ways to make your explanation of AI training clearer.",
     "access": "Check Claude’s plans and sign-in options. ChatGPT or Gemini can handle the same prompt.",
     "privacy": "Share only public or permitted excerpts.",
-    "source": "https://www.anthropic.com/pricing"
+    "source": "https://www.anthropic.com/pricing",
+    "historicalExample": "Review my own draft and suggest improvements.",
+    "historicalUse": "Document analysis and writing",
+    "historicalArabic": "تحليل المستندات والكتابة"
   },
   {
     "category": "Study Documents",
@@ -57,7 +66,10 @@
     "example": "Upload the AI study guide and check a citation about active recall.",
     "access": "Use an eligible Google account. Device and account limits apply. The Lab 04 text fallback covers the core exercise.",
     "privacy": "Use the public study guide and check access before sharing a notebook.",
-    "source": "https://support.google.com/gemininotebook/answer/16164461"
+    "source": "https://support.google.com/gemininotebook/answer/16164461",
+    "historicalExample": "Turn a lecture into a self-test.",
+    "historicalUse": "Study from supplied sources",
+    "historicalArabic": "مذاكرة المحاضرات والمصادر"
   },
   {
     "category": "Study Documents",
@@ -69,7 +81,10 @@
     "example": "Create a card asking how training differs from prediction.",
     "access": "Download for your device from the official site. Optional sync uses AnkiWeb. Check platform-specific pricing.",
     "privacy": "Keep cards with personal details out of shared decks.",
-    "source": "https://apps.ankiweb.net/"
+    "source": "https://apps.ankiweb.net/",
+    "historicalExample": "Review five concepts from memory.",
+    "historicalUse": "Spaced-repetition flashcards (not inherently generative AI)",
+    "historicalArabic": "بطاقات ومراجعة متباعدة"
   },
   {
     "category": "Study Documents",
@@ -81,7 +96,10 @@
     "example": "Create a small set with AI, training data and inference.",
     "access": "Some activities require sign-in or a subscription. Paper flashcards work for the same practice.",
     "privacy": "Check sharing settings before adding course material.",
-    "source": "https://help.quizlet.com/"
+    "source": "https://help.quizlet.com/",
+    "historicalExample": "Practice key vocabulary.",
+    "historicalUse": "Flashcards and practice",
+    "historicalArabic": "بطاقات واختبارات"
   },
   {
     "category": "Research & Verify",
@@ -93,7 +111,10 @@
     "example": "Find one study about AI tutoring in university education and open its original link.",
     "access": "The provider lists a Free plan. If search is blocked or asks you to sign in, start with Scholar.",
     "privacy": "Use general research terms. Check whether each cited page actually supports the claim.",
-    "source": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you"
+    "source": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+    "historicalExample": "Find sources about a research question.",
+    "historicalUse": "Web research with source links",
+    "historicalArabic": "البحث بالمصادر"
   },
   {
     "category": "Research & Verify",
@@ -105,7 +126,10 @@
     "example": "Look up an AI education paper by its exact title and open the publisher page.",
     "access": "Public search needs no account. Some publisher full texts require access.",
     "privacy": "Read the abstract or paper and identify the study design before citing it.",
-    "source": "https://scholar.google.com/intl/en/scholar/help.html"
+    "source": "https://scholar.google.com/intl/en/scholar/help.html",
+    "historicalExample": "Look up a paper by exact title.",
+    "historicalUse": "Academic search (not a generative assistant)",
+    "historicalArabic": "البحث الأكاديمي"
   },
   {
     "category": "Research & Verify",
@@ -117,7 +141,10 @@
     "example": "Search for generative AI in nursing education and find an abstract.",
     "access": "The National Library of Medicine provides the search freely. Full text access varies by publisher.",
     "privacy": "Search using general terms. Keep patient information out of queries.",
-    "source": "https://pubmed.ncbi.nlm.nih.gov/about/"
+    "source": "https://pubmed.ncbi.nlm.nih.gov/about/",
+    "historicalExample": "Locate a biomedical study and read its abstract.",
+    "historicalUse": "Biomedical literature search (not a generative assistant)",
+    "historicalArabic": "البحث الطبي"
   },
   {
     "category": "Research & Verify",
@@ -129,7 +156,10 @@
     "example": "Look for academic studies on AI tutor feedback, then open one paper.",
     "access": "Check current plan and sign-in options. Scholar is an alternative.",
     "privacy": "Check the population, method and original paper before repeating a finding.",
-    "source": "https://consensus.app/pricing/"
+    "source": "https://consensus.app/pricing/",
+    "historicalExample": "Explore evidence for a focused question.",
+    "historicalUse": "Research grounded in scientific studies",
+    "historicalArabic": "البحث في الدراسات العلمية"
   },
   {
     "category": "Research & Verify",
@@ -141,7 +171,10 @@
     "example": "Compare how two AI tutor studies measured learning.",
     "access": "Check current account limits. Use a worksheet and Scholar for a manual comparison.",
     "privacy": "Verify extracted details in the paper. Avoid uploading restricted articles.",
-    "source": "https://elicit.com/pricing"
+    "source": "https://elicit.com/pricing",
+    "historicalExample": "Compare methods and findings of papers.",
+    "historicalUse": "Discover and compare papers",
+    "historicalArabic": "مقارنة الأبحاث"
   },
   {
     "category": "Research & Verify",
@@ -153,7 +186,10 @@
     "example": "Find a related paper from a known AI education study.",
     "access": "Public search is available. Saved-library features may require an account.",
     "privacy": "Read the actual source and check its relevance before citing it.",
-    "source": "https://www.semanticscholar.org/about"
+    "source": "https://www.semanticscholar.org/about",
+    "historicalExample": "Find related academic work.",
+    "historicalUse": "Discover academic papers",
+    "historicalArabic": "اكتشاف الأوراق العلمية"
   },
   {
     "category": "Write & Communicate",
@@ -165,7 +201,10 @@
     "example": "Check a paragraph you wrote about model confidence.",
     "access": "Check the official plans and sign-in choices. For a manual option, read your draft aloud.",
     "privacy": "Consider what a browser extension can access before enabling it. Check your course AI rules.",
-    "source": "https://www.grammarly.com/plans"
+    "source": "https://www.grammarly.com/plans",
+    "historicalExample": "Correct your draft and inspect changes.",
+    "historicalUse": "Improve English writing",
+    "historicalArabic": "تحسين الكتابة"
   },
   {
     "category": "Write & Communicate",
@@ -177,7 +216,10 @@
     "example": "Try revising your own two-sentence explanation of machine learning.",
     "access": "Check access and usage limits for the feature you want.",
     "privacy": "Cite original authors and follow your institution’s policy.",
-    "source": "https://quillbot.com/premium"
+    "source": "https://quillbot.com/premium",
+    "historicalExample": "Compare revisions of your own paragraph.",
+    "historicalUse": "Paraphrasing and writing support",
+    "historicalArabic": "إعادة الصياغة"
   },
   {
     "category": "Write & Communicate",
@@ -189,7 +231,10 @@
     "example": "Compare an AI glossary translation with your course terms.",
     "access": "Check supported languages and account limits on the official site.",
     "privacy": "Avoid private documents and verify terminology in the translation.",
-    "source": "https://www.deepl.com/en/pro"
+    "source": "https://www.deepl.com/en/pro",
+    "historicalExample": "Compare a translation with its original.",
+    "historicalUse": "Translation and writing",
+    "historicalArabic": "الترجمة وتحسين الصياغة"
   },
   {
     "category": "Create Visual Content",
@@ -201,7 +246,10 @@
     "example": "Design a one-page visual about training and prediction.",
     "access": "Canva lists a Free plan. Check signs of paid features or assets before export.",
     "privacy": "Credit sources and use media you have permission to share.",
-    "source": "https://www.canva.com/pricing/"
+    "source": "https://www.canva.com/pricing/",
+    "historicalExample": "Create a revision infographic.",
+    "historicalUse": "Visual design and educational materials",
+    "historicalArabic": "تصميم المحتوى التعليمي"
   },
   {
     "category": "Create Visual Content",
@@ -213,7 +261,10 @@
     "example": "Draft three slides on AI, machine learning and generative AI.",
     "access": "The provider lists a Free plan with limits. A slide editor you already have works too.",
     "privacy": "Check generated statements and sharing settings before publishing.",
-    "source": "https://gamma.app/pricing"
+    "source": "https://gamma.app/pricing",
+    "historicalExample": "Make a three-slide study outline.",
+    "historicalUse": "Presentation creation",
+    "historicalArabic": "إنشاء العروض"
   },
   {
     "category": "Create Visual Content",
@@ -225,7 +276,10 @@
     "example": "Visualize the question-to-conclusion research workflow.",
     "access": "Check the current plan, credits and sign-in screen. Sketching the workflow by hand also works.",
     "privacy": "Check that diagram labels match your source. Keep confidential text out.",
-    "source": "https://www.napkin.ai/pricing/"
+    "source": "https://www.napkin.ai/pricing/",
+    "historicalExample": "Visualize a process in your notes.",
+    "historicalUse": "Turn text into visual diagrams",
+    "historicalArabic": "تحويل النص إلى مخططات"
   },
   {
     "category": "Create Visual Content",
@@ -237,7 +291,10 @@
     "example": "Make a fictional image of a study desk for an AI literacy poster.",
     "access": "Check credit limits and sign-in requirements. Use a permitted illustration if a feature is unavailable.",
     "privacy": "Check applicable usage terms and label synthetic images when relevant.",
-    "source": "https://www.adobe.com/products/firefly/plans.html"
+    "source": "https://www.adobe.com/products/firefly/plans.html",
+    "historicalExample": "Create a non-medical educational visual.",
+    "historicalUse": "Image generation and editing",
+    "historicalArabic": "إنشاء وتعديل الصور"
   },
   {
     "category": "Organize & Automate",
@@ -249,7 +306,10 @@
     "example": "Put your seven-day AI study plan in a simple table.",
     "access": "Check account and plan options. A notes app or paper works for the lab.",
     "privacy": "Check access before sharing a page. Keep private material out of shared workspaces.",
-    "source": "https://www.notion.com/pricing"
+    "source": "https://www.notion.com/pricing",
+    "historicalExample": "Organize your lecture notes.",
+    "historicalUse": "Organize notes and tasks",
+    "historicalArabic": "تنظيم الدراسة والمعرفة"
   },
   {
     "category": "Organize & Automate",
@@ -273,6 +333,237 @@
     "example": "Sketch a rule that would create a study reminder from a date, then test it manually first.",
     "access": "Optional exploration. Check account and plan limits. The live activity requires no connections.",
     "privacy": "Review permissions and keep private accounts and data out of practice workflows.",
-    "source": "https://zapier.com/pricing"
+    "source": "https://zapier.com/pricing",
+    "historicalExample": "Identify a task with a trigger and action.",
+    "historicalUse": "Automate repetitive tasks",
+    "historicalArabic": "أتمتة المهام المتكررة"
+  },
+  {
+    "id": "researchrabbit",
+    "name": "ResearchRabbit",
+    "category": "Research & Information Verification",
+    "url": "https://www.researchrabbit.ai",
+    "use": "Explore connected research papers",
+    "use_ar": "استكشاف الأبحاث المرتبطة",
+    "example": "Explore citation relationships.",
+    "access": "Sign in for collections. Seed recommendations reflect available records and citation links.",
+    "source": "https://www.researchrabbit.ai/",
+    "privacy": "Use seed papers from verified publisher records."
+  },
+  {
+    "id": "chatgpt-voice",
+    "name": "ChatGPT Voice",
+    "category": "Writing & Language Learning",
+    "url": "https://chatgpt.com",
+    "use": "Spoken conversation practice",
+    "use_ar": "التدريب على المحادثة",
+    "example": "Practice a short English introduction.",
+    "access": "Voice availability can vary by device and account. Check app permissions and keep a text alternative.",
+    "source": "https://help.openai.com/en/articles/8400625-voice-mode-faq",
+    "privacy": "Use a fictional introduction and remove identifying details."
+  },
+  {
+    "id": "gemini-live",
+    "name": "Gemini Live",
+    "category": "Writing & Language Learning",
+    "url": "https://gemini.google.com",
+    "use": "Interactive spoken assistance",
+    "use_ar": "المناقشة الصوتية",
+    "example": "Practice a short oral explanation.",
+    "access": "Check eligible device, account, language and region. Try ordinary Chat when Live is unavailable.",
+    "source": "https://support.google.com/gemini/answer/15274899",
+    "privacy": "Use a fictional study topic and share only authorized content."
+  },
+  {
+    "id": "ideogram",
+    "name": "Ideogram",
+    "category": "Presentations & Visual Content",
+    "url": "https://ideogram.ai",
+    "use": "Image generation",
+    "use_ar": "توليد الصور",
+    "example": "Generate a concept illustration.",
+    "access": "Sign-in, credits and plan terms apply. Review current terms before publication.",
+    "source": "https://docs.ideogram.ai/",
+    "privacy": "Illustrate a concept and check labels, attribution and accessibility."
+  },
+  {
+    "id": "chatgpt-agent",
+    "name": "ChatGPT Agent",
+    "category": "AI Agents & Automation",
+    "url": "https://chatgpt.com",
+    "use": "Multi-step tasks, where available",
+    "use_ar": "مهام متعددة الخطوات",
+    "example": "Plan a harmless task and approve only specific actions.",
+    "access": "Availability depends on plan and workspace settings. Tools require their own permissions.",
+    "source": "https://help.openai.com/en/articles/11752874-chatgpt-agent",
+    "privacy": "Draft an action using fictional inputs and review exact permissions before approval."
+  },
+  {
+    "id": "chatgpt-tasks",
+    "name": "ChatGPT Tasks",
+    "category": "AI Agents & Automation",
+    "url": "https://chatgpt.com",
+    "use": "Scheduled reminders, where available",
+    "use_ar": "المهام المجدولة والتذكيرات",
+    "example": "Set a test reminder if supported.",
+    "access": "Check eligibility, active-task limits, timing precision and notification settings.",
+    "source": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+    "privacy": "Open Scheduled and verify the saved reminder and actual run separately."
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "category": "AI Agents & Automation",
+    "url": "https://n8n.io",
+    "use": "Workflow automation",
+    "use_ar": "أتمتة سير العمل",
+    "example": "Sketch a trigger and action workflow.",
+    "access": "Hosted or self-hosted options have different setup requirements.",
+    "source": "https://docs.n8n.io/",
+    "privacy": "Sketch a trigger, approval and action with a fictional schedule."
+  },
+  {
+    "id": "make",
+    "name": "Make",
+    "category": "AI Agents & Automation",
+    "url": "https://www.make.com",
+    "use": "Connect tools and automate workflows",
+    "use_ar": "ربط الأدوات وأتمتة المهام",
+    "example": "Design a recurring note workflow.",
+    "access": "Connected apps require account permission. Check scenario and usage limits.",
+    "source": "https://www.make.com/en/help",
+    "privacy": "Dry-run a fictional note workflow before using any real account."
+  },
+  {
+    "id": "chatgpt-deep-research",
+    "name": "ChatGPT Deep Research",
+    "category": "AI Deep Research",
+    "url": "https://chatgpt.com",
+    "use": "Multi-source research reports, where available",
+    "use_ar": "البحث المتعمق",
+    "example": "Review a research plan and verify citations.",
+    "access": "Check plan, usage and sources available to your account.",
+    "source": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt",
+    "privacy": "Review the proposed plan and click through original citations."
+  },
+  {
+    "id": "gemini-deep-research",
+    "name": "Gemini Deep Research",
+    "category": "AI Deep Research",
+    "url": "https://gemini.google.com",
+    "use": "Multi-step research, where available",
+    "use_ar": "جمع وتحليل المعلومات",
+    "example": "Investigate a focused question.",
+    "access": "Sign in with an eligible account. Source options and limits vary.",
+    "source": "https://support.google.com/gemini/answer/15719111",
+    "privacy": "Review the proposed plan and select public or authorized sources."
+  },
+  {
+    "id": "perplexity-research",
+    "name": "Perplexity Research",
+    "category": "AI Deep Research",
+    "url": "https://www.perplexity.ai",
+    "use": "Multi-source research, where available",
+    "use_ar": "بحث متعدد المصادر",
+    "example": "Compare findings from multiple sources.",
+    "access": "Check the Research option and limits for your plan.",
+    "source": "https://www.perplexity.ai/help-center/en",
+    "privacy": "Compare original sources and record whether you could open each one."
+  },
+  {
+    "id": "github-copilot",
+    "name": "GitHub Copilot",
+    "category": "AI Coding & Development",
+    "url": "https://github.com/features/copilot",
+    "use": "Coding assistance",
+    "use_ar": "المساعدة في البرمجة",
+    "example": "Explain a short function.",
+    "access": "Check eligible account and supported editor or GitHub surface.",
+    "source": "https://docs.github.com/en/copilot",
+    "privacy": "Use a short course example you have permission to share."
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "category": "AI Coding & Development",
+    "url": "https://cursor.com",
+    "use": "AI-assisted development",
+    "use_ar": "تطوير البرمجيات",
+    "example": "Review a small code change.",
+    "access": "Installation and plan requirements vary. Review project and privacy settings.",
+    "source": "https://docs.cursor.com/",
+    "privacy": "Use a local practice project without secrets."
+  },
+  {
+    "id": "replit",
+    "name": "Replit",
+    "category": "AI Coding & Development",
+    "url": "https://replit.com",
+    "use": "Build applications",
+    "use_ar": "بناء التطبيقات",
+    "example": "Prototype a simple study tool.",
+    "access": "An account is needed for projects. Check what is public before sharing.",
+    "source": "https://docs.replit.com/",
+    "privacy": "Prototype with fictional data."
+  },
+  {
+    "id": "lovable",
+    "name": "Lovable",
+    "category": "AI Coding & Development",
+    "url": "https://lovable.dev",
+    "use": "Prompt-based web app building",
+    "use_ar": "إنشاء تطبيقات ويب بالتعليمات",
+    "example": "Prototype a flashcard page.",
+    "access": "Sign in and check credit and publication settings.",
+    "source": "https://docs.lovable.dev/",
+    "privacy": "Keep the practice project and credentials private."
+  },
+  {
+    "id": "bolt",
+    "name": "Bolt",
+    "category": "AI Coding & Development",
+    "url": "https://bolt.new",
+    "use": "Web application creation",
+    "use_ar": "بناء تطبيقات الويب",
+    "example": "Prototype a simple study timer.",
+    "access": "Check the account, supported browser and plan limits.",
+    "source": "https://support.bolt.new/",
+    "privacy": "Make a fictional study timer and test keyboard use."
+  },
+  {
+    "id": "cochrane",
+    "name": "Cochrane Library",
+    "category": "Research & Verify",
+    "url": "https://www.cochranelibrary.com/",
+    "source": "https://www.cochrane.org/evidence",
+    "use": "Find health intervention systematic reviews and trial records.",
+    "use_ar": "ابحث عن المراجعات المنهجية والأدلة الصحية",
+    "example": "Open a review, check its search date and inspect certainty for one outcome.",
+    "access": "Plain-language summaries are public. Library full-text access may depend on the item, country or institution.",
+    "privacy": "Record why a record was inaccessible and distinguish review and trial records."
+  },
+  {
+    "id": "connected-papers",
+    "name": "Connected Papers",
+    "category": "Research & Verify",
+    "url": "https://www.connectedpapers.com/",
+    "source": "https://www.connectedpapers.com/pricing",
+    "use": "Explore similarity graphs from a known paper.",
+    "use_ar": "استكشف خريطة الدراسات المشابهة انطلاقاً من ورقة موثقة",
+    "example": "Use a DOI from a verified paper, then check two graph neighbors at their original publishers.",
+    "access": "Free usage limits and paid tiers apply.",
+    "privacy": "Graph similarity supports discovery; it does not establish a direct citation or completeness."
+  },
+  {
+    "id": "gemini-scheduled-actions",
+    "name": "Gemini Scheduled Actions",
+    "category": "Organize & Automate",
+    "url": "https://gemini.google.com/",
+    "source": "https://support.google.com/gemini/answer/16316416",
+    "use": "Create and manage recurring actions on eligible Gemini chat accounts.",
+    "use_ar": "خطط لتذكير متكرر وتحقق من حفظه في إعدادات Gemini",
+    "example": "Verify the saved next run and pause the test reminder.",
+    "access": "Check eligible Google account, activity settings and rollout. Gemini task-mode schedules use a separate interface.",
+    "privacy": "Use a fictional study schedule and leave connected apps outside the workshop exercise."
   }
 ]

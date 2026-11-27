@@ -1,0 +1,470 @@
+[
+  {
+    "id": "01",
+    "name": "AI From Scratch",
+    "sections": [
+      1
+    ],
+    "mode": "Optional live demonstration / self-paced lab",
+    "minutes": 15,
+    "tools": [
+      [
+        "Teachable Machine",
+        "https://teachablemachine.withgoogle.com/"
+      ]
+    ],
+    "materials": [
+      "fruit-dataset.zip",
+      "pets-dataset.zip",
+      "model-test-log.md",
+      "original-prediction-practice.md",
+      "prediction-exercises.md"
+    ],
+    "objective": "Train and test an image classifier; distinguish training from inference.",
+    "steps": [
+      "Extract fruit-dataset.zip. Open Teachable Machine and choose Image Project, then Standard image model if offered.",
+      "Name the classes Apple and Banana. Upload the 20 matching photographs per class from train/. Reserve the six per class in test/ for held-out prediction.",
+      "Train the model with its default settings. If training is unavailable, work in pairs on a compatible browser or use the prediction exercise.",
+      "Use Preview / File input to test at least four held-out images individually. For the full fruit run test all 12. Record actual class, predicted class and the model score if shown.",
+      "Inspect errors and consider image backgrounds, lighting and varieties. Add varied new training examples if time permits. Reserve a fresh holdout for the final comparison if you tuned the model using prior errors.",
+      "Try the conditional temperature pattern, sentence completions, greetings analogy and approval comparison in the prediction worksheet."
+    ],
+    "prompts": [
+      [
+        "Sentence completion",
+        "Complete this sentence with one plausible next word: The student opened the book to ... . Now suggest two alternatives and explain how additional context changes your choice."
+      ]
+    ],
+    "deliverable": "A trained classifier and a test log containing at least four unseen images.",
+    "check": [
+      "Training and test files were kept separate.",
+      "At least four predictions were recorded.",
+      "I can explain why a confident prediction can still be wrong."
+    ],
+    "challenge": "Use a new photograph you have permission to use. Explain possible distribution shift. Optional four-class challenge: start a fresh project with Apple, Banana, Cat and Dog; train on 80 photos and test on the 24 held-out photos.",
+    "safety": "Use the approved authentic photograph archives and keep attribution with copies. The temperature and sentence examples are classroom simulations. A high model score can accompany an error.",
+    "level": "Extended learning",
+    "arabic": "تدريب نموذج تصنيف الصور واختباره وتسجيل أخطائه",
+    "workshop": "train-first-model"
+  },
+  {
+    "id": "02",
+    "name": "AI Personal Tutor",
+    "sections": [
+      2,
+      3,
+      4
+    ],
+    "mode": "Core live hands-on",
+    "minutes": 20,
+    "tools": [
+      [
+        "ChatGPT",
+        "https://chatgpt.com/"
+      ],
+      [
+        "Gemini",
+        "https://gemini.google.com/"
+      ]
+    ],
+    "materials": [
+      "active-recall-lecture.pdf"
+    ],
+    "objective": "Build and refine a prompt; use AI as an interactive tutor rather than an answer generator.",
+    "steps": [
+      "Open a fresh chat and enter the baseline prompt. Save the first response or its key weaknesses.",
+      "Use the improved prompt in a new chat on the same tool. Replace the topic and level as needed.",
+      "Compare responses for clarity, relevance, examples and instructions followed.",
+      "Answer two tutor questions yourself before asking for feedback.",
+      "Refine the prompt using the feedback instruction and verify one claim against your lecture."
+    ],
+    "prompts": [
+      [
+        "Baseline",
+        "Explain active recall."
+      ],
+      [
+        "Improved",
+        "Act as my university study tutor. I am a beginner. Explain active recall using the attached lecture and a practical example. Ask one question at a time, wait for my response, and explain my mistakes. Use simple language. If the lecture does not support a claim, label it as outside the lecture."
+      ],
+      [
+        "Refinement",
+        "Make the explanation shorter, give me a different example, and ask a question that requires applying the concept rather than repeating its definition."
+      ]
+    ],
+    "deliverable": "Two prompt versions, a comparison of their results, and two answered tutor questions.",
+    "check": [
+      "I wrote or adapted my own prompt.",
+      "I answered before seeing feedback.",
+      "I checked at least one claim in the lecture."
+    ],
+    "challenge": "Repeat using a topic from your own course; change the context and constraints yourself.",
+    "safety": "Use permitted learning material. Do not submit AI-generated assessed work as your own.",
+    "level": "Extended learning",
+    "arabic": "مدرس ذكاء اصطناعي شخصي ومقارنة التعليمات",
+    "workshop": "personal-tutor"
+  },
+  {
+    "id": "03",
+    "name": "Research & Fact-Checking",
+    "sections": [
+      3,
+      6
+    ],
+    "mode": "Core live hands-on",
+    "minutes": 20,
+    "tools": [
+      [
+        "Perplexity",
+        "https://www.perplexity.ai/"
+      ],
+      [
+        "Consensus",
+        "https://consensus.app/"
+      ],
+      [
+        "Google Scholar",
+        "https://scholar.google.com/"
+      ],
+      [
+        "PubMed",
+        "https://pubmed.ncbi.nlm.nih.gov/"
+      ]
+    ],
+    "materials": [
+      "sleep-research-worksheet.md",
+      "sleep-claim-exercise.md",
+      "prepared-research-brief.md",
+      "research-worksheet.md",
+      "fact-check-exercise.md"
+    ],
+    "objective": "Find research, verify a citation and distinguish association from causation.",
+    "steps": [
+      "Ask the research question using Perplexity or Consensus.",
+      "Choose one cited study; search its exact title in Google Scholar or PubMed.",
+      "Open the original paper or abstract. Record author, year, title, URL/DOI and study design if available.",
+      "Check whether the source actually supports the claim, including its population and limitations.",
+      "Complete the intentionally unreliable AI response exercise and write a cautious conclusion."
+    ],
+    "prompts": [
+      [
+        "Research query",
+        "What does published research say about the association between sleep deprivation and academic performance among university students? Provide traceable references, distinguish association from causation, and identify limitations. If you cannot verify a source, say so."
+      ],
+      [
+        "Check a claim",
+        "Using only the abstract or paper I provide, identify whether it supports this claim: [claim]. Quote or locate supporting evidence, note limitations, and do not infer causation without evidence."
+      ]
+    ],
+    "deliverable": "One completed research worksheet with one independently located source and a cautious conclusion.",
+    "check": [
+      "I opened the original source or abstract.",
+      "I checked whether it supports the claim.",
+      "I distinguished association from causation."
+    ],
+    "challenge": "Compare two independent studies, noting differences in populations and design.",
+    "safety": "This is an academic research task, not medical advice. Search tools can make errors or show incomplete sources.",
+    "level": "Extended learning",
+    "arabic": "البحث الأكاديمي والتحقق من الأدلة والمراجع",
+    "workshop": "research-verification"
+  },
+  {
+    "id": "04",
+    "name": "AI Study & Productivity",
+    "sections": [
+      3,
+      5
+    ],
+    "mode": "Core live hands-on",
+    "minutes": 25,
+    "tools": [
+      [
+        "Gemini Notebook (formerly NotebookLM)",
+        "https://notebook.google.com/"
+      ],
+      [
+        "ChatGPT",
+        "https://chatgpt.com/"
+      ]
+    ],
+    "materials": [
+      "active-recall-lecture.pdf",
+      "exam-schedule-scenario.txt",
+      "active-recall-lecture.txt"
+    ],
+    "objective": "Turn a lecture into a source-grounded study session, then plan a review.",
+    "steps": [
+      "Open Gemini Notebook, create a notebook, and upload active-recall-lecture.pdf. Select this source for the prompt below. The editable lecture text is an alternative.",
+      "Ask the source-grounded question. Open a citation and compare it with the lecture.",
+      "Generate a mind map if available; otherwise request a text outline. Generate flashcards or use the flashcard prompt below.",
+      "Attempt three quiz questions without seeing the answers; note mistakes.",
+      "Use your weak topics and the sample schedule to create a realistic review plan in your AI assistant."
+    ],
+    "prompts": [
+      [
+        "Source chat",
+        "Using only my uploaded lecture, explain the difference between active recall and spaced repetition. Cite the supporting passages and flag anything not covered."
+      ],
+      [
+        "Flashcards",
+        "Create five flashcards from this lecture. Each card must ask one question. Put answers separately so I can test myself."
+      ],
+      [
+        "Quiz",
+        "Ask me three application questions based only on the lecture, one at a time. Wait for my answers, then explain any mistakes with source references."
+      ],
+      [
+        "Review plan",
+        "Using my available time and these weak topics: [topics], build a realistic three-day review schedule with practice and breaks. Ask me if important information is missing."
+      ]
+    ],
+    "deliverable": "One source citation checked, three attempted quiz questions, and a personal review plan.",
+    "check": [
+      "I verified a citation.",
+      "I attempted questions before looking at answers.",
+      "My review plan fits my available time."
+    ],
+    "challenge": "Use a permitted lecture from your specialization and repeat the workflow without following the guide.",
+    "safety": "Do not upload patient records, private identifiers or restricted course materials.",
+    "level": "Extended learning",
+    "arabic": "المذاكرة والاسترجاع النشط والتكرار المتباعد",
+    "workshop": "study-productivity"
+  },
+  {
+    "id": "05",
+    "name": "AI Content Creation",
+    "sections": [
+      3,
+      4,
+      7
+    ],
+    "mode": "Self-paced / optional demonstration",
+    "minutes": 15,
+    "tools": [
+      [
+        "Gamma",
+        "https://gamma.app/"
+      ],
+      [
+        "Canva",
+        "https://www.canva.com/"
+      ],
+      [
+        "Napkin AI",
+        "https://www.napkin.ai/"
+      ],
+      [
+        "Grammarly",
+        "https://www.grammarly.com/"
+      ],
+      [
+        "QuillBot",
+        "https://quillbot.com/"
+      ]
+    ],
+    "materials": [
+      "active-recall-lecture.pdf",
+      "study-writing-sample.txt"
+    ],
+    "objective": "Transform a source into a clear visual or short presentation while retaining accuracy and attribution.",
+    "steps": [
+      "Read the lecture. Select ONE visual format: a three-slide presentation, an infographic, or a diagram.",
+      "Paste the visual prompt into Gamma, Canva or Napkin AI as appropriate; if the tool only accepts raw content, paste your own source-based outline.",
+      "Review every factual statement against the lecture; correct unsupported content.",
+      "Use Grammarly, QuillBot or a chat assistant to edit the supplied writing sample. Compare the revised meaning with the original.",
+      "Save your artifact as a file or screenshot. Add the lecture as a source and disclose AI use where required.",
+      "For a three-slide deck, make each slide answer one question. For an infographic, trace each claim and avoid invented numbers. For a process diagram, confirm each step and decision against the lecture."
+    ],
+    "prompts": [
+      [
+        "Visual content",
+        "Create a three-slide educational outline about active recall and spaced repetition for university students. Use only the supplied lecture. Include one example, concise text and a final source note. Do not add unsupported statistics."
+      ],
+      [
+        "Writing improvement",
+        "Correct grammar and improve clarity in the text below while preserving meaning. Explain the changes rather than rewriting unrelated ideas: [text]."
+      ]
+    ],
+    "deliverable": "One reviewed visual artifact and one corrected paragraph.",
+    "check": [
+      "I selected one format rather than trying every tool.",
+      "I checked claims against the source.",
+      "I preserved the meaning and attribution."
+    ],
+    "challenge": "Adapt the visual for your own course or audience.",
+    "safety": "Use authorized content and follow academic disclosure rules; AI images may contain errors.",
+    "level": "Extended learning",
+    "arabic": "إنشاء عروض ورسوم تعليمية والتحقق من المحتوى",
+    "workshop": null
+  },
+  {
+    "id": "06",
+    "name": "AI Agents & Automation",
+    "sections": [
+      1,
+      5,
+      8
+    ],
+    "mode": "Optional live demonstration / self-paced lab",
+    "minutes": 10,
+    "tools": [
+      [
+        "ChatGPT",
+        "https://chatgpt.com/"
+      ],
+      [
+        "Gemini",
+        "https://gemini.google.com/"
+      ]
+    ],
+    "materials": [
+      "exam-schedule-scenario.txt",
+      "sample-schedule.txt"
+    ],
+    "objective": "Distinguish planning, tool use, action and human review.",
+    "steps": [
+      "Use the sample schedule. Ask a chat assistant to plan a review, then label which actions are merely suggestions.",
+      "If your account provides an agent or scheduled task feature, ask for a plan for one harmless action, e.g. a study reminder.",
+      "Review the date, time, timezone, and permissions. Approve only the specific test action if you want it performed.",
+      "Verify the result in the tool interface; cancel the test reminder if no longer needed.",
+      "If the feature is unavailable, complete the same plan manually using your existing calendar; label this as a workflow simulation, not an executed AI agent action.",
+      "If you approved a supported task, distinguish the saved schedule from the run. Inspect the next occurrence, recurrence and notification settings, then check run history or the result separately.",
+      "Follow the scheduling guide to edit, pause, resume or cancel the test action."
+    ],
+    "prompts": [
+      [
+        "Agent task",
+        "Goal: help me prepare for an exam using the sample schedule. Propose a short plan and identify one reminder that could be scheduled. Do not access accounts, send messages or create anything until I approve the exact action. Tell me which tools you actually have."
+      ],
+      [
+        "Execution check",
+        "Report which actions were actually completed, what remains only a suggestion, and how I can verify or undo any action."
+      ]
+    ],
+    "deliverable": "A plan plus either a verified harmless action or a clearly labeled manual workflow simulation.",
+    "check": [
+      "I distinguished a suggestion from a completed action.",
+      "I reviewed permissions before approval.",
+      "I verified or simulated the result honestly."
+    ],
+    "challenge": "Identify one repetitive low-risk task in your routine and design an automation with an approval step.",
+    "safety": "No external account connections required. Never give an agent passwords or access to sensitive files. Feature availability varies.",
+    "level": "Advanced",
+    "arabic": "وكلاء الذكاء الاصطناعي والأتمتة والجدولة",
+    "workshop": "personal-assistant"
+  },
+  {
+    "id": "07",
+    "name": "AI Personal Assistant",
+    "sections": [
+      4,
+      5,
+      8
+    ],
+    "mode": "Self-paced / optional demonstration",
+    "minutes": 10,
+    "tools": [
+      [
+        "ChatGPT",
+        "https://chatgpt.com/"
+      ],
+      [
+        "Gemini",
+        "https://gemini.google.com/"
+      ]
+    ],
+    "materials": [
+      "exam-schedule-scenario.txt",
+      "sample-schedule.txt"
+    ],
+    "objective": "Create reusable instructions for a personal assistant and test them on a realistic day.",
+    "steps": [
+      "Choose a private chat and use fictional commitments or your own non-sensitive tasks.",
+      "Customize the assistant prompt with your field, priorities, available hours and communication preferences.",
+      "Ask it to plan tomorrow using the sample schedule, then introduce a changed deadline and review the revised plan.",
+      "Save the instructions locally for reuse. If your account supports project/custom instructions, optionally configure them.",
+      "Do not assume memory or automatic reminders are enabled. Use the assistant manually unless a scheduling feature is explicitly available."
+    ],
+    "prompts": [
+      [
+        "Assistant instructions",
+        "Act as my personal study and productivity assistant. My field: [field]. My priorities: [goals]. Available study time: [hours]. Help me prioritize tasks and prepare realistic daily plans with breaks. Ask about missing details, do not assume deadlines, review progress when I ask, and obtain explicit approval before any external action."
+      ],
+      [
+        "Change request",
+        "My schedule has changed: [change]. Update the plan, explain the tradeoffs, and show what should be postponed."
+      ]
+    ],
+    "deliverable": "Personalized assistant instructions and a revised daily plan.",
+    "check": [
+      "I tailored the instructions to my needs.",
+      "The plan fits my time.",
+      "I can reuse it without relying on automatic reminders."
+    ],
+    "challenge": "Run a manual daily review for three days and improve your instructions.",
+    "safety": "Avoid sensitive details; review memory and sharing settings before saving personal information.",
+    "level": "Extended learning",
+    "arabic": "مساعد دراسي شخصي للتخطيط وإعادة الجدولة",
+    "workshop": "personal-assistant"
+  },
+  {
+    "id": "08",
+    "name": "AI Deep Research",
+    "sections": [
+      3,
+      6,
+      7,
+      9
+    ],
+    "mode": "Self-paced / optional demonstration",
+    "minutes": 20,
+    "tools": [
+      [
+        "ChatGPT",
+        "https://chatgpt.com/"
+      ],
+      [
+        "Gemini",
+        "https://gemini.google.com/"
+      ],
+      [
+        "Perplexity",
+        "https://www.perplexity.ai/"
+      ]
+    ],
+    "materials": [
+      "research-worksheet.md"
+    ],
+    "objective": "Scope a multi-stage research task and evaluate the resulting report.",
+    "steps": [
+      "Select the research question below or adapt it to your field.",
+      "If your tool has a research mode available, ask for the research plan first. Review scope and source criteria before starting.",
+      "Record what the tool can access and set a search date and publication window. Identify the original evidence you expect to find and how you will handle abstract-only or inaccessible records.",
+      "If unavailable, use ordinary search with two or three independent queries and build a short report manually.",
+      "Review the output: identify the main claims, check at least two citations, and note uncertainty and evidence gaps.",
+      "Write a short conclusion in your own words and list what you verified.",
+      "Use the medical research worksheet to compare study designs, report contradictory evidence and identify one question the available evidence cannot settle."
+    ],
+    "prompts": [
+      [
+        "Research plan",
+        "Create a research plan about how AI is being used in nursing education. Include research questions, scope, evidence criteria, and limitations. Ask me to approve the plan before proceeding."
+      ],
+      [
+        "Research report",
+        "Using the approved plan, prepare a short evidence-based report on AI in nursing education. Cover applications, benefits, limitations, ethics and privacy. Prioritize primary research and reputable institutions, cite traceable sources, and distinguish evidence from speculation. If search is unavailable, say so and do not invent references."
+      ]
+    ],
+    "deliverable": "A research plan and short report with two independently checked citations.",
+    "check": [
+      "I reviewed the scope before research.",
+      "I independently checked two citations.",
+      "I identified an evidence gap or limitation."
+    ],
+    "challenge": "Adapt the research plan to another discipline and compare the evidence.",
+    "safety": "AI-generated reports are drafts, not peer-reviewed research. Follow academic integrity rules and verify original sources.",
+    "level": "Advanced",
+    "arabic": "البحث المتعمق وتقييم التقرير والتحقق من المراجع",
+    "workshop": null
+  }
+]

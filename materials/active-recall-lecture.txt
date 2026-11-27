@@ -1,0 +1,26 @@
+Active Recall & Spaced Repetition
+GET EdTech | Original workshop lecture, restored as editable text
+
+Learning objective
+Distinguish active recall from spaced repetition and build a short review routine.
+
+Active recall
+Attempt to retrieve information from memory before checking the answer. Read a definition, close your notes and explain the idea in your own words. Compare your explanation with the source and correct missing details.
+
+Spaced repetition
+Return to material across separated review sessions. Adjust the interval to the time available and how easily you can recall the idea. The schedule provides another chance to retrieve the material.
+
+Combine the two
+A student learns two concepts on Monday, attempts questions on Tuesday, then revisits mistakes on Thursday. Answering the questions is retrieval practice. The gaps between the sessions are spacing.
+
+Source-grounded study workflow
+1. Explain. Provide an authorized lecture, state your level and request a clear explanation of one concept supported by that lecture. Open the passage yourself.
+2. Practice. Ask for one question at a time. Attempt it before asking for feedback. Check the feedback against the source.
+3. Review. List the topics you struggled with and plan a later chance to retrieve them. Include breaks and time to correct errors.
+
+Practice questions
+1. How do active recall and spaced repetition differ?
+2. A student rereads notes without testing their memory. Which retrieval task could they add?
+3. An AI answer includes an idea absent from your lecture. What would you check before relying on it?
+
+Use only authorized learning materials. A citation is useful when the source exists and the passage supports the claim. Keep patient information, credentials and confidential material out of the exercise.

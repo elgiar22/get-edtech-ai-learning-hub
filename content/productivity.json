@@ -1,0 +1,52 @@
+{
+  "daily": [
+    {
+      "period": "Morning",
+      "action": "Review deadlines, select three priorities and make a realistic plan."
+    },
+    {
+      "period": "During the day",
+      "action": "Ask for help, study actively and adjust plans when commitments change."
+    },
+    {
+      "period": "Evening",
+      "action": "Review accomplishments, unfinished tasks and tomorrow’s priorities."
+    }
+  ],
+  "frameworks": [
+    {
+      "name": "SMART goals",
+      "description": "Define specific, measurable, achievable, relevant and time-bound goals."
+    },
+    {
+      "name": "Eisenhower matrix",
+      "description": "Do important/urgent tasks, schedule important/nonurgent tasks, delegate where appropriate, reduce distractions."
+    },
+    {
+      "name": "Time blocking",
+      "description": "Reserve time for tasks and breaks."
+    },
+    {
+      "name": "Pomodoro",
+      "description": "Alternate focused work and short breaks; adapt intervals."
+    },
+    {
+      "name": "Getting Things Done",
+      "description": "Capture tasks, clarify next actions, organize and review."
+    },
+    {
+      "name": "Weekly review",
+      "description": "Review completed work and adjust priorities."
+    }
+  ],
+  "prompt": "Act as my personal productivity assistant. My available time is [hours] per day. My goals are [goals]. My tasks and deadlines are [tasks]. My fixed commitments are [commitments]. Help me prioritize, create a realistic schedule with breaks, and review progress. Ask about missing details. Do not schedule or send anything without my approval.",
+  "challenge": [
+    "Build your personal AI assistant.",
+    "Organize all your tasks.",
+    "Create a realistic study schedule.",
+    "Use AI to learn a new concept.",
+    "Identify one task you can automate safely.",
+    "Review your weekly progress.",
+    "Improve your personal AI workflow."
+  ]
+}

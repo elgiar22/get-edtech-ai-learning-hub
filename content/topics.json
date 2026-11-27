@@ -1,0 +1,520 @@
+[
+  {
+    "id": "notebook",
+    "title": "Gemini Notebook",
+    "arabic": "المذاكرة باستخدام Gemini Notebook والمصادر المرفوعة",
+    "description": "Work from authorized lectures and textbook excerpts. Use Chat to question the sources and Studio to practice with generated study aids.",
+    "collection": "Gemini Notebook",
+    "level": "Extended learning",
+    "downloads": [
+      [
+        "materials/nursing-lecture-demo.txt",
+        "Respiratory physiology practice source (TXT)"
+      ],
+      [
+        "materials/active-recall-lecture.pdf",
+        "Active recall sample lecture (PDF)"
+      ],
+      [
+        "downloads/gemini-notebook-prompts.md",
+        "Editable prompt collection"
+      ]
+    ],
+    "sections": [
+      {
+        "id": "set-up",
+        "title": "Start with a permitted source",
+        "intro": "Google renamed NotebookLM to Gemini Notebook. Use only materials you have permission to upload and keep clinical records out of the notebook.",
+        "steps": [
+          "Open the standalone web app. Create a notebook, name it by course and topic, then add the respiratory physiology teaching file or another authorized source. Check that headings, important figures and page locations are present. If upload is unavailable, paste authorized text.",
+          "Select the relevant source or sources before asking in Chat. For this exercise keep any web discovery or unrelated notes outside the selected set. Specify the learning goal and language. Try the lecture tutor prompt and compare its objectives with the source.",
+          "Click a citation and read the surrounding passage. Check whether the same scope and wording support the answer. Ask what the selected sources cannot establish."
+        ],
+        "links": [
+          [
+            "Open Gemini Notebook",
+            "https://notebook.google.com/"
+          ],
+          [
+            "Google product naming",
+            "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/"
+          ],
+          [
+            "Use Chat",
+            "https://support.google.com/gemininotebook/answer/16179559?hl=en"
+          ]
+        ],
+        "prompts": [
+          "nb-lecture-tutor",
+          "nb-objectives",
+          "nb-missing-info"
+        ]
+      },
+      {
+        "id": "understand",
+        "title": "Understand and compare the material",
+        "intro": "Use Chat for a conversation you can steer. A citation can help locate a passage; you still need to judge its fit.",
+        "steps": [
+          "Ask for a beginner explanation of ventilation and diffusion using the practice lecture. Record the English and Arabic terms. Reopen the source before accepting a translation; label course-specific terminology.",
+          "Ask about one term at a time, then attempt an explanation in your own words. Check that the analogy has a limit. For this source, ventilation moves air and gas exchange involves diffusion across a membrane.",
+          "When you add an authorized chapter, compare the sources independently. Check editions, definitions and conditions before claiming a contradiction. Use a gap table for unanswered questions.",
+          "Rebuild one definition or small table yourself. Compare units, row labels and footnotes with the original before using any generated table."
+        ],
+        "links": [
+          [
+            "OpenStax gas exchange reference",
+            "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange"
+          ]
+        ],
+        "prompts": [
+          "nb-difficult-concept",
+          "nb-glossary",
+          "nb-compare-chapters",
+          "nb-contradictions",
+          "nb-tables",
+          "nb-citations"
+        ]
+      },
+      {
+        "id": "studio",
+        "title": "Generate Studio study aids",
+        "intro": "Studio generates artifacts from selected sources. Use Chat for instructions that ask for an exact written format, a source audit, or feedback one question at a time. These controls are documented by Google and vary by device, account and edit access.",
+        "steps": [
+          "Open Flashcards or Quizzes in Studio. If the customize control is available, select it and enter the short Studio brief from the relevant prompt below. Choose the available source, difficulty and quantity options. If you need a fixed number, a separate cited answer key or a printable front-and-back table, use the Chat instructions.",
+          "Answer from memory before flipping a card or viewing quiz feedback. Open the matching source for any uncertain answer. Track misses and check whether a generated distractor creates ambiguity.",
+          "Open or generate a Mind Map where offered. Check two parent-child relationships in the lecture. Use a text outline if Mind Map generation is unavailable.",
+          "In Studio, select Audio Overview to generate it. Where customization is offered, choose the available format, language and length options and paste the short Studio focus brief. Pause after each idea and recall it unaided. Use Chat separately to prepare written listening questions and trace an audio claim to a source passage.",
+          "If an artifact or its controls are unavailable, use Chat for a text outline, printable flashcards, a text quiz or a written overview. You can also write the questions or cards yourself and check them against the selected lecture."
+        ],
+        "links": [
+          [
+            "Studio Flashcards and Quizzes",
+            "https://support.google.com/gemininotebook/answer/16958963?hl=en"
+          ],
+          [
+            "Studio Audio Overview",
+            "https://support.google.com/gemininotebook/answer/16212820?hl=en"
+          ],
+          [
+            "Studio and accessibility options",
+            "https://support.google.com/gemininotebook/"
+          ],
+          [
+            "Mobile limitations",
+            "https://support.google.com/gemininotebook/answer/16296687?hl=en"
+          ]
+        ],
+        "prompts": [
+          "nb-flashcards",
+          "nb-mcqs",
+          "nb-mind-map",
+          "nb-audio"
+        ]
+      },
+      {
+        "id": "test-revise",
+        "title": "Test, explain, and revise",
+        "intro": "Use your own attempts before feedback. These fictional classroom examples practice concepts and reasoning.",
+        "steps": [
+          "Use a short-answer question about the difference between ventilation and diffusion. Give your own answer before requesting the key. Try a fictional case that changes one factor while keeping the question educational.",
+          "Do a timed mock test with a separate key. Verify any disputed item in the source. Use the oral examiner prompt to practice one answer at a time.",
+          "Classify your mistakes, then plan a short retrieval session tomorrow and another later if feasible. Change the gap after seeing your recall. Reopen the evidence for each correction."
+        ],
+        "links": [],
+        "prompts": [
+          "nb-cases",
+          "nb-mock-exam",
+          "nb-oral",
+          "nb-knowledge-gaps",
+          "nb-revision-plan",
+          "nb-spacing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "research",
+    "title": "Medical & Nursing Research",
+    "arabic": "البحث الطبي والتمريضي: سؤال البحث، PubMed، تقييم الدراسات والتحقق من المراجع",
+    "description": "Turn a course question into a reproducible search and a cautious evidence brief. Practice with original nursing education sources and an explicitly illustrative statistics example.",
+    "collection": "Medical & nursing research",
+    "level": "Advanced",
+    "downloads": [
+      [
+        "materials/nursing-evidence-worked-example.md",
+        "Worked example and search strategy (Markdown)"
+      ],
+      [
+        "materials/nursing-research-worksheet.md",
+        "Editable evidence worksheet (Markdown)"
+      ],
+      [
+        "downloads/medical-nursing-prompts.md",
+        "Editable prompt collection"
+      ]
+    ],
+    "sections": [
+      {
+        "id": "question",
+        "title": "Frame the question and decide what counts",
+        "intro": "Worked case: simulation in prelicensure nursing education. Use this guided example for a proposal or practice evidence brief.",
+        "steps": [
+          "P: prelicensure nursing students. I: a structured simulation-based educational program. C: conventional instruction or clinical education as defined in each trial. O: objectively assessed performance or knowledge; track self-confidence separately. T: intervention end for the primary question, with later outcomes reported separately.",
+          "Ask: Among prelicensure nursing students, how does simulation-based education compared with conventional instruction or clinical education affect objectively measured learning at the end of the intervention?",
+          "Include peer-reviewed comparative studies on prelicensure nursing students with a separable cohort and objective outcome. Flag mixed populations without separable results, descriptive articles and non-education exposures. Keep relevant reviews and guidance as context.",
+          "A broad comparator helps discover evidence. Record conventional classroom teaching and supervised clinical placement as separate comparator types before synthesis."
+        ],
+        "links": [
+          [
+            "PubMed search guide",
+            "https://pubmed.ncbi.nlm.nih.gov/help/"
+          ]
+        ],
+        "prompts": [
+          "med-picot",
+          "med-eligibility",
+          "med-feasibility"
+        ]
+      },
+      {
+        "id": "query",
+        "title": "Build and test the PubMed search",
+        "intro": "The teaching publication window is 2014–2024 inclusive. On 2026-11-28, NLM E-utilities returned 3,016 PubMed records for the displayed broad query and confirmed PMID 39360862 in a targeted check. The public web page challenged the automated client. Run and log your own query; indexing and counts can change.",
+        "steps": [
+          "Check the controlled terms in NLM MeSH. OR joins synonyms and related headings in each concept block; AND joins the nursing population and simulation blocks. Title/Abstract terms improve coverage of differently indexed records.",
+          "Run the query in PubMed, open Advanced Search Details and inspect translation and warnings. Record publication period, exact query and access. Try the two seed records by PMID or DOI if they are missing; note any query amendment.",
+          "Search a suitable review collection and use citation chaining from verified papers when appropriate. Apply each database’s own syntax. Save the search log separately from results exported for screening.",
+          "The broad pilot count is a search result, not an eligible study count. Record the narrower query or exclusions you would apply before screening, and document any changes."
+        ],
+        "links": [
+          [
+            "Run query in PubMed",
+            "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Students%2C+Nursing%22%5BMeSH+Terms%5D+OR+%22nursing+student%22%5BTitle%2FAbstract%5D+OR+%22nursing+students%22%5BTitle%2FAbstract%5D%29+AND+%28%22Simulation+Training%22%5BMeSH+Terms%5D+OR+%22High+Fidelity+Simulation+Training%22%5BMeSH+Terms%5D+OR+simulat%2A%5BTitle%2FAbstract%5D%29+AND+2014%2F01%2F01%3A2024%2F12%2F31%5BDate+-+Publication%5D"
+          ],
+          [
+            "Students, Nursing MeSH",
+            "https://www.ncbi.nlm.nih.gov/mesh/D013338"
+          ],
+          [
+            "High Fidelity Simulation Training MeSH",
+            "https://www.ncbi.nlm.nih.gov/mesh/2016340"
+          ]
+        ],
+        "prompts": [
+          "med-boolean",
+          "med-mesh",
+          "med-strategy"
+        ],
+        "code": "(\"Students, Nursing\"[MeSH Terms] OR \"nursing student\"[Title/Abstract] OR \"nursing students\"[Title/Abstract])\nAND (\"Simulation Training\"[MeSH Terms] OR \"High Fidelity Simulation Training\"[MeSH Terms] OR simulat*[Title/Abstract])\nAND 2014/01/01:2024/12/31[Date - Publication]"
+      },
+      {
+        "id": "select",
+        "title": "Select and extract two real records",
+        "intro": "These two verified records were chosen to teach screening and extraction. The PubMed seed was confirmed by re-running its identifier within the pilot query. The NCSBN trial was located independently through its original report.",
+        "steps": [
+          "Peng and Wu (2024), PMID 39360862, DOI 10.1097/JNR.0000000000000631. Randomized single-blind study, 84 students, 41 telesimulation and 43 in-person traditional teaching. The abstract reports pre/post assessment and improvements on selected learning and confidence outcomes. Use the abstract-only extraction example without inferring unreported magnitude or timing.",
+          "Hayden and colleagues (2014), DOI 10.1016/S2155-8256(15)30062-4. Randomized longitudinal three-arm study at ten US prelicensure nursing programs. The groups used standard clinical education (up to 10% simulation), 25% replacement, or 50% replacement. 666 students completed requirements at graduation. The original report presents outcomes for clinical competency, knowledge and licensure and follow-up. Copy the outcome-specific denominator before recording an estimate.",
+          "Log why these two records can be discussed in one review while having distinct intervention and comparator definitions. For a fictional eligibility edge case, place an abstract with an unspecified comparator in “unclear” and request full text. Exclude a simulator usability study with no eligible learning outcome under the predeclared criterion.",
+          "Check titles, author order, year, DOI/PMID and publication venue from the original records before citing. Prefer the DOI or publisher/biomedical index permalink over a generated citation."
+        ],
+        "links": [
+          [
+            "Peng and Wu original abstract",
+            "https://pubmed.ncbi.nlm.nih.gov/39360862/"
+          ],
+          [
+            "Peng and Wu DOI",
+            "https://doi.org/10.1097/JNR.0000000000000631"
+          ],
+          [
+            "Hayden et al. original report",
+            "https://www.ncsbn.org/public-files/JNR_Simulation_Supplement.pdf"
+          ],
+          [
+            "Hayden et al. DOI",
+            "https://doi.org/10.1016/S2155-8256(15)30062-4"
+          ]
+        ],
+        "prompts": [
+          "med-screen",
+          "med-extract",
+          "med-references"
+        ]
+      },
+      {
+        "id": "interpret",
+        "title": "Appraise and interpret the numbers",
+        "intro": "Use the original report or protocol for a full appraisal. These classroom notes are provisional.",
+        "steps": [
+          "Compare random allocation with random sampling. For randomized studies consider allocation concealment, deviations from assigned interventions, missing results, outcome measurement and selective reporting. In the telesimulation abstract check who was blinded and whether the answer requires full text. For the curriculum study verify participant flow and the outcome-specific denominator.",
+          "Illustrative statistics exercise, not a study result: group A minus group B is +3 points on a 0–100 assessment, 95% confidence interval −1 to +7 points. The data under the model are compatible with a small decrease through a modest increase. The interval includes zero; this does not demonstrate equivalence. Discuss meaningful change and check whether the estimate is adjusted.",
+          "A sample size or p value alone does not tell you practical importance. Verify direction, comparator, scale, time point, confidence interval or other uncertainty, assumptions and missing data. Record funding and competing interests when available and look for protocol changes."
+        ],
+        "links": [
+          [
+            "Cochrane Handbook",
+            "https://www.cochrane.org/handbook"
+          ],
+          [
+            "RoB 2 guidance",
+            "https://www.riskofbias.info/welcome/rob-2-0-tool"
+          ]
+        ],
+        "prompts": [
+          "med-methodology",
+          "med-appraise",
+          "med-bias",
+          "med-stats"
+        ]
+      },
+      {
+        "id": "synthesize",
+        "title": "Synthesize and write a cautious conclusion",
+        "intro": "Use a narrative comparison where interventions, outcomes and timepoints meaningfully differ.",
+        "steps": [
+          "The single-program telesimulation trial compares a particular online teaching package with traditional instruction. The multi-program NCSBN study compares differing proportions of simulation in a curriculum. Do not combine the estimates into one number or attribute differences to a single component.",
+          "Suggested conclusion: These studies illustrate different ways of studying simulation in prelicensure education. Results refer to the tested programs and outcomes; they do not establish a general benefit across all simulation formats or settings. A focused follow-up could compare measures of retained performance at a common follow-up time.",
+          "Keep a short evidence brief with one paragraph of agreement, one on differences, one on uncertainty and a targeted question. For a proposal, turn the evidence gap into a feasible study design and seek supervisor approval. For a formal review, use an independently reviewed protocol and reproducible methods."
+        ],
+        "links": [
+          [
+            "PRISMA guidance",
+            "https://www.prisma-statement.org/"
+          ],
+          [
+            "WHO health-research ethics and oversight",
+            "https://www.who.int/publications/i/item/9789240124073"
+          ]
+        ],
+        "prompts": [
+          "med-compare",
+          "med-certainty",
+          "med-gaps",
+          "med-conclusion",
+          "med-proposal"
+        ]
+      },
+      {
+        "id": "tools",
+        "title": "Choose the right research tool",
+        "intro": "Open and verify the original evidence even when a discovery tool supplies a summary.",
+        "steps": [
+          "PubMed is a free biomedical index; records may link to full text. Google Scholar is a broad discovery index and publisher access varies. Cochrane Library offers reviews and trial records; its public summaries and institutional access differ. Semantic Scholar is another discovery index with optional library features.",
+          "Perplexity offers web discovery and linked sources. Consensus and Elicit can help discover or compare relevant literature, subject to index coverage and plan limits. Record actual access and open originals. ResearchRabbit and Connected Papers use seed records for discovery; a graph is not exhaustive.",
+          "Gemini Notebook can interrogate authorized uploaded sources. ChatGPT, Gemini and Perplexity research modes can draft a synthesis on sources they can access. Record the tool, date, sources and whether you personally verified each pivotal claim. Check signs of institution-only access and use public alternatives."
+        ],
+        "links": [
+          [
+            "Research and verification toolkit",
+            "#tools?category=Research%20%26%20Verify"
+          ],
+          [
+            "Cochrane evidence",
+            "https://www.cochrane.org/evidence"
+          ]
+        ],
+        "prompts": [
+          "med-review-plan",
+          "med-protocol",
+          "med-fictional-case"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "assistant",
+    "title": "Personal Assistant & Automation",
+    "arabic": "مساعد دراسي، تنظيم الوقت، الجدولة والأتمتة، ومتابعة أبحاث التمريض",
+    "description": "Plan academic work, verify a real reminder if a provider supports it, and monitor research with a transparent search log.",
+    "collection": "Personal assistant & automation",
+    "level": "Extended learning",
+    "downloads": [
+      [
+        "materials/exam-schedule-scenario.txt",
+        "Fictional exam schedule (TXT)"
+      ],
+      [
+        "materials/automation-checklist.md",
+        "Schedule and run checklist (Markdown)"
+      ],
+      [
+        "downloads/assistant-automation-guide.md",
+        "Editable assistant and automation guide"
+      ]
+    ],
+    "sections": [
+      {
+        "id": "roles",
+        "title": "Understand assistants, agents, and automations",
+        "intro": "Start with a small job you can check, such as a private reminder using fictional content.",
+        "steps": [
+          "A chatbot responds in conversation. A personal assistant uses instructions and available context to organize ongoing work. An AI agent may select and use permitted tools across steps. Agentic AI describes systems that pursue goals in steps with some autonomy. Multi-agent systems involve multiple agents coordinating roles or outputs.",
+          "Automation runs defined actions when a trigger occurs. A scheduled task has a time trigger, which can be one-time or recurring. A calendar notification reminds you to do work. A recurring AI run may do work within the provider’s available permissions and limits.",
+          "Record five distinct statuses: drafted, explicitly approved, saved and verified, completed with run evidence, or failed with a reason. Pause future runs or delete a test when finished. Inspect any already-running action separately."
+        ],
+        "links": [],
+        "prompts": [
+          "original-35",
+          "original-56",
+          "plan-daily-reminder"
+        ]
+      },
+      {
+        "id": "planning",
+        "title": "Plan the semester, week, and exam",
+        "intro": "Start with the official syllabus and estimate study blocks around fixed commitments.",
+        "steps": [
+          "Work backward from the exam and deadlines. Each week choose a small number of priorities, independent practice and a buffer. Use the restored framework guide to select SMART goals, time blocking or a weekly review.",
+          "Use the fictional exam timetable to plan three study blocks and one spaced reminder. State the exact local start, IANA timezone Africa/Cairo, recurrence or end date, notification channel, and manual fallback.",
+          "Change one deadline after planning. Keep confirmed obligations, record what moves and check the next review. For a research project, plan milestones and supervisor decisions separately from confirmed agreements."
+        ],
+        "links": [],
+        "prompts": [
+          "plan-semester",
+          "plan-weekly",
+          "plan-exam",
+          "plan-spacing-reminder",
+          "plan-missed",
+          "plan-supervisor"
+        ]
+      },
+      {
+        "id": "chatgpt",
+        "title": "ChatGPT Scheduled Tasks walkthrough",
+        "intro": "Account plans and workspace settings govern access, scheduling precision, limits and notifications. Check the visible feature and help page for your account.",
+        "steps": [
+          "Draft a harmless reminder with [exact date], [local time], Africa/Cairo, recurrence and notification expectations. Use this prompt to review the draft first. Approve only the exact text and schedule you want to try.",
+          "After approval, use the provider’s Scheduled interface or supported chat controls to create the task. Verify it appears with the expected next occurrence and time zone. Confirm notification settings and device permissions. For mobile push notifications, the official guide says to create a task in a supported mobile app and grant notification permission if prompted.",
+          "Open the saved task to edit the text or date. Check the saved next occurrence after editing. Pause it when you want later runs suspended, resume when appropriate, or delete the test task to cancel it.",
+          "Use a near-term test to check run history and delivery independently. If creation or delivery fails, record the visible reason and use the manual option. Let the provider display what was actually saved or run."
+        ],
+        "links": [
+          [
+            "Official ChatGPT Scheduled Tasks help",
+            "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt"
+          ],
+          [
+            "ChatGPT Scheduled page",
+            "https://chatgpt.com/schedules"
+          ]
+        ],
+        "prompts": [
+          "plan-daily-reminder",
+          "plan-deadline"
+        ]
+      },
+      {
+        "id": "gemini",
+        "title": "Gemini Scheduled Actions walkthrough",
+        "intro": "Gemini documents schedules in chat and a distinct task mode. Eligibility, account settings and device controls differ. The instructions below follow the official guide and use a harmless test action.",
+        "steps": [
+          "In Gemini chat, check eligibility and whether History is on. Set an exact local date, time, time zone, recurrence and fictional reminder text. Review the draft and approve only the harmless test action you intend to create.",
+          "On the web, open Scheduled from the sidebar after creation. Confirm the saved instructions, time and recurrence. On mobile, check for Scheduled in the app menu and review its notification settings.",
+          "On the web Scheduled page, open the schedule, edit its details and select Save. Use More for Pause, Resume or Delete. Reopen the record after any change and check the actual output or notification separately.",
+          "For Gemini task mode, follow the separate task-mode documentation. If the documented controls are absent or you need a manual alternative, use a phone or calendar."
+        ],
+        "links": [
+          [
+            "Gemini chat scheduled actions",
+            "https://support.google.com/gemini/answer/16316416?hl=en"
+          ],
+          [
+            "Gemini task mode schedules",
+            "https://support.google.com/gemini/answer/17094710?hl=en"
+          ]
+        ],
+        "prompts": [
+          "plan-daily-reminder",
+          "plan-spacing-reminder"
+        ]
+      },
+      {
+        "id": "monitor",
+        "title": "Monitor nursing literature safely",
+        "intro": "Begin with a verified search or one manual run before duplicating a recurring schedule.",
+        "steps": [
+          "Write a narrow search covering the same population and topic each week. Set first run and recurrence, e.g. weekly Friday 17:00 Africa/Cairo. Deduplicate by DOI/PMID or normalized title and distinguish newly published, newly indexed and previously seen records.",
+          "Record the search date, exact query, actual databases and inaccessible sources. Summarize original studies with design, outcome, limitations and verified links. Report zero new items if applicable. Use one useful follow-up question.",
+          "If the AI provider cannot access the needed database, sign into My NCBI and use Create alert on a verified PubMed query. Reopen saved settings and check alert frequency, email, and next result. Synthesize manually from actual alerts. A missed run gets a visible failure record and a manual catch-up.",
+          "For a local alternative, create a repeating phone or calendar reminder and verify it in day/week view. Set notification permissions. Edit the intended occurrence or whole series; use pause where offered or delete the series to cancel."
+        ],
+        "links": [
+          [
+            "PubMed Create Alert and search help",
+            "https://pubmed.ncbi.nlm.nih.gov/help/#create-an-email-alert-for-a-search"
+          ]
+        ],
+        "prompts": [
+          "plan-literature-monitor",
+          "plan-research-digest",
+          "plan-weekly-review"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deep-research",
+    "title": "AI Deep Research",
+    "arabic": "البحث المتعمق والمقارنة بين المصادر والتحقق من الاقتباسات والفجوات",
+    "description": "Scope a long-running research task, inspect the proposed plan, then verify the report against original evidence.",
+    "collection": "Deep Research",
+    "level": "Advanced",
+    "downloads": [
+      [
+        "materials/nursing-research-worksheet.md",
+        "Research verification worksheet"
+      ],
+      [
+        "materials/prepared-research-brief.md",
+        "Prepared research brief"
+      ],
+      [
+        "downloads/deep-research-prompts.md",
+        "Editable Deep Research prompts"
+      ]
+    ],
+    "sections": [
+      {
+        "id": "plan",
+        "title": "Approve the scope before starting",
+        "intro": "A well-defined scope helps you decide what evidence to check and when a shorter search would be useful.",
+        "steps": [
+          "Write a neutral question, population, outcomes, timeframe, publication dates and report audience. Identify original research and appropriate reviews or guidance. Verify what the feature and account can actually access.",
+          "Open Deep Research in ChatGPT or Gemini where available. Read the proposed plan. Correct broad synonyms, unavailable databases, irrelevance to the target population, unsupported access assumptions and missing exclusion criteria. Select authorized or public sources.",
+          "Approve the plan after checking the details. If research mode is unavailable, use two or three independent manual searches and log their exact queries, dates and results."
+        ],
+        "links": [
+          [
+            "ChatGPT Deep Research",
+            "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt"
+          ],
+          [
+            "Gemini Deep Research",
+            "https://support.google.com/gemini/answer/15719111?hl=en"
+          ]
+        ],
+        "prompts": [
+          "med-deep-nursing-education",
+          "med-deep-medical-education"
+        ]
+      },
+      {
+        "id": "verify",
+        "title": "Audit the report and revise its conclusion",
+        "intro": "A polished report may still misstate original findings. Check evidence before reusing any claim.",
+        "steps": [
+          "Classify cited sources as primary study, secondary review, guideline, commentary or another source type. Open two important original citations, match title and authors, then trace claim, sample, design, timepoint and access type.",
+          "Compare studies on the same outcome and keep different interventions and measures separate. Record disagreement and possible explanations as hypotheses. If one source is unavailable, label it and avoid relying on its unverified details.",
+          "Write a two-sentence conclusion that reflects the study scope. Note one research gap and a transformed follow-up question. Review a second discipline using the same verification steps if you have time."
+        ],
+        "links": [],
+        "prompts": [
+          "med-deep-learning-outcomes",
+          "med-deep-patient-safety",
+          "med-deep-responsible-ai",
+          "med-deep-hallucinations"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+Respiratory Physiology | A source-grounded study exercise
+GET EdTech | Teaching notes for nursing and health-science students
+Purpose: Distinguish ventilation, diffusion and perfusion in a classroom model.
+
+Section A. Key terms
+Pulmonary ventilation is the movement of air into and out of the lungs.
+Diffusion is net movement down a gradient. At the alveolar-capillary interface, gases move along their own partial pressure gradients.
+Perfusion means blood flow through a tissue. In this exercise it refers to blood flowing through pulmonary capillaries.
+
+Section B. Relationships
+Ventilation supplies air to alveoli. Capillary blood flows past the gas-exchange surface. Gas exchange involves diffusion across that surface. Ventilation, perfusion and diffusion are different parts of the overall process.
+In a classroom comparison, consider two otherwise identical membranes with different thickness. A thicker barrier generally reduces diffusion rate when other factors stay fixed. The example does not specify a person, threshold, diagnosis or intervention.
+
+Section C. Practice questions
+1. Which term refers to the movement of air, and which refers to blood flow?
+2. In a classroom model, why is moving air toward a surface only one part of gas exchange?
+3. Which factor is varied in the membrane comparison? Which factors should remain fixed?
+
+Further reading
+OpenStax, Anatomy and Physiology 2e, 22.4 Gas Exchange
+https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange
