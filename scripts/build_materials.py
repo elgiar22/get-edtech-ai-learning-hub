@@ -16,7 +16,10 @@ ROOT = Path(__file__).resolve().parents[1]
 MATERIALS = ROOT / 'materials'
 DOWNLOADS = ROOT / 'downloads'
 PACK = 'GET_EdTech_AI_Student_Starter_Pack'
-FRUIT_DATASET_SHA256 = '00aea41170ab80e103d81921d0179ac1d885f133efe36eee59a2fb7209b26bd4'
+DATASET_SHA256 = {
+    'fruit-dataset.zip': '00aea41170ab80e103d81921d0179ac1d885f133efe36eee59a2fb7209b26bd4',
+    'pets-dataset.zip': '4736688898a81cc17479d17df13f517bdbfd6e31533e749f78e1cc212947ffe4',
+}
 HUB = 'https://get-edtech-ai-learning-hub.vercel.app/'
 STYLES = getSampleStyleSheet()
 INK = colors.HexColor('#182437')
@@ -124,6 +127,12 @@ def make_starter_pdf(labs, session):
             paragraph('If you need an alternative', 'PackHeading'),
             paragraph(' '.join(lab['help'][:2]) if lab['id'] == 'train-first-model' else lab['help'][0]),
         ])
+        if lab['id'] == 'train-first-model':
+            elements.extend([
+                paragraph('Optional image projects', 'PackHeading'),
+                paragraph('Find pets-dataset.zip in the Starter Pack ZIP.'),
+                bullets(lab['practice'][:2]),
+            ])
         if lab.get('exercise'):
             elements.append(paragraph('Open fact-check-exercise.md in the ZIP for the citation practice and reveal.'))
     pdf(DOWNLOADS / f'{PACK}.pdf', 'GET EdTech AI Student Starter Pack', elements)
@@ -157,7 +166,7 @@ def zip_entry(archive, name, data):
     archive.writestr(ZipInfo(name), data, compress_type=ZIP_DEFLATED, compresslevel=9)
 
 
-def make_zip(labs, prompts, roadmaps, fruit_dataset):
+def make_zip(labs, prompts, roadmaps, datasets):
     names = ['ai-for-learning.txt', 'sample-lecture.pdf', 'prediction-exercises.md',
              'research-worksheet.md', 'fact-check-exercise.md', 'prepared-research-brief.md',
              'sample-schedule.txt', 'writing-sample.txt']
@@ -170,7 +179,8 @@ def make_zip(labs, prompts, roadmaps, fruit_dataset):
         zip_entry(archive, f'{PACK}.pdf', (DOWNLOADS / f'{PACK}.pdf').read_bytes())
         for i, lab in enumerate(labs, 1):
             zip_entry(archive, f'workbook/lab-{i:02d}.md', lab_notes(lab, i))
-        zip_entry(archive, 'materials/fruit-dataset.zip', fruit_dataset)
+        for name, data in datasets.items():
+            zip_entry(archive, f'materials/{name}', data)
         for name in names:
             zip_entry(archive, f'materials/{name}', (MATERIALS / name).read_bytes())
         prompt_sections = [f"## {p['title']}\n\n{p['when']}\n\n{p['prompt']}\n\nExpected: {p['result']}"
@@ -182,10 +192,13 @@ def make_zip(labs, prompts, roadmaps, fruit_dataset):
 
 
 if __name__ == '__main__':
-    fruit_dataset = (MATERIALS / 'fruit-dataset.zip').read_bytes()
-    if sha256(fruit_dataset).hexdigest() != FRUIT_DATASET_SHA256:
-        raise SystemExit('materials/fruit-dataset.zip must match the approved Lab 01 photo archive.')
+    datasets = {}
+    for name, expected_hash in DATASET_SHA256.items():
+        data = (MATERIALS / name).read_bytes()
+        if sha256(data).hexdigest() != expected_hash:
+            raise SystemExit(f'materials/{name} must match the approved Lab 01 photo archive.')
+        datasets[name] = data
     labs = content('labs')
     make_guide()
     make_starter_pdf(labs, content('session'))
-    make_zip(labs, content('prompts'), content('roadmaps'), fruit_dataset)
+    make_zip(labs, content('prompts'), content('roadmaps'), datasets)

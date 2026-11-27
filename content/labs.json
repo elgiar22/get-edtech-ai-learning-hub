@@ -11,7 +11,7 @@
       "Distinguish training the model from using it to make a prediction.",
       "Explain one reason a model can be confidently wrong."
     ],
-    "need": "Follow the instructor on any device. To train your own model, use a laptop or desktop browser. Download and unzip the 52 real fruit photographs sourced through Google Open Images V7. See sources.csv in the ZIP for photographer credits and CC BY 2.0 license links.",
+    "need": "Follow the instructor on any device. To train your own model, use a laptop or desktop browser. For the instructor demo, download and unzip the Fruits Dataset. It contains 52 real fruit photographs sourced through Google Open Images V7. See sources.csv in the ZIP for photographer credits and CC BY 2.0 license links.",
     "tools": [
       [
         "Google Teachable Machine",
@@ -21,7 +21,7 @@
     "materials": [
       [
         "materials/fruit-dataset.zip",
-        "Download fruit images (ZIP)"
+        "Fruits Dataset — Apple vs Banana (ZIP)"
       ]
     ],
     "steps": [
@@ -55,10 +55,16 @@
       "The 12 held-out photos give a small check on this dataset. Accuracy can change with other photos, backgrounds and lighting."
     ],
     "practice": [
+      "Cat vs Dog. Unzip the Pets Dataset and start a fresh image project. Train Cat with the 20 photos from train/Cat and Dog with the 20 from train/Dog. Check predictions with the six held-out photos per class in test/Cat and test/Dog.",
+      "Four-class challenge. Start another fresh project with Apple, Banana, Cat and Dog. Train with the 20 photos per class from the train folders. Use only the test photos to check predictions.",
       "Test the remaining 10 held-out images and note correct and incorrect labels. Try one fruit outside the two labels and explain why the model may still choose Apple or Banana.",
       "Retrain with more varied training images, then compare on fresh held-out examples. Keep those examples out of training."
     ],
     "extension": [
+      [
+        "materials/pets-dataset.zip",
+        "Pets Dataset — Cat vs Dog (ZIP)"
+      ],
       [
         "materials/prediction-exercises.md",
         "Download extra prediction practice"
