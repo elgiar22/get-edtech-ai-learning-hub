@@ -1,34 +1,459 @@
-const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
-const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const main=$('#main'), keys=['labs','tools','prompts','resources','cheat-sheet','roadmaps','productivity','session','final-challenge'];let D;
-function get(k,d){try{return JSON.parse(localStorage.getItem('get-edtech:'+k))??d;}catch{return d;}}
-function save(k,v){try{localStorage.setItem('get-edtech:'+k,JSON.stringify(v));}catch{notice('Browser storage unavailable.');}}
-let timer;function notice(t){const n=$('#toast');n.textContent=t;n.classList.add('visible');clearTimeout(timer);timer=setTimeout(()=>n.classList.remove('visible'),2400);}
-function theme(v){document.documentElement.dataset.theme=v;save('theme',v);$('#theme').innerHTML=v==='light'?'☾ <span>Theme</span>':'☀ <span>Theme</span>';}
-$('.skip').addEventListener('click',x=>{x.preventDefault();main.focus();});
-theme(get('theme','dark'));$('#theme').onclick=()=>theme(document.documentElement.dataset.theme==='dark'?'light':'dark');
-const ext=(n,u)=>`<a class="btn secondary" href="${e(u)}" target="_blank" rel="noopener noreferrer">${e(n)} ↗</a>`;
-const dl=(f,n=f)=>`<a class="btn secondary" href="${e(f)}" download>${e(n)} ↓</a>`;
-const list=a=>`<ul class="list-plain">${a.map(x=>`<li>${e(x)}</li>`).join('')}</ul>`;
-const prompt=(p,t='Prompt')=>`<h4>${e(t)}</h4><pre class="prompt">${e(p)}</pre><button class="ghost" data-copy="${e(p)}">Copy prompt</button>`;
-const head=(tag,title,desc)=>`<div class="eyebrow">${e(tag)}</div><h1>${e(title)}</h1><p class="muted">${e(desc)}</p>`;
-const checks=(k,a)=>`<div data-group="${e(k)}">${a.map((x,i)=>`<label class="check"><input type="checkbox" data-index="${i}" ${get(k,[]).includes(i)?'checked':''}><span>${e(x)}</span></label>`).join('')}</div>`;
-const core=id=>D.session.coreLabIds.includes(id), done=l=>get('lab-'+l.id,[]).length===l.check.length;
-function labCard(l){return `<article class="card lab-card"><div class="heading"><span class="lab-num">LAB ${l.id}</span><span class="tag">${done(l)?'Completed':core(l.id)?'Live lab':'Self-paced'}</span></div><h3>${e(l.name)}</h3><p class="muted">${e(l.objective)}</p><small>${l.minutes} min · ${e(l.tools[0][0])}</small><a class="btn secondary" href="#lab/${l.id}">Open lab →</a></article>`;}
-function labs(){let n=D.labs.filter(done).length;return `<section class="hero"><div><div class="eyebrow">ENSAA BUA · GET EDTECH</div><h1>AI Literacy &amp;<br><span>Tools for Learning.</span></h1><p>Learn smarter. Build better. Practical AI skills for every university student — no coding required for the core labs.</p><div class="actions"><a class="btn" href="#lab/02">Start the live labs →</a>${dl('downloads/GET_EdTech_AI_Student_Starter_Pack.pdf','Free starter pack')}</div></div><aside class="hero-aside"><div class="eyebrow">Your learning journey</div><h3>${n} of 8 labs completed</h3><div class="progress" role="progressbar" aria-label="Labs completed" aria-valuemin="0" aria-valuemax="8" aria-valuenow="${n}"><span style="width:${n/8*100}%"></span></div><p class="mini muted">Progress stays on this browser. No account required for this hub.</p><div class="stats"><div><strong>08</strong><small>Labs</small></div><div><strong>56</strong><small>Prompts</small></div><div><strong>17</strong><small>Resources</small></div></div></aside></section><div class="notice"><strong>Before you start:</strong> Use your own authorized accounts and fictional or permitted materials. Features may vary; follow each lab's alternative if needed.</div><section class="section"><div class="heading"><h2>During the session</h2><small>3 guided hands-on labs · follow this order</small></div><div class="grid">${D.session.coreLabIds.map(id=>labCard(D.labs.find(l=>l.id===id))).join('')}</div></section><section class="section"><h2>Continue at your own pace</h2><div class="grid">${D.labs.filter(l=>!core(l.id)).map(labCard).join('')}</div></section><section class="section card"><div class="eyebrow">Independent practice · 10 min</div><h2>Final Challenge</h2><p>Apply what you learned to a topic in your own field. No submission or ranking.</p><a class="btn" href="#challenge">Try the final exercise →</a></section>`;}
-function builder(assistant=false){const fields=assistant?[['Major','Nursing'],['Year','Fourth year'],['Goals','Improve my academic performance'],['Responsibilities','Study planning, task management, daily review']]:[['Role','A university tutor'],['Context','I am a first-year student.'],['Task','Explain a topic and check my understanding.'],['Constraints','Use simple language and reliable sources.'],['Output format','A short explanation and five questions.']];return `<section class="card" id="builder" data-assistant-mode="${assistant}"><div class="eyebrow">Interactive tool</div><h2>${assistant?'Personal assistant':'Prompt'} builder</h2><div class="builder-grid">${fields.map(([k,v])=>`<label>${e(k)}<textarea data-field="${e(k)}" rows="2">${e(v)}</textarea></label>`).join('')}</div><h3>Generated instructions</h3><pre class="prompt" id="built"></pre><div class="actions"><button id="copy-built">Copy prompt</button>${ext('ChatGPT','https://chatgpt.com/')}${ext('Gemini','https://gemini.google.com/')}</div></section>`;}
-function prediction(){return `<section class="card"><div class="eyebrow">Interactive simulation</div><h2>Predict the next value</h2><p>25°C → 27°C → 29°C → 31°C → ?</p><label for="pred">Your prediction (°C)</label><input type="number" id="pred"><button id="check-pred" style="margin-top:10px">Check prediction</button><p id="pred-result" role="status"></p><h3>Think like GPT</h3><label for="sentence">Once upon a …</label><select id="sentence"><option value="">Choose a word</option><option>time</option><option>car</option><option>book</option></select><p id="sentence-result" role="status"></p><small>These are teaching simulations, not real weather or model probabilities.</small></section>`;}
-function lab(id){const l=D.labs.find(x=>x.id===id);if(!l)return missing();return `<a class="back" href="#labs">← All labs</a>${head('Lab '+id+' · '+(core(id)?'Live hands-on':'Self-paced'),l.name,l.objective)}<div class="layout"><div class="stack"><section class="card"><div class="heading"><h2>Step-by-step instructions</h2><small>${l.minutes} minutes (estimate)</small></div><ol class="steps">${l.steps.map(x=>`<li>${e(x)}</li>`).join('')}</ol></section>${l.prompts.length?`<section class="card"><h2>Ready-to-use prompts</h2>${l.prompts.map(p=>prompt(p[1],p[0])).join('')}</section>`:''}${id==='02'?builder():id==='07'?builder(true):id==='01'?prediction():''}<section class="card"><h2>Your turn</h2><p>${e(l.challenge)}</p><h3>Expected outcome</h3><p>${e(l.deliverable)}</p>${checks('lab-'+id,l.check)}<p class="muted mini">Check each item only after you complete it. Saved on this device.</p></section></div><aside class="stack"><section class="card"><h3>Tools</h3><div class="actions">${l.tools.map(t=>ext(...t)).join('')}</div></section><section class="card"><h3>Download materials</h3><div class="stack">${l.materials.map(m=>dl('materials/'+m,m)).join('')}</div></section><section class="notice"><strong>Safe practice</strong><p>${e(l.safety)}</p></section></aside></div>`;}
-function filters(id,items){return `<div class="filters"><div><label for="${id}-search">Search</label><input id="${id}-search" type="search" placeholder="Search by name, task or keyword…"></div><div><label for="${id}-cat">Category</label><select id="${id}-cat"><option value="">All categories</option>${[...new Set(items.map(x=>x.category))].map(x=>`<option>${e(x)}</option>`).join('')}</select></div></div><p class="muted mini" id="${id}-count" aria-live="polite"></p><div class="grid" id="${id}-results"></div>`;}
-function filterSetup(id,items,card){const s=$('#'+id+'-search'),c=$('#'+id+'-cat');function run(){const q=s.value.trim().toLowerCase(),v=c.value,out=items.filter(x=>(!v||x.category===v)&&JSON.stringify(x).toLowerCase().includes(q));$('#'+id+'-count').textContent=`${out.length} of ${items.length} results`;$('#'+id+'-results').innerHTML=out.length?out.map(card).join(''):'<p>No matches. Try another search.</p>';}s.oninput=run;c.onchange=run;run();}
-function toolCard(t){return `<article class="card tool-card"><span class="tag">${e(t.category)}</span><h3 style="margin-top:10px">${e(t.name)}</h3><p>${e(t.use)}</p><p class="arabic" lang="ar">${e(t.use_ar)}</p><p class="example"><strong>Try:</strong> ${e(t.example)}</p><small>${e(t.access)}</small><div class="actions">${ext('Open tool',t.url)}</div></article>`;}
-function promptCard(p){return `<article class="card"><span class="tag">${e(p.category)}</span><h3 style="margin-top:10px">${e(p.title)}</h3><p class="arabic" lang="ar">${e(p.use_ar)}</p><pre class="prompt">${e(p.prompt)}</pre><button class="ghost" data-copy="${e(p.prompt)}">Copy prompt</button><details><summary>Customize</summary><label>Editable prompt<textarea data-custom rows="5">${e(p.prompt)}</textarea></label><button class="ghost" data-copycustom>Copy edited prompt</button></details></article>`;}
-function prompts(){const c=D['cheat-sheet'];return head('Prompt Library','Write better prompts.','56 reusable prompts. Customize the examples for your own tasks and verify important results.')+builder()+`<details><summary>Prompt engineering cheat sheet</summary><h3>Five building blocks</h3>${c.formula.map(f=>`<p><strong>${e(f.name)}</strong> · ${e(f.description_ar)}<br><small>${e(f.example)}</small></p>`).join('')}<h3>Techniques</h3>${list(c.techniques.map(t=>t.name+': '+t.description))}<h3>Weak vs effective</h3><table class="table"><thead><tr><th>Weak</th><th>Effective</th></tr></thead><tbody>${c.weak_vs_effective.map(t=>`<tr><td>${e(t.weak)}</td><td>${e(t.effective)}</td></tr>`).join('')}</tbody></table><h3>Useful instructions</h3>${c.instructions.map(t=>prompt(t.text,t.name)).join('')}<h3>Improvement cycle</h3><p>${c.cycle.map(e).join(' → ')}</p><h3>Before sending</h3>${checks('prompt-checklist',c.checklist)}</details>`+filters('prompts',D.prompts);}
-function resourceCard(r){return `<article class="card tool-card"><span class="tag">${e(r.category)}</span><h3 style="margin-top:10px">${e(r.name)}</h3><small>${e(r.provider)} · ${e(r.level)}</small><p>${e(r.topic)}</p><small>${e(r.language)}<br>${e(r.access)}</small><div class="actions">${ext('Open resource',r.url)}</div></article>`;}
-function resources(){const r=D.roadmaps,p=D.productivity;return head('Learning Resources','Keep learning.','Free guides and curated links for your next steps.')+`<section class="card"><h2>AI Student Starter Pack</h2><p>All seven learning resources in one English PDF, including the practical workbook.</p><div class="actions">${dl('downloads/GET_EdTech_AI_Student_Starter_Pack.pdf','Download PDF')}${dl('downloads/GET_EdTech_AI_Student_Starter_Pack.zip','Download all student files')}</div></section><section class="section"><h2>Choose your roadmap</h2><div class="grid two">${r.tracks.map(t=>`<article class="card"><span class="tag">Track ${e(t.id)}</span><h3 style="margin-top:10px">${e(t.title)}</h3><p class="muted">${e(t.audience)}</p>${checks('roadmap-'+t.id,t.milestones.map(m=>m.join(' — ')))}</article>`).join('')}</div><details><summary>30-day challenge & projects</summary>${list(r.challenge.map(w=>`${w.week}: ${w.focus} — ${w.project}`))}${list(r.projects.map(x=>x.level+': '+x.name))}</details></section><section class="section"><h2>AI Productivity Guide</h2><div class="grid">${p.daily.map(d=>`<article class="card"><h3>${e(d.period)}</h3><p>${e(d.action)}</p></article>`).join('')}</div><details><summary>Frameworks, prompt & 7-day challenge</summary>${list(p.frameworks.map(x=>x.name+': '+x.description))}${prompt(p.prompt,'Productivity assistant')}${checks('productivity-challenge',p.challenge)}</details></section><section class="section"><h2>Resource library</h2>${filters('resources',D.resources)}</section>`;}
-function challenge(){const c=D['final-challenge'];return `<a class="back" href="#labs">← All labs</a>${head('Independent practice · 10 min','Final Challenge','Choose a topic in your field or use the sample lecture. No submission or ranking.')}<div class="layout"><section class="card"><h2>Steps</h2><ol class="steps">${c.steps.map(s=>`<li>${e(s.action)} <small>(${s.minutes} min)</small></li>`).join('')}</ol><h2>Record your work</h2>${c.record.map((x,i)=>`<label>${e(x)}<textarea rows="2" data-record="${i}"></textarea></label>`).join('')}<button id="download-record">Download my notes ↓</button><small style="display:block;margin-top:10px">Notes are not saved unless downloaded. Do not include private information.</small></section><aside class="stack"><section class="card"><h3>Self-assessment</h3>${checks('final-challenge',c.self_check)}<p class="muted mini">${e(c.note)}</p></section><section class="card"><h3>Materials</h3>${dl('materials/sample-lecture.pdf','Sample lecture')}</section></aside></div>`;}
-function missing(){return '<h1>Page not found</h1><a href="#labs">Return to labs</a>';}
-async function copy(t){try{await navigator.clipboard.writeText(t);notice('Copied to clipboard.');}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();try{if(!document.execCommand('copy'))throw Error();notice('Copied to clipboard.');}catch{notice('Copy unavailable. Select the text and copy manually.');}a.remove();}}
-function render(){let [p,id]=(location.hash.slice(1)||'labs').split('/');if(p==='main')p='labs';const active=['lab','challenge'].includes(p)?'labs':p;$$('nav a').forEach(a=>a.getAttribute('href')==='#'+active?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));main.innerHTML=p==='labs'?labs():p==='lab'?lab(id):p==='tools'?head('AI Student Toolkit','Find the right tool.','Explore tools by task. Plans, regional access and limits may change.')+filters('tools',D.tools):p==='prompts'?prompts():p==='resources'?resources():p==='challenge'?challenge():missing();if(p==='tools')filterSetup(p,D.tools,toolCard);if(p==='prompts')filterSetup(p,D.prompts,promptCard);if(p==='resources')filterSetup(p,D.resources,resourceCard);const b=$('#builder');if(b){const update=()=>$('#built').textContent=(b.dataset.assistantMode==='true'?'Act as my personal AI assistant.\n':'')+$$('[data-field]',b).map(x=>x.value.trim()?x.dataset.field+': '+x.value.trim():'').filter(Boolean).join('\n\n')+(b.dataset.assistantMode==='true'?'\n\nHelp me prioritize tasks and make realistic plans. Ask for missing information and request approval before external actions.':'');b.oninput=update;update();$('#copy-built').onclick=()=>copy($('#built').textContent);}if($('#check-pred')){$('#check-pred').onclick=()=>$('#pred-result').textContent=$('#pred').value===''?'Enter your prediction first.':Number($('#pred').value)===33?'Correct for this +2 pattern!':'The expected value is 33°C.';$('#sentence').onchange=x=>$('#sentence-result').textContent=x.target.value==='time'?'A natural completion in this context.':x.target.value?'“Time” is the conventional completion; context can change it.':'';}if($('#download-record'))$('#download-record').onclick=()=>{const t=D['final-challenge'].record.map((x,i)=>x+': '+$(`[data-record="${i}"]`).value).join('\n\n');const u=URL.createObjectURL(new Blob([t],{type:'text/plain'})),a=document.createElement('a');a.href=u;a.download='my-learning-notes.txt';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};window.scrollTo(0,0);main.focus({preventScroll:true});}
-main.addEventListener('click',x=>{const b=x.target.closest('[data-copy],[data-copycustom]');if(b)copy(b.hasAttribute('data-copy')?b.dataset.copy:$('[data-custom]',b.closest('details')).value);});main.addEventListener('change',x=>{if(x.target.matches('[data-index]')){const g=x.target.closest('[data-group]');save(g.dataset.group,$$('input:checked',g).map(x=>Number(x.dataset.index)));}});window.addEventListener('hashchange',()=>{if(D)render();});
-Promise.all(keys.map(async k=>{const r=await fetch('content/'+k+'.json');if(!r.ok)throw Error(k);return [k,await r.json()];})).then(a=>{D=Object.fromEntries(a);render();}).catch(()=>main.innerHTML='<h1>Unable to load content</h1><p>Open this site through a local HTTP server or Vercel, not directly from the file system. Reload to try again.</p>');
+const $ = (selector, root = document) => root.querySelector(selector);
+const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+const escape = value => String(value ?? '').replace(/[&<>"']/g, char =>
+  ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
+const main = $('#main');
+const storagePrefix = 'get-edtech:';
+const progressKey = 'lab-progress-v2';
+const temporaryStorage = new Map();
+const contentFiles = ['labs', 'session', 'tools', 'prompts', 'resources', 'roadmaps', 'cheat-sheet'];
+const pack = 'downloads/GET_EdTech_AI_Student_Starter_Pack';
+const legacyLabs = {
+  '01': ['AI From Scratch', 'train-first-model', { 0: 'separate', 2: 'confidence' }],
+  '02': ['AI Personal Tutor', 'personal-tutor', { 0: 'tailored', 1: 'attempt' }],
+  '03': ['Research & Fact-Checking', 'research-verification', { 0: 'original', 1: 'evidence', 2: 'causation' }],
+  '04': ['AI Study & Productivity', 'study-productivity', { 0: 'citation', 1: 'recall', 2: 'revision' }],
+  '05': ['AI Content Creation', 'visual-practice', {}],
+  '06': ['AI Agents & Automation', 'personal-assistant', { 0: 'action-status' }],
+  '07': ['AI Personal Assistant', 'personal-assistant', { 0: 'tailored', 1: 'realistic' }],
+  '08': ['AI Deep Research', 'research-verification', { 1: 'original' }],
+};
+let data;
+let progress = {};
+let toastTimer;
+
+function read(key, fallback) {
+  if (temporaryStorage.has(key)) return temporaryStorage.get(key);
+  try {
+    return JSON.parse(localStorage.getItem(storagePrefix + key)) ?? fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function save(key, value) {
+  try {
+    localStorage.setItem(storagePrefix + key, JSON.stringify(value));
+    temporaryStorage.delete(key);
+  } catch {
+    temporaryStorage.set(key, value);
+    notice('Browser storage is unavailable. Changes will last until this page is closed or reloaded.');
+  }
+}
+
+function notice(message) {
+  const toast = $('#toast');
+  clearTimeout(toastTimer);
+  toast.textContent = message;
+  toastTimer = setTimeout(() => { toast.textContent = ''; }, 4000);
+}
+
+function normalizeProgress(value) {
+  return Object.fromEntries(data.labs.map(lab => {
+    const stored = value?.[lab.id];
+    const selected = Array.isArray(stored) ? lab.check.map(([id]) => id).filter(id => stored.includes(id)) : [];
+    return [lab.id, selected];
+  }));
+}
+
+function loadProgress() {
+  const current = read(progressKey, null);
+  if (current && typeof current === 'object' && !Array.isArray(current)) return normalizeProgress(current);
+  const migrated = normalizeProgress(null);
+  let hadLegacyProgress = false;
+  for (const [oldId, [, target, matches]] of Object.entries(legacyLabs)) {
+    const old = read('lab-' + oldId, []);
+    if (!Array.isArray(old) || !old.length) continue;
+    hadLegacyProgress = true;
+    for (const index of Object.keys(matches)) {
+      const check = matches[index];
+      if (old.includes(Number(index)) && !migrated[target].includes(check)) migrated[target].push(check);
+    }
+  }
+  if (hadLegacyProgress) save(progressKey, migrated);
+  return migrated;
+}
+
+function setTheme(value) {
+  const light = value === 'light';
+  document.documentElement.dataset.theme = light ? 'light' : 'dark';
+  $('#theme').setAttribute('aria-pressed', String(light));
+  $('meta[name="theme-color"]').content = light ? '#f2f6fd' : '#0b1020';
+}
+
+setTheme(read('theme', 'dark'));
+$('#theme').addEventListener('click', () => {
+  const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+  setTheme(next);
+  save('theme', next);
+});
+$('.skip').addEventListener('click', event => {
+  event.preventDefault();
+  main.focus();
+});
+
+const safeExternal = url => {
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === 'https:' ? parsed.href : '';
+  } catch {
+    return '';
+  }
+};
+const external = (name, url, style = 'secondary') => {
+  const href = safeExternal(url);
+  return href ? `<a class="btn ${style}" href="${escape(href)}" target="_blank" rel="noopener noreferrer"><span>${escape(name)}</span><span class="sr-only"> (opens in a new tab)</span></a>` : '';
+};
+const download = (file, name) => `<a class="btn secondary" href="${escape(file)}" download>${escape(name)}</a>`;
+const list = (items, ordered = false) => {
+  const tag = ordered ? 'ol' : 'ul';
+  return `<${tag} class="${ordered ? 'steps' : 'plain-list'}">${items.map(item => `<li>${escape(item)}</li>`).join('')}</${tag}>`;
+};
+const disclosure = (label, html, id = '') => `<details${id ? ` id="${escape(id)}"` : ''}><summary>${escape(label)}</summary><div class="disclosure-body">${html}</div></details>`;
+const sectionTitle = (title, description) => `<div class="page-intro"><h1>${escape(title)}</h1><p>${escape(description)}</p></div>`;
+const labNumber = lab => String(data.labs.indexOf(lab) + 1).padStart(2, '0');
+const labHref = lab => '#lab/' + lab.id;
+const isDone = lab => lab.check.every(([check]) => progress[lab.id].includes(check));
+const completedCount = () => data.labs.filter(isDone).length;
+const practiceHref = '#resources/visual-practice';
+
+function progressSummary() {
+  return `<aside class="progress-panel" aria-labelledby="progress-title">
+    <h2 id="progress-title">Your progress</h2>
+    <p class="progress-count" id="progress-count">${completedCount()} of ${data.labs.length} labs complete</p>
+    <progress id="course-progress" aria-labelledby="progress-count" max="${data.labs.length}" value="${completedCount()}"></progress>
+    <p class="muted">Your checklist stays in this browser.</p>
+  </aside>`;
+}
+
+function legacyNotice(id) {
+  const legacy = legacyLabs[id];
+  if (legacy) return `<p class="callout">This bookmark was for Lab ${escape(id)}, ${escape(legacy[0])}. You’re viewing its updated activity.</p>`;
+  if (id === 'challenge') return '<p class="callout">The former Final Challenge is now an optional practice exercise.</p>';
+  return '';
+}
+
+function home() {
+  const first = data.labs.find(lab => !isDone(lab)) ?? data.labs[0];
+  const liveMinutes = data.labs.reduce((sum, lab) => sum + lab.minutes, 0);
+  return `<section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">${escape(data.session.audience)} · GET EdTech</p>
+      <h1>AI Literacy &amp;<br> <span>Tools for Learning</span></h1>
+      <p>Use AI to learn, study and verify information. Follow the live labs or work at your own pace.</p>
+      <div class="actions"><a class="btn" href="${labHref(first)}">${completedCount() && completedCount() < data.labs.length ? 'Continue learning' : 'Start learning'}</a>
+      <a class="btn secondary" href="#resources/starter-pack">Student Starter Pack</a></div>
+    </div>
+    ${progressSummary()}
+  </section>
+  <section class="section" aria-labelledby="lab-list-title">
+    <div class="section-header"><h2 id="lab-list-title">Practical labs</h2><p>${liveMinutes} minutes of guided practice in a ${data.session.durationMinutes}-minute session. Take more time when working independently.</p></div>
+    <ol class="lab-list">${data.labs.map(lab => `<li><article class="lab-row">
+      <span class="lab-num">Lab ${labNumber(lab)}</span>
+      <div><h3><a href="${labHref(lab)}">${escape(lab.name)}</a></h3><p>${escape(lab.objective)}</p></div>
+      <div class="lab-meta"><span class="tag ${lab.mode === 'Instructor Demo' ? 'demo' : 'hands-on'}">${escape(lab.mode)}</span>
+      <span>${lab.minutes} min${isDone(lab) ? ' · Complete' : ''}</span></div>
+      </article></li>`).join('')}</ol>
+    <p class="muted">For instructor demos, follow the shared screen. For hands-on labs, open the tool yourself or work with a partner.</p>
+  </section>`;
+}
+
+function promptBlock(title, text, id) {
+  return `<div class="prompt-block"><h3>${escape(title)}</h3>
+    <pre class="prompt" id="${escape(id)}">${escape(text)}</pre>
+    <button class="ghost" type="button" data-copy="${escape(id)}" aria-label="Copy prompt: ${escape(title)}">Copy prompt</button></div>`;
+}
+
+const builderFields = {
+  tutor: [
+    ['Topic', 'the difference between artificial intelligence, machine learning and generative AI'],
+    ['Level', 'university beginner with no technical background'],
+    ['Language', 'English'],
+    ['Examples', 'everyday student life'],
+    ['Learning style', 'short explanations and one question at a time'],
+  ],
+  assistant: [
+    ['Learning goal', 'understand AI fundamentals and use AI tools for learning'],
+    ['Days', '7 days'],
+    ['Time per day', '20 minutes'],
+    ['Practice and review', 'one tool exercise, revision and a final progress review'],
+  ],
+};
+
+function builder(type) {
+  const title = type === 'assistant' ? 'Your assistant instructions' : 'Your tutor prompt';
+  return `<div class="builder" data-builder="${type}">
+    <p>Change any field, then copy your personalized instructions.</p>
+    <div class="builder-fields">${builderFields[type].map(([label, value]) => `<label>${escape(label)}<textarea rows="2" maxlength="240">${escape(value)}</textarea></label>`).join('')}</div>
+    ${promptBlock(title, '', 'builder-output')}
+  </div>`;
+}
+
+function updateBuilder(form) {
+  const type = form.dataset.builder;
+  const values = $$('textarea', form).map((field, index) => field.value.trim() || builderFields[type][index][1]);
+  if (type === 'tutor') {
+    const [topic, level, language, examples, style] = values;
+    $('#builder-output').textContent = `Act as my AI tutor. My level is ${level}. Teach me about ${topic}. Use ${language}, examples from ${examples}, and this learning style: ${style}. Ask one question at a time and wait. Give me a hint if I am stuck, then explain my mistakes before moving on.`;
+  } else {
+    const [goal, days, time, practice] = values;
+    $('#builder-output').textContent = `Act as my AI learning assistant. My goal is to ${goal}. Plan for ${days} with ${time} per day. Include ${practice}. Show one row per day with a goal, activity and time. Ask about missing details. List actions as suggestions, check what features you actually have and ask for explicit approval before taking any external action. Report actions as completed only when verified.`;
+  }
+}
+
+function labPage(lab, legacy) {
+  const index = data.labs.indexOf(lab);
+  const next = data.labs[index + 1];
+  const prev = data.labs[index - 1];
+  const steps = lab.id === 'research-verification'
+    ? '<p class="workflow">Question → Research → Source → Verify → Conclusion</p>' : '';
+  const exercise = lab.exercise ? `<section class="panel"><h2>Check this citation</h2><blockquote>${escape(lab.exercise.citation)}</blockquote><p>${escape(lab.exercise.question)}</p>${disclosure('Reveal the answer', `<p>${escape(lab.exercise.answer)}</p>`)}</section>` : '';
+  const optional = list(lab.practice) + (lab.extension ? `<div class="actions">${lab.extension.map(([file, label]) => download(file, label)).join('')}</div>` : '')
+    + (lab.optionalTools ? `<div class="actions">${lab.optionalTools.map(([name, url]) => external(name, url)).join('')}</div>` : '')
+    + (lab.optionalPrompt ? promptBlock(...lab.optionalPrompt, 'optional-prompt') : '');
+  return `<div class="lab-back"><a class="back" href="#labs">All labs</a></div>${legacyNotice(legacy)}
+    <div class="lab-intro"><p class="eyebrow">Lab ${labNumber(lab)} of ${data.labs.length}</p>
+      <h1>${escape(lab.name)}</h1><p>${escape(lab.objective)}</p>
+      <div class="lab-labels"><span class="tag ${lab.mode === 'Instructor Demo' ? 'demo' : 'hands-on'}">${escape(lab.mode)}</span>
+      <span>${lab.minutes} min guided live</span></div>
+    </div>
+    <div class="lesson">
+      <section class="panel start-panel">
+        <h2>What you need</h2><p>${escape(lab.need)}</p>
+        <div class="actions">${lab.tools.map(([name, url], i) => external('Open ' + name, url, i ? 'secondary' : 'primary')).join('')}</div>
+        ${lab.materials.length ? `<h3>Materials</h3><div class="actions">${lab.materials.map(([file, label]) => download(file, label)).join('')}</div>` : ''}
+      </section>
+      <section class="plain-section"><h2>What you’ll learn</h2>${list(lab.objectives)}</section>
+      <section class="panel"><h2>Follow the steps</h2>${steps}${list(lab.steps, true)}</section>
+      ${lab.prompts.length ? `<section class="panel"><h2>Copy-ready prompts</h2>${lab.prompts.map(([title, text], i) => promptBlock(title, text, 'lab-prompt-' + i)).join('')}</section>` : ''}
+      ${lab.builder ? disclosure(lab.builder === 'assistant' ? 'Personal Assistant Prompt Builder' : 'Tutor Prompt Builder', builder(lab.builder)) : ''}
+      ${exercise}
+      <section class="panel"><h2>Expected result</h2><p>${escape(lab.result)}</p>
+        <fieldset data-lab-checks="${lab.id}"><legend>Completion checklist</legend>
+          ${lab.check.map(([id, label]) => `<label class="check"><input type="checkbox" value="${id}" ${progress[lab.id].includes(id) ? 'checked' : ''}><span>${escape(label)}</span></label>`).join('')}
+        </fieldset>
+        <p class="muted" id="check-status" role="status"></p>
+      </section>
+      ${disclosure('Troubleshooting', list(lab.help))}
+      ${disclosure('Optional practice', optional)}
+    </div>
+    <nav class="lab-navigation" aria-label="Lab navigation">
+      ${prev ? `<a class="btn secondary" href="${labHref(prev)}">Previous: Lab ${labNumber(prev)}</a>` : '<a class="btn secondary" href="#labs">All labs</a>'}
+      ${next ? `<a class="btn" href="${labHref(next)}">Next: Lab ${labNumber(next)}</a>` : '<a class="btn" href="#labs">Back to lab progress</a>'}
+    </nav>`;
+}
+
+function filters(id, items) {
+  const categories = [...new Set(items.map(item => item.category))];
+  return `<div class="filters"><label>Search <input id="${id}-search" type="search" placeholder="Search ${id}"></label>
+    <label>Category <select id="${id}-category"><option value="">All categories</option>
+      ${categories.map(name => `<option>${escape(name)}</option>`).join('')}</select></label></div>
+    <p class="result-count muted" id="${id}-count" role="status"></p>
+    <div id="${id}-results" class="results"></div>`;
+}
+
+function setupFilter(id, items, showCard) {
+  const search = $('#' + id + '-search');
+  const category = $('#' + id + '-category');
+  const update = () => {
+    const terms = search.value.trim().toLocaleLowerCase().split(/\s+/);
+    const matches = items.filter(item => {
+      const text = Object.values(item).flat().join(' ').toLocaleLowerCase();
+      return (!category.value || item.category === category.value) && terms.every(term => text.includes(term));
+    });
+    $('#' + id + '-count').textContent = `${matches.length} of ${items.length} ${id}`;
+    $('#' + id + '-results').innerHTML = matches.length ? matches.map(showCard).join('') : '<p>No matches. Try another word or category.</p>';
+  };
+  search.addEventListener('input', update);
+  category.addEventListener('change', update);
+  update();
+}
+
+function toolCard(tool) {
+  return `<article class="panel result-card"><p class="category">${escape(tool.category)}</p><h2>${escape(tool.name)}</h2>
+    <p>${escape(tool.use)}</p><p class="arabic" lang="ar" dir="rtl">${escape(tool.use_ar)}</p>
+    <p><strong>Try it.</strong> ${escape(tool.example)}</p>
+    ${disclosure('Access and privacy', `<p>${escape(tool.access)}</p><p>${escape(tool.privacy)}</p>${tool.source ? `<p><a href="${escape(safeExternal(tool.source))}" target="_blank" rel="noopener noreferrer">Official access details <span class="sr-only">(opens in a new tab)</span></a></p>` : ''}`)}
+    <div class="actions">${external('Open ' + tool.name, tool.url)}</div></article>`;
+}
+
+function promptsPage() {
+  const guide = data['cheat-sheet'];
+  return sectionTitle('Prompt Library', 'Choose a learning goal, copy a prompt and change the text in square brackets when you see it.') +
+    disclosure('Five parts of a useful prompt', `<dl class="prompt-guide">${guide.map(([part, arabic, example]) => `<div><dt>${escape(part)} <span lang="ar" dir="rtl">${escape(arabic)}</span></dt><dd>${escape(example)}</dd></div>`).join('')}</dl>`) +
+    filters('prompts', data.prompts);
+}
+
+function promptCard(item) {
+  return `<article class="panel result-card"><p class="category">${escape(item.category)}</p><h2>${escape(item.title)}</h2>
+    <p>${escape(item.when)}</p><p lang="ar" dir="rtl" class="arabic">${escape(item.use_ar)}</p>
+    <pre class="prompt" id="${item.id}">${escape(item.prompt)}</pre>
+    <button type="button" class="ghost" data-copy="${item.id}" aria-label="Copy prompt: ${escape(item.title)}">Copy prompt</button>
+    <p><strong>What to expect.</strong> ${escape(item.result)}</p>
+    ${disclosure('Customize this prompt', `<label for="${item.id}-edit">Editable prompt</label><textarea id="${item.id}-edit" rows="6">${escape(item.prompt)}</textarea><button type="button" class="ghost" data-copy="${item.id}-edit">Copy edited prompt</button>`)}</article>`;
+}
+
+function resourcesPage(legacy) {
+  return sectionTitle('Learning Resources', 'Download the workbook or choose a next step after the session.') + legacyNotice(legacy) +
+    `<section class="panel start-panel" id="starter-pack" tabindex="-1"><h2>Student Starter Pack</h2>
+      <p>The PDF gives you a printable guide to all five labs. The ZIP adds the image dataset, worksheet and practice files.</p>
+      <div class="actions">${download(pack + '.pdf', 'Download Starter Pack PDF')}${download(pack + '.zip', 'Download Starter Pack ZIP')}</div>
+    </section>
+    <section class="section"><h2>Learning roadmaps</h2>${data.roadmaps.map(track => disclosure(track.title, `<p>${escape(track.audience)}</p>${list(track.steps, true)}`)).join('')}</section>
+    <section class="section"><h2>Optional practice</h2>
+      ${disclosure('Create a learning visual', `<p>Use the AI study guide to sketch a one-page visual that explains training and prediction. Try Canva, Gamma or Napkin AI, or draw it yourself. Match each claim to a passage and credit the guide.</p>
+        <div class="actions"><a class="btn secondary" href="#tools">Browse visual tools</a><a class="btn secondary" href="#prompts">Browse prompts</a>${download('materials/writing-sample.txt', 'Download a draft for editing')}</div>`, 'visual-practice')}
+      ${disclosure('Teach back one idea', `<p>Choose one AI concept, explain it from memory in three sentences, and check one claim against the AI study guide. Note what you changed after checking.</p>${download('materials/ai-for-learning.txt', 'Download AI study guide (text)')}`, 'teach-back')}
+    </section>
+    <section class="section"><h2>Resource library</h2>${filters('resources', data.resources)}</section>`;
+}
+
+const resourceCard = item => `<article class="panel result-card"><p class="category">${escape(item.category)}</p><h3>${escape(item.name)}</h3>
+  <p class="muted">${escape(item.provider)}</p><p>${escape(item.topic)}</p><div class="actions">${external('Open resource', item.url)}</div></article>`;
+
+function resolveRoute() {
+  const hash = location.hash.slice(1);
+  const [page, id, extra] = (hash || 'labs').split('/');
+  if (extra !== undefined) return {};
+  if (page === 'challenge' && id === undefined) return { page: 'resources', anchor: 'teach-back', legacy: 'challenge' };
+  if (page === 'lab' && Object.prototype.hasOwnProperty.call(legacyLabs, id)) {
+    const [, target] = legacyLabs[id];
+    return target === 'visual-practice' ? { page: 'resources', anchor: target, legacy: id } : { page, id: target, legacy: id };
+  }
+  if (page === 'resources' && ['starter-pack', 'visual-practice', 'teach-back'].includes(id)) return { page, anchor: id };
+  if (page === 'lab' || id === undefined) return { page, id };
+  return {};
+}
+
+function updateChecklist() {
+  const fieldset = $('[data-lab-checks]');
+  if (!fieldset) return;
+  const lab = data.labs.find(item => item.id === fieldset.dataset.labChecks);
+  $$('input', fieldset).forEach(input => { input.checked = progress[lab.id].includes(input.value); });
+  $('#check-status').textContent = isDone(lab) ? 'Lab complete. Your progress is up to date.' : `${progress[lab.id].length} of ${lab.check.length} items checked`;
+}
+
+function render(focus = true) {
+  const { page, id, anchor, legacy } = resolveRoute();
+  const lab = data.labs.find(item => item.id === id);
+  const activePage = page === 'lab' ? 'labs' : page;
+  $$('.site-header nav a').forEach(link => {
+    if (link.hash === '#' + activePage) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  });
+  switch (page) {
+    case 'labs': main.innerHTML = home(); break;
+    case 'lab': main.innerHTML = lab ? labPage(lab, legacy) : missing(); break;
+    case 'tools':
+      main.innerHTML = sectionTitle('AI Tools', 'Start with the tool named in your lab. Use the directory when you need another option.') + filters('tools', data.tools);
+      setupFilter(page, data.tools, toolCard);
+      break;
+    case 'prompts':
+      main.innerHTML = promptsPage();
+      setupFilter(page, data.prompts, promptCard);
+      break;
+    case 'resources':
+      main.innerHTML = resourcesPage(legacy);
+      setupFilter(page, data.resources, resourceCard);
+      break;
+    default: main.innerHTML = missing();
+  }
+  const form = $('[data-builder]');
+  if (form) {
+    form.addEventListener('input', () => updateBuilder(form));
+    updateBuilder(form);
+  }
+  updateChecklist();
+  document.title = page === 'labs' ? 'AI Learning Hub | GET EdTech' : `${ $('h1', main).textContent } | GET EdTech`;
+  if (!focus && !anchor) return;
+  window.scrollTo(0, 0);
+  if (anchor) {
+    const target = document.getElementById(anchor);
+    if (target.tagName === 'DETAILS') {
+      target.open = true;
+      $('summary', target).focus();
+    } else {
+      target.focus();
+    }
+  } else {
+    main.focus({ preventScroll: true });
+  }
+}
+
+function missing() {
+  return '<h1>Page not found</h1><p><a href="#labs">Return to the practical labs</a></p>';
+}
+
+async function copyText(target, button) {
+  const text = target.value ?? target.textContent;
+  try {
+    await navigator.clipboard.writeText(text);
+    notice('Prompt copied.');
+  } catch {
+    const scratch = document.createElement('textarea');
+    scratch.className = 'clipboard-fallback';
+    scratch.value = text;
+    document.body.append(scratch);
+    scratch.select();
+    let copied = false;
+    try { copied = document.execCommand('copy'); } catch { /* Keep manual copy available. */ }
+    scratch.remove();
+    button.focus({ preventScroll: true });
+    notice(copied ? 'Prompt copied.' : 'Select the prompt text and copy it manually.');
+  }
+}
+
+main.addEventListener('click', event => {
+  const button = event.target.closest('[data-copy]');
+  if (button) copyText(document.getElementById(button.dataset.copy), button);
+});
+main.addEventListener('change', event => {
+  const fieldset = event.target.closest('[data-lab-checks]');
+  if (!fieldset) return;
+  const id = fieldset.dataset.labChecks;
+  progress = normalizeProgress(read(progressKey, progress));
+  const checked = new Set(progress[id]);
+  if (event.target.checked) checked.add(event.target.value);
+  else checked.delete(event.target.value);
+  progress[id] = [...checked];
+  save(progressKey, progress);
+  updateChecklist();
+});
+window.addEventListener('storage', event => {
+  if (event.key === storagePrefix + 'theme' || event.key === null) setTheme(read('theme', 'dark'));
+  if (!data || (event.key !== storagePrefix + progressKey && event.key !== null)) return;
+  progress = normalizeProgress(read(progressKey, null));
+  if (resolveRoute().page === 'labs') {
+    const count = completedCount();
+    $('#progress-count').textContent = `${count} of ${data.labs.length} labs complete`;
+    $('#course-progress').value = count;
+    const first = data.labs.find(lab => !isDone(lab)) ?? data.labs[0];
+    const start = $('.hero .actions .btn');
+    start.href = labHref(first);
+    start.textContent = count && count < data.labs.length ? 'Continue learning' : 'Start learning';
+    $$('.lab-meta > :last-child').forEach((label, index) => {
+      const lab = data.labs[index];
+      label.textContent = `${lab.minutes} min${isDone(lab) ? ' · Complete' : ''}`;
+    });
+  } else {
+    updateChecklist();
+  }
+});
+window.addEventListener('hashchange', () => { if (data) render(); });
+
+async function loadContent() {
+  const entries = await Promise.all(contentFiles.map(async name => {
+    const response = await fetch('content/' + name + '.json');
+    if (!response.ok) throw new Error(name);
+    return [name, await response.json()];
+  }));
+  data = Object.fromEntries(entries);
+  progress = loadProgress();
+  render(Boolean(location.hash));
+}
+
+loadContent().catch(() => {
+  main.innerHTML = `<h1>The learning hub could not load</h1><p>Check your connection and reload. For local use, open the site through its HTTP server.</p>
+    <p>${download(pack + '.pdf', 'Download Starter Pack PDF')}</p><button type="button" id="reload">Reload page</button>`;
+  $('#reload').addEventListener('click', () => location.reload());
+});

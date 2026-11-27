@@ -1,0 +1,51 @@
+Artificial Intelligence and AI for Learning
+GET EdTech | AI Literacy & Tools for Learning | ENSAA BUA
+
+AI, machine learning and deep learning
+
+Artificial intelligence (AI) is a broad field. AI systems perform tasks such as recognizing patterns, recommending items or generating language. Machine learning (ML) is one approach within AI: a model learns patterns from data. Deep learning is a group of ML methods that use neural networks with many layers. A large language model (LLM) is a language model trained at large scale, usually using deep learning.
+
+Training and prediction
+
+A classification model sorts inputs into labels. In the fruit demo, the training data are pictures labelled Apple or Banana. During training, the model adjusts its parameters, which are internal numerical settings. The pictures are examples, and the parameters are settings shaped by those examples. Prediction, also called inference, uses the trained model to produce an output for an input. Test with images the model did not train on. An unfamiliar background or a fruit outside the available categories can cause an error. A high score for a label describes the model's assessment, and it can accompany an incorrect prediction.
+
+Generative AI and language models
+
+Generative AI produces outputs such as text, images or audio. Many text-generating language models repeatedly estimate what token could come next, then select one. A token can be a word, part of a word or a symbol. The next token depends on the available context, and multiple continuations can make sense. Fluent text can still contain factual errors. Apps may add features such as web search or tools. Retrieval-augmented generation (RAG) supplies selected passages to the model at answer time. Those passages can support an answer, and you should still check them. Looking up passages for an answer is a different operation from updating model parameters during training.
+
+Tools for different learning tasks
+
+Use a chatbot for a simple explanation or feedback on your own attempt. Use a notebook tool to ask about a reading and open the cited passages. Use academic search to locate original papers. A personal assistant can reuse your instructions to plan learning. An agent may select and use permitted tools over several steps. An automation runs a defined action when a trigger occurs, such as a scheduled time. Check the tool's permissions and verify the result before saying an action happened.
+
+Effective prompts
+
+A prompt is an instruction or question you give the tool. Name the role, your level, the task, relevant limits and how you want the answer. Try: "Act as my AI tutor. Explain training and prediction to a beginner in two short paragraphs. Ask one question and wait for my answer." After you respond, ask for a hint or an example if needed. Improve the instructions as you learn what helps you.
+
+Active recall and spaced repetition
+
+Active recall means retrieving an answer from memory before checking it. Read the training and prediction section, cover it, and explain the two terms in your own words. Reopen the guide to find and correct a mistake. Spaced repetition means revisiting the idea across separate sessions. Try a short review tomorrow and another in three days. Adjust the gaps to suit your schedule and how easily you can recall the idea.
+
+Verification, limitations and evidence
+
+AI can produce a convincing but inaccurate answer or a reference that does not exist. This is often called a hallucination. Open important citations yourself. Match the title, author and year, then check whether the passage supports the claim. Association means two things occur together. Causation requires evidence that one produced a change in the other. A study on one course or type of tutoring supports claims within its setting. Wider claims need wider evidence.
+
+Responsible use and privacy
+
+Practice with the public files in the hub or create a fictional example. Leave patient records, passwords, personal details and unapproved course files out of public tools. Ask permission to use or share material when required. Follow your course rules on AI use and disclosure. Use hints and feedback to build your skills, and do your own assessed work.
+
+Further reading
+
+Google for Developers, What is Machine Learning?
+https://developers.google.com/machine-learning/intro-to-ml/what-is-ml
+
+Google for Developers, Introduction to Large Language Models
+https://developers.google.com/machine-learning/crash-course/llm
+
+Google Cloud, Generative AI glossary
+https://docs.cloud.google.com/docs/ai-ml/generative-ai/glossary
+
+The Learning Scientists, Downloadable Materials (retrieval practice and spaced practice)
+https://www.learningscientists.org/downloadable-materials
+
+UNESCO, Guidance for generative AI in education and research
+https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research

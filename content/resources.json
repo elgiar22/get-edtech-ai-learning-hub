@@ -1,172 +1,93 @@
 [
   {
-    "category": "AI Literacy & Mastery",
+    "category": "Start with AI",
     "name": "Elements of AI",
-    "provider": "University of Helsinki / partners",
-    "url": "https://www.elementsofai.com/",
-    "level": "Beginner",
-    "topic": "AI foundations",
-    "language": "English / other translations may be available",
-    "access": "Check current access, certificates and regional availability."
+    "provider": "University of Helsinki and MinnaLearn",
+    "topic": "Try an introductory course on AI concepts and everyday use.",
+    "url": "https://www.elementsofai.com/"
   },
   {
-    "category": "AI Literacy & Mastery",
+    "category": "Start with AI",
+    "name": "AI literacy resources",
+    "provider": "Google",
+    "topic": "Use short introductions to AI and responsible use.",
+    "url": "https://ai.google/literacy/"
+  },
+  {
+    "category": "Start with AI",
     "name": "OpenAI Academy",
     "provider": "OpenAI",
-    "url": "https://openai.com/academy/",
-    "level": "Beginner",
-    "topic": "AI tools and prompting",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
+    "topic": "Explore introductory AI literacy and everyday practice materials.",
+    "url": "https://openai.com/academy/"
   },
   {
-    "category": "AI Literacy & Mastery",
-    "name": "Google AI Literacy",
+    "category": "Start with AI",
+    "name": "AI Fluency",
+    "provider": "Anthropic",
+    "topic": "Practice choosing, directing and checking AI assistance.",
+    "url": "https://academy.claude.com/collections/ai-fluency"
+  },
+  {
+    "category": "Study & verify",
+    "name": "Gemini Notebook help",
     "provider": "Google",
-    "url": "https://ai.google/literacy/",
-    "level": "Beginner",
-    "topic": "AI literacy",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
+    "topic": "Find current source upload instructions and Studio feature guidance.",
+    "url": "https://support.google.com/gemininotebook/answer/16164461"
   },
   {
-    "category": "AI Literacy & Mastery",
-    "name": "Google AI Skills",
+    "category": "Study & verify",
+    "name": "Google Scholar Search Help",
     "provider": "Google",
-    "url": "https://ai.google/learn-ai-skills/",
-    "level": "Beginner",
-    "topic": "Practical AI use",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
+    "topic": "Learn how to find a paper by its title and look for an accessible copy.",
+    "url": "https://scholar.google.com/intl/en/scholar/help.html"
   },
   {
-    "category": "AI Development",
-    "name": "Kaggle Learn",
-    "provider": "Kaggle",
-    "url": "https://www.kaggle.com/learn/",
-    "level": "Beginner / intermediate",
-    "topic": "Python, data and ML",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
+    "category": "Study & verify",
+    "name": "PubMed overview",
+    "provider": "National Library of Medicine",
+    "topic": "Learn what PubMed indexes and how to follow full-text links.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/about/"
   },
   {
-    "category": "AI Development",
-    "name": "ML Crash Course",
-    "provider": "Google",
-    "url": "https://developers.google.com/machine-learning/crash-course",
-    "level": "Intermediate",
-    "topic": "ML foundations",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
+    "category": "Study & verify",
+    "name": "Teaching techniques for memory",
+    "provider": "The Learning Scientists",
+    "topic": "Find student-friendly materials on retrieval practice and spaced practice.",
+    "url": "https://www.learningscientists.org/downloadable-materials"
   },
   {
-    "category": "AI Development",
-    "name": "Practical Deep Learning",
-    "provider": "fast.ai",
-    "url": "https://course.fast.ai/",
-    "level": "Intermediate",
-    "topic": "Deep learning projects",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
+    "category": "Responsible AI",
+    "name": "Guidance for generative AI in education and research",
+    "provider": "UNESCO",
+    "topic": "Read about learner agency, privacy and responsible use in education.",
+    "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research"
   },
   {
-    "category": "AI Development",
+    "category": "Responsible AI",
+    "name": "Ethics and governance of AI for health",
+    "provider": "World Health Organization",
+    "topic": "Explore accountability and human oversight in health-related contexts.",
+    "url": "https://www.who.int/publications/i/item/9789240029200"
+  },
+  {
+    "category": "Optional technical learning",
+    "name": "Machine Learning Crash Course",
+    "provider": "Google for Developers",
+    "topic": "Study classification, data and model evaluation when you are ready for technical detail.",
+    "url": "https://developers.google.com/machine-learning/crash-course"
+  },
+  {
+    "category": "Optional technical learning",
     "name": "LLM Course",
     "provider": "Hugging Face",
-    "url": "https://huggingface.co/learn/llm-course",
-    "level": "Intermediate",
-    "topic": "NLP, transformers and LLMs",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
+    "topic": "Explore language models, tokenization and model behavior in an optional technical course.",
+    "url": "https://huggingface.co/learn/llm-course/chapter1/1"
   },
   {
-    "category": "Agentic AI & Automation",
-    "name": "Generative AI for Beginners",
-    "provider": "Microsoft",
-    "url": "https://github.com/microsoft/generative-ai-for-beginners",
-    "level": "Technical beginner",
-    "topic": "Generative AI applications",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
-  },
-  {
-    "category": "Agentic AI & Automation",
+    "category": "Optional technical learning",
     "name": "AI Agents for Beginners",
     "provider": "Microsoft",
-    "url": "https://github.com/microsoft/ai-agents-for-beginners",
-    "level": "Technical beginner",
-    "topic": "Agent development",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
-  },
-  {
-    "category": "Agentic AI & Automation",
-    "name": "Agents Course",
-    "provider": "Hugging Face",
-    "url": "https://huggingface.co/learn/agents-course",
-    "level": "Intermediate",
-    "topic": "Agents and tool use",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
-  },
-  {
-    "category": "Responsible AI & Healthcare",
-    "name": "Ethics and governance of AI for health",
-    "provider": "WHO",
-    "url": "https://www.who.int/publications/i/item/9789240029200",
-    "level": "All levels",
-    "topic": "Health ethics guidance",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
-  },
-  {
-    "category": "Responsible AI & Healthcare",
-    "name": "AI Fluency",
-    "provider": "OpenLearn",
-    "url": "https://www.open.edu/openlearn/digital-computing/ai-fluency",
-    "level": "Beginner",
-    "topic": "Responsible AI literacy",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
-  },
-  {
-    "category": "Responsible AI & Healthcare",
-    "name": "AI Health Research",
-    "provider": "WHO",
-    "url": "https://www.who.int/publications/i/item/9789240124073",
-    "level": "All levels",
-    "topic": "Health research ethics",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
-  },
-  {
-    "category": "Tool Mastery & Community",
-    "name": "Claude Academy",
-    "provider": "Anthropic",
-    "url": "https://academy.claude.com/",
-    "level": "All levels",
-    "topic": "Claude and AI fluency",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
-  },
-  {
-    "category": "Tool Mastery & Community",
-    "name": "Claude Code by Ahmed Nagdy",
-    "provider": "Community resource",
-    "url": "https://claude.nagdy.me/ar/",
-    "level": "Technical learner",
-    "topic": "Claude Code learning",
-    "language": "Arabic / English",
-    "access": "Check current access, certificates and regional availability."
-  },
-  {
-    "category": "Tool Mastery & Community",
-    "name": "AI Fluency",
-    "provider": "Anthropic",
-    "url": "https://academy.claude.com/collections/ai-fluency",
-    "level": "Beginner",
-    "topic": "Effective and responsible AI collaboration",
-    "language": "English",
-    "access": "Check current access, certificates and regional availability."
+    "topic": "Explore agent design and tool use after you are comfortable with programming.",
+    "url": "https://github.com/microsoft/ai-agents-for-beginners"
   }
 ]

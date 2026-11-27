@@ -1,394 +1,200 @@
 [
   {
-    "id": "01",
-    "category": "Learning & Understanding",
-    "title": "Explain a topic",
-    "use_ar": "شرح موضوع",
-    "prompt": "Explain [topic] in simple language with practical examples suitable for a beginner."
+    "id": "prompt-01",
+    "title": "AI, ML and generative AI",
+    "category": "Understand AI",
+    "when": "Compare three terms you hear in the session.",
+    "use_ar": "الفرق بين مفاهيم الذكاء الاصطناعي",
+    "prompt": "Explain AI, machine learning and generative AI for a beginner. Use one everyday example for each and explain how the terms overlap. Ask me to classify one new example.",
+    "result": "A short comparison and a question."
   },
   {
-    "id": "02",
-    "category": "Learning & Understanding",
-    "title": "Step-by-step tutor",
-    "use_ar": "التعلم خطوة بخطوة",
-    "prompt": "Teach me [topic] step by step. Check my understanding before moving forward."
+    "id": "prompt-02",
+    "title": "Learn a new AI topic",
+    "category": "Understand AI",
+    "when": "Start a topic with a small goal.",
+    "use_ar": "ابدأ موضوعًا جديدًا",
+    "prompt": "Teach me [how language models generate text]. Start by asking what I already know. Give me one idea, a simple example and one check question.",
+    "result": "One explanation aimed at your level."
   },
   {
-    "id": "03",
-    "category": "Learning & Understanding",
-    "title": "Analogy",
-    "use_ar": "شرح بالتشبيه",
-    "prompt": "Explain [concept] using a real-life analogy, and explain where the analogy stops being accurate."
+    "id": "prompt-03",
+    "title": "Untangle a difficult concept",
+    "category": "Understand AI",
+    "when": "Ask for a clearer example when you get stuck.",
+    "use_ar": "بسّط فكرة صعبة",
+    "prompt": "Explain [model confidence] with an everyday analogy. Show where the analogy breaks down. Ask me to explain the idea back to you.",
+    "result": "An analogy, its limit and a teach-back prompt."
   },
   {
-    "id": "04",
-    "category": "Learning & Understanding",
-    "title": "Compare concepts",
-    "use_ar": "مقارنة المفاهيم",
-    "prompt": "Compare [concept A] and [concept B] using a table and practical examples."
+    "id": "prompt-04",
+    "title": "Build a personal tutor",
+    "category": "Practice & revise",
+    "when": "Start an interactive learning conversation.",
+    "use_ar": "أنشئ مدرسًا شخصيًا",
+    "prompt": "Act as my personal AI tutor. I am a university student with no technical background. Explain the difference between artificial intelligence, machine learning, and generative AI using simple language and everyday examples. Ask me one question at a time, wait for my answer, and explain my mistakes. Do not move to the next concept until I understand the current one.",
+    "result": "A tutor that waits for your answers."
   },
   {
-    "id": "05",
-    "category": "Learning & Understanding",
-    "title": "Prerequisites",
-    "use_ar": "المتطلبات السابقة",
-    "prompt": "Identify the prerequisite knowledge I need to understand [topic]."
+    "id": "prompt-05",
+    "title": "Practice one question",
+    "category": "Practice & revise",
+    "when": "Check understanding after a reading.",
+    "use_ar": "تدرّب بسؤال واحد",
+    "prompt": "Using the study guide, give me one short quiz question about AI training and prediction. Wait for my attempt before showing feedback and the relevant section.",
+    "result": "A question, followed by source-based feedback after your answer."
   },
   {
-    "id": "06",
-    "category": "Learning & Understanding",
-    "title": "Levels of explanation",
-    "use_ar": "مستويات الشرح",
-    "prompt": "Explain this lecture at beginner, intermediate, and advanced levels."
+    "id": "prompt-06",
+    "title": "Recall before you reread",
+    "category": "Practice & revise",
+    "when": "Find gaps before looking at your notes.",
+    "use_ar": "استرجع المعلومة قبل القراءة",
+    "prompt": "Ask me to list three things I remember about [generative AI]. Wait. Then tell me which ideas need checking and ask one follow-up question.",
+    "result": "Feedback and a next question."
   },
   {
-    "id": "07",
-    "category": "Learning & Understanding",
-    "title": "Personal tutor",
-    "use_ar": "مدرس شخصي",
-    "prompt": "Act as my personal tutor. Guide me through questions instead of giving me ready-made answers."
+    "id": "prompt-07",
+    "title": "Make flashcards",
+    "category": "Practice & revise",
+    "when": "Turn your public reading into questions.",
+    "use_ar": "أنشئ بطاقات مراجعة",
+    "prompt": "Using the study guide, ask me one flashcard question at a time about AI, training or active recall. Wait for my answer. Then show the answer and the section I should check.",
+    "result": "One source-based flashcard at a time."
   },
   {
-    "id": "08",
-    "category": "Studying & Exam Preparation",
-    "title": "Lecture summary",
-    "use_ar": "تلخيص المحاضرة",
-    "prompt": "Summarize this lecture without missing its essential concepts."
+    "id": "prompt-08",
+    "title": "Summarize a reading",
+    "category": "Study documents",
+    "when": "Get an overview of a source you may share.",
+    "use_ar": "لخّص المصدر",
+    "prompt": "Using only [the AI study guide], summarize the main ideas in five bullets. Name the section behind each bullet. Flag questions the source cannot answer.",
+    "result": "A short summary with section headings."
   },
   {
-    "id": "09",
-    "category": "Studying & Exam Preparation",
-    "title": "MCQ practice",
-    "use_ar": "تدريب اختيار من متعدد",
-    "prompt": "Generate 20 MCQs based only on the attached lecture. Hide the answers until I respond."
+    "id": "prompt-09",
+    "title": "Ask your source",
+    "category": "Study documents",
+    "when": "Check which passage backs up an answer.",
+    "use_ar": "اطلب إجابة من المصدر",
+    "prompt": "Using only the study guide, explain active recall in two sentences and give an example about learning AI. Include a citation or the section heading for each important point. Say if the guide does not answer the question.",
+    "result": "A brief answer with a place to check."
   },
   {
-    "id": "10",
-    "category": "Studying & Exam Preparation",
-    "title": "Flashcards",
-    "use_ar": "بطاقات تعليمية",
-    "prompt": "Create flashcards covering the key concepts in this document."
+    "id": "prompt-10",
+    "title": "Map the ideas",
+    "category": "Study documents",
+    "when": "See how ideas in the study guide fit together.",
+    "use_ar": "اربط الأفكار بخريطة",
+    "prompt": "Make a text outline for a mind map from [the AI study guide]. Start with AI and add up to four branches. Use only ideas in the source and name the relevant sections.",
+    "result": "A text outline you can sketch or verify."
   },
   {
-    "id": "11",
-    "category": "Studying & Exam Preparation",
-    "title": "Oral exam",
-    "use_ar": "محاكاة امتحان شفهي",
-    "prompt": "Conduct a mock oral exam. Ask one question at a time and evaluate my answers."
+    "id": "prompt-11",
+    "title": "Space your reviews",
+    "category": "Plan your learning",
+    "when": "Schedule short reviews before you forget.",
+    "use_ar": "خطط لمراجعات متباعدة",
+    "prompt": "Make a review plan for [AI fundamentals] using [15 minutes] per session. Spread three sessions over one week. Start each with a question I answer from memory and leave time to correct it.",
+    "result": "Three short review sessions to put in your calendar."
   },
   {
-    "id": "12",
-    "category": "Studying & Exam Preparation",
-    "title": "Error analysis",
-    "use_ar": "تحليل الأخطاء",
-    "prompt": "Analyze my incorrect answers and identify the topics I need to review."
+    "id": "prompt-12",
+    "title": "Create an AI learning assistant",
+    "category": "Plan your learning",
+    "when": "Build a week of learning activities.",
+    "use_ar": "أنشئ مساعدًا للتعلّم",
+    "prompt": "Act as my AI learning assistant. I am new to AI and have 20 minutes a day for seven days. Make a plan covering AI basics, a practical tool exercise, revision and a progress review. Use one row per day with a goal, activity and time. Ask about important missing details. List actions as suggestions. Tell me what capabilities are available and ask for my explicit approval before acting outside this chat. Report an action as completed only if you can verify it.",
+    "result": "A reusable plan and suggested actions."
   },
   {
-    "id": "13",
-    "category": "Studying & Exam Preparation",
-    "title": "Spaced repetition",
-    "use_ar": "مراجعة متباعدة",
-    "prompt": "Create a spaced repetition schedule for [subject] before [exam date]."
+    "id": "prompt-13",
+    "title": "Review your progress",
+    "category": "Plan your learning",
+    "when": "Decide what to study next.",
+    "use_ar": "راجع تقدمك",
+    "prompt": "Ask me what I finished this week and what I can explain without notes about [AI for learning]. Help me choose one realistic task for next week.",
+    "result": "One priority based on your own reflection."
   },
   {
-    "id": "14",
-    "category": "Studying & Exam Preparation",
-    "title": "Teach back",
-    "use_ar": "اختبار الفهم بالشرح",
-    "prompt": "Ask me to explain this concept in my own words, then identify gaps in my understanding."
+    "id": "prompt-14",
+    "title": "Draft a reminder",
+    "category": "Plan your learning",
+    "when": "Prepare reminder text and check permissions.",
+    "use_ar": "جهّز تذكيرًا للمراجعة",
+    "prompt": "Draft one reminder to review AI concepts on day 7. Show the text, proposed date, local time and time zone. Leave it as a draft until I confirm. Tell me if scheduling is supported. Ask for explicit approval before creating anything and report only verified actions as completed.",
+    "result": "A proposed reminder you can enter manually."
   },
   {
-    "id": "15",
-    "category": "Research & Critical Thinking",
-    "title": "Research question",
-    "use_ar": "سؤال البحث",
-    "prompt": "Help me develop a focused research question about [topic]."
+    "id": "prompt-15",
+    "title": "Narrow a research question",
+    "category": "Research & verify",
+    "when": "Turn a broad topic into a searchable question.",
+    "use_ar": "حدّد سؤال البحث",
+    "prompt": "Help me narrow [AI in nursing education] to one student group, one learning activity and one measurable outcome. Suggest two neutral questions and search keywords.",
+    "result": "Two focused questions and keywords."
   },
   {
-    "id": "16",
-    "category": "Research & Critical Thinking",
-    "title": "Find studies",
-    "use_ar": "البحث عن الدراسات",
-    "prompt": "Find relevant academic studies about [topic] using verifiable sources if search is available."
+    "id": "prompt-16",
+    "title": "Find a traceable study",
+    "category": "Research & verify",
+    "when": "Get a candidate source to check yourself.",
+    "use_ar": "اعثر على دراسة يمكن التحقق منها",
+    "prompt": "What does published research say about generative AI tutoring and learning outcomes for university students? Find one relevant study, with authors, year, title and a DOI or publisher link I can open. Say what outcome was measured and distinguish evidence from speculation. If you cannot verify a reference, say so and omit it.",
+    "result": "One candidate study or a clear statement that none was verified."
   },
   {
-    "id": "17",
-    "category": "Research & Critical Thinking",
-    "title": "Paper analysis",
-    "use_ar": "تحليل ورقة علمية",
-    "prompt": "Analyze this research paper's methodology, findings, and limitations."
+    "id": "prompt-17",
+    "title": "Check a paper against a claim",
+    "category": "Research & verify",
+    "when": "Compare a claim with the original abstract.",
+    "use_ar": "تحقق من دعم الدراسة للادعاء",
+    "prompt": "Compare [the claim about AI tutors] with [the original abstract]. Quote a short supporting passage if one exists. Identify the study design, uncertainty and whether causation is supported. Mark any missing information.",
+    "result": "A reasoned verdict you can check against the abstract."
   },
   {
-    "id": "18",
-    "category": "Research & Critical Thinking",
-    "title": "Compare studies",
-    "use_ar": "مقارنة الدراسات",
-    "prompt": "Compare these studies and identify agreements, disagreements, and research gaps."
+    "id": "prompt-18",
+    "title": "Scope Deep Research",
+    "category": "Research & verify",
+    "when": "Review a plan before an optional multi-step report.",
+    "use_ar": "حدّد نطاق البحث المتعمق",
+    "prompt": "Plan a review of research on generative AI tutoring in university education. Define the population and learning outcomes first. Use traceable studies, link each major claim to an original source, and separate direct evidence, interpretation and gaps. Report study design and uncertainty. Omit unverified references and wait for me to approve the scope before starting.",
+    "result": "A proposed scope and source plan for your approval."
   },
   {
-    "id": "19",
-    "category": "Research & Critical Thinking",
-    "title": "Facts vs. opinions",
-    "use_ar": "الحقائق والآراء",
-    "prompt": "Distinguish facts, opinions, assumptions, and speculation in this text."
+    "id": "prompt-19",
+    "title": "Design a learning visual",
+    "category": "Create & communicate",
+    "when": "Draft a visual for Canva, Gamma or Napkin AI.",
+    "use_ar": "صمّم فكرة لوسيلة تعليمية",
+    "prompt": "Outline a one-page visual on [training versus prediction] for university beginners. Use one example and a check question. Base factual claims on [the AI study guide] and flag claims that need checking.",
+    "result": "A short, editable visual outline."
   },
   {
-    "id": "20",
-    "category": "Research & Critical Thinking",
-    "title": "Argument critique",
-    "use_ar": "نقد الحجة",
-    "prompt": "Identify possible weaknesses and biases in this argument."
+    "id": "prompt-20",
+    "title": "Improve your explanation",
+    "category": "Create & communicate",
+    "when": "Revise your own writing about AI.",
+    "use_ar": "حسّن شرحك دون تغيير معناه",
+    "prompt": "Review my draft explanation of [generative AI]. Identify two unclear phrases and suggest edits with reasons. Preserve my meaning and point out claims I should verify.",
+    "result": "Specific feedback for your next draft."
   },
   {
-    "id": "21",
-    "category": "Research & Critical Thinking",
-    "title": "Research outline",
-    "use_ar": "مخطط البحث",
-    "prompt": "Help me develop a research outline without inventing findings or references."
+    "id": "prompt-21",
+    "title": "Get help with assessed work",
+    "category": "Use AI responsibly",
+    "when": "Ask for guidance while doing your own work.",
+    "use_ar": "اطلب توجيهًا في العمل المقيّم",
+    "prompt": "Help me interpret [the assignment instructions]. Ask what I have tried. Give feedback or a hint, and leave the final answer and writing to me. Remind me to follow my course AI rules.",
+    "result": "Guidance you can act on yourself."
   },
   {
-    "id": "22",
-    "category": "Writing & Communication",
-    "title": "Improve writing",
-    "use_ar": "تحسين الكتابة",
-    "prompt": "Improve the grammar and clarity of my writing while preserving my meaning and voice."
-  },
-  {
-    "id": "23",
-    "category": "Writing & Communication",
-    "title": "Academic paragraph",
-    "use_ar": "مراجعة فقرة أكاديمية",
-    "prompt": "Review this academic paragraph and explain how I can improve it."
-  },
-  {
-    "id": "24",
-    "category": "Writing & Communication",
-    "title": "Professional email",
-    "use_ar": "رسالة مهنية",
-    "prompt": "Help me write a professional email about [subject]."
-  },
-  {
-    "id": "25",
-    "category": "Writing & Communication",
-    "title": "Report outline",
-    "use_ar": "مخطط تقرير",
-    "prompt": "Suggest an outline for my report on [topic]."
-  },
-  {
-    "id": "26",
-    "category": "Writing & Communication",
-    "title": "Simplify text",
-    "use_ar": "تبسيط النص",
-    "prompt": "Simplify this technical text without changing its meaning."
-  },
-  {
-    "id": "27",
-    "category": "Writing & Communication",
-    "title": "English partner",
-    "use_ar": "محادثة إنجليزية",
-    "prompt": "Act as my English conversation partner and explain my mistakes."
-  },
-  {
-    "id": "28",
-    "category": "Writing & Communication",
-    "title": "Pronunciation",
-    "use_ar": "نطق المصطلحات",
-    "prompt": "Help me understand and practice the pronunciation of these scientific terms."
-  },
-  {
-    "id": "29",
-    "category": "Productivity & Personal Development",
-    "title": "Weekly plan",
-    "use_ar": "خطة أسبوعية",
-    "prompt": "Create a realistic weekly study plan based on my schedule, workload, and priorities."
-  },
-  {
-    "id": "30",
-    "category": "Productivity & Personal Development",
-    "title": "Prioritize tasks",
-    "use_ar": "ترتيب الأولويات",
-    "prompt": "Organize my tasks by importance, urgency, and deadlines."
-  },
-  {
-    "id": "31",
-    "category": "Productivity & Personal Development",
-    "title": "Project breakdown",
-    "use_ar": "تقسيم المشروع",
-    "prompt": "Break this large project into manageable tasks with clear milestones."
-  },
-  {
-    "id": "32",
-    "category": "Productivity & Personal Development",
-    "title": "Procrastination",
-    "use_ar": "التعامل مع التسويف",
-    "prompt": "Help me identify why I procrastinate and develop practical strategies to improve."
-  },
-  {
-    "id": "33",
-    "category": "Productivity & Personal Development",
-    "title": "Daily review",
-    "use_ar": "مراجعة يومية",
-    "prompt": "Review my daily achievements and help me plan tomorrow."
-  },
-  {
-    "id": "34",
-    "category": "Productivity & Personal Development",
-    "title": "Learning roadmap",
-    "use_ar": "خريطة تعلم",
-    "prompt": "Create a personalized learning roadmap for [skill] based on my current level."
-  },
-  {
-    "id": "35",
-    "category": "Productivity & Personal Development",
-    "title": "Personal assistant",
-    "use_ar": "مساعد شخصي",
-    "prompt": "Act as my personal assistant. Help me manage my goals, tasks, and daily routines."
-  },
-  {
-    "id": "36",
-    "category": "Presentations & Creative Content",
-    "title": "Presentation outline",
-    "use_ar": "مخطط العرض",
-    "prompt": "Create a presentation outline about [topic] for [audience]."
-  },
-  {
-    "id": "37",
-    "category": "Presentations & Creative Content",
-    "title": "Mind map",
-    "use_ar": "خريطة ذهنية",
-    "prompt": "Convert this content into a clear mind map."
-  },
-  {
-    "id": "38",
-    "category": "Presentations & Creative Content",
-    "title": "Flowchart",
-    "use_ar": "مخطط تدفق",
-    "prompt": "Transform this explanation into a flowchart showing the main steps."
-  },
-  {
-    "id": "39",
-    "category": "Presentations & Creative Content",
-    "title": "Infographic",
-    "use_ar": "إنفوجرافيك",
-    "prompt": "Create an educational infographic concept for [topic]."
-  },
-  {
-    "id": "40",
-    "category": "Presentations & Creative Content",
-    "title": "Visual suggestions",
-    "use_ar": "اقتراحات بصرية",
-    "prompt": "Suggest effective visuals for each slide in this presentation."
-  },
-  {
-    "id": "41",
-    "category": "Presentations & Creative Content",
-    "title": "Speaker notes",
-    "use_ar": "ملاحظات المتحدث",
-    "prompt": "Generate speaker notes and practical examples for these slides."
-  },
-  {
-    "id": "42",
-    "category": "Presentations & Creative Content",
-    "title": "Audience questions",
-    "use_ar": "أسئلة الجمهور",
-    "prompt": "Act as my audience and ask challenging questions about my presentation."
-  },
-  {
-    "id": "43",
-    "category": "Career & Technical Skills",
-    "title": "CV review",
-    "use_ar": "مراجعة السيرة الذاتية",
-    "prompt": "Review my CV and suggest improvements without inventing qualifications."
-  },
-  {
-    "id": "44",
-    "category": "Career & Technical Skills",
-    "title": "Mock interview",
-    "use_ar": "مقابلة تجريبية",
-    "prompt": "Conduct a mock job interview for [position] and evaluate my answers."
-  },
-  {
-    "id": "45",
-    "category": "Career & Technical Skills",
-    "title": "Career skills",
-    "use_ar": "مهارات مهنية",
-    "prompt": "Identify the skills I need to develop for a career in [field]."
-  },
-  {
-    "id": "46",
-    "category": "Career & Technical Skills",
-    "title": "Project learning",
-    "use_ar": "تعلم بالمشاريع",
-    "prompt": "Create a practical project-based learning plan for [skill]."
-  },
-  {
-    "id": "47",
-    "category": "Career & Technical Skills",
-    "title": "Programming basics",
-    "use_ar": "أساسيات البرمجة",
-    "prompt": "Teach me programming from scratch using simple exercises."
-  },
-  {
-    "id": "48",
-    "category": "Career & Technical Skills",
-    "title": "Code explanation",
-    "use_ar": "شرح الكود",
-    "prompt": "Explain this code line by line and test my understanding."
-  },
-  {
-    "id": "49",
-    "category": "Career & Technical Skills",
-    "title": "Application design",
-    "use_ar": "تصميم تطبيق",
-    "prompt": "Help me design a simple application that solves [problem], starting with the requirements."
-  },
-  {
-    "id": "50",
-    "category": "Accuracy, Safety & Responsible AI",
-    "title": "Unsupported claims",
-    "use_ar": "الادعاءات غير المدعومة",
-    "prompt": "Identify unsupported claims in this answer and suggest ways to verify them independently."
-  },
-  {
-    "id": "51",
-    "category": "Accuracy, Safety & Responsible AI",
-    "title": "Uncertainty",
-    "use_ar": "توضيح عدم اليقين",
-    "prompt": "Clearly distinguish verified information from uncertain information."
-  },
-  {
-    "id": "52",
-    "category": "Accuracy, Safety & Responsible AI",
-    "title": "Source-only answers",
-    "use_ar": "الاعتماد على المصادر",
-    "prompt": "Use only the provided documents. If the answer is unavailable, say so."
-  },
-  {
-    "id": "53",
-    "category": "Accuracy, Safety & Responsible AI",
-    "title": "Critical review",
-    "use_ar": "مراجعة نقدية",
-    "prompt": "Critically evaluate this answer and identify possible errors or missing context."
-  },
-  {
-    "id": "54",
-    "category": "Accuracy, Safety & Responsible AI",
-    "title": "Data minimization",
-    "use_ar": "تقليل البيانات الحساسة",
-    "prompt": "Explain how I can minimize sensitive data before sharing information with an AI service."
-  },
-  {
-    "id": "55",
-    "category": "Accuracy, Safety & Responsible AI",
-    "title": "Assignment support",
-    "use_ar": "مساعدة دون حل التكليف",
-    "prompt": "Help me understand this assignment without completing the assessed work on my behalf."
-  },
-  {
-    "id": "56",
-    "category": "Accuracy, Safety & Responsible AI",
-    "title": "Action approval",
-    "use_ar": "الموافقة قبل التنفيذ",
-    "prompt": "Before taking any external action, explain your plan and request my explicit approval."
+    "id": "prompt-22",
+    "title": "Check before sharing",
+    "category": "Use AI responsibly",
+    "when": "Decide what information belongs in public AI tools.",
+    "use_ar": "تحقق من الخصوصية قبل المشاركة",
+    "prompt": "I want help with [summarizing an AI learning activity]. Without asking me to paste private data, suggest a fictional example and list what identifying details, course files or patient information to keep out.",
+    "result": "A safer way to practice with example data."
   }
 ]

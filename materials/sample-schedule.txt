@@ -1,7 +1,12 @@
-FICTIONAL SCHEDULE — all times are local; no real appointments
-Exam: next Thursday (choose an exact date before scheduling anything)
-Monday: lectures 09:00-13:00; free 16:00-18:00
-Tuesday: lectures 10:00-14:00; free 17:00-19:00
-Wednesday: free 16:00-18:00; 30-minute family commitment at 18:00
-Tasks: review two lectures, practice five questions, correct mistakes, revise difficult concepts.
-Constraints: include breaks; do not schedule outside available time; no external actions without explicit approval.
+Lab 02 | Fictional seven-day AI learning plan
+Available time: 20 minutes a day. Revise the plan when your time changes.
+
+Day 1: Describe AI, machine learning and generative AI.
+Day 2: Review the fruit demo and explain training and prediction.
+Day 3: Use a chatbot as a tutor and answer one question.
+Day 4: Check one answer against a passage in the AI study guide.
+Day 5: Explain two AI terms from memory and correct one gap.
+Day 6: Check one research citation independently.
+Day 7: Review progress and choose one next goal.
+
+Manual reminder: Choose a date and local time for the day 7 review. Save it in your clock or calendar and verify what was saved.

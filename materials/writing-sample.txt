@@ -1,1 +1,6 @@
-I has an exam next week. I want to understand the lecture before I makes a summary. Practice questions helps me notice what I do not understand. I will check the source when an AI answer is not clear.
+Optional practice | Edit your explanation of AI
+This is a fictional draft for practice.
+
+A classifier learn from examples with labels. When it see a new picture, it chooses an option it know. Even a high score can go with a mistake.
+
+Improve the wording while preserving the meaning. Check the claim against the AI study guide.

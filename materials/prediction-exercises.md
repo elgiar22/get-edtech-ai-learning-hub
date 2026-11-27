@@ -1,5 +1,6 @@
-# Mini activities: pattern recognition
-1. Temperature: inspect temperature.csv. Assume the fictional pattern continues; what value would you predict next? Why might actual weather differ?
-2. Sentence completion: "Once upon a ..."; "The student opened the book to ..."; "The nurse took care of the ...". Suggest a plausible continuation and then change the context. More than one continuation can be valid.
-3. Training: a child hears greetings and replies repeatedly. Explain how this illustrates learning patterns, then name one way humans differ from language models.
-4. Models and agents: compare a text-only explanation with a system that can use tools to perform a task. Who approves an external action?
+# Lab 01 · Optional prediction practice
+
+1. Test the held-out fruit images. Record the intended label, predicted label and one observation about the image.
+2. Try an image of a fruit outside the two training labels. Why could the classifier still choose Apple or Banana?
+3. Think about text generation. Complete “I checked the AI answer by opening the ...” in two plausible ways. Change the context and try again. This is a teaching example, with no actual model probabilities.
+4. Find one reason your scores on synthetic drawings may not extend to real fruit photos.

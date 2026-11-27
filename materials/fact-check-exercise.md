@@ -1,10 +1,11 @@
-# Spot the problems — fictional AI response
-The following is an intentionally unreliable training example created for this workshop. It is not a real research finding. Do not cite it.
+# Lab 05 · Check this citation
 
-> A new study proved that every university student who sleeps less than eight hours will fail their exams. The paper reports exactly a 47% drop in grades for every student and claims that sleeping eight hours guarantees success. Reference: [SIMULATED citation — no verified title, DOI, authors or publication].
+> Mira Q. Lantern and Sami Example (2025). “The Seven-Day AI Tutor Guarantee.” Journal of Imaginary University Outcomes.
 
-## Your task
-1. Underline at least three claims that need evidence.
-2. Explain what is wrong with the reference.
-3. Find a real study on the topic using the research worksheet.
-4. Replace the paragraph with a cautious statement supported by the source you checked. If evidence is insufficient, say so.
+1. Search the exact title and the journal name separately.
+2. Look for a publisher record or persistent identifier (DOI).
+3. Write what you could verify and whether you would cite it.
+
+## Reveal after searching
+
+The citation above was intentionally invented for the activity. It has no authentic paper, journal or DOI. A failed search does not by itself establish that every unfamiliar citation is invented. If a source cannot be independently verified, put it aside and use a traceable source.
